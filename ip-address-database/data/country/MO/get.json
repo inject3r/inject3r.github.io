@@ -120,7 +120,7 @@
     "country_name": "Macao"
   },
   {
-    "network": "45.202.246.156/31",
+    "network": "45.202.246.0/23",
     "continent_code": "AS",
     "country_code": "MO",
     "country_name": "Macao"
@@ -295,12 +295,6 @@
   },
   {
     "network": "104.28.173.168/32",
-    "continent_code": "AS",
-    "country_code": "MO",
-    "country_name": "Macao"
-  },
-  {
-    "network": "104.28.205.192/30",
     "continent_code": "AS",
     "country_code": "MO",
     "country_name": "Macao"
@@ -7908,6 +7902,12 @@
     "country_name": "Macao"
   },
   {
+    "network": "2600:70ff:b8cb::/48",
+    "continent_code": "AS",
+    "country_code": "MO",
+    "country_name": "Macao"
+  },
+  {
     "network": "2600:70ff:d0c8::/48",
     "continent_code": "AS",
     "country_code": "MO",
@@ -10915,6 +10915,12 @@
   },
   {
     "network": "2001:470:1f29:192::/64",
+    "continent_code": "AS",
+    "country_code": "MO",
+    "country_name": "Macao"
+  },
+  {
+    "network": "2001:470:1f2f:170::/64",
     "continent_code": "AS",
     "country_code": "MO",
     "country_name": "Macao"

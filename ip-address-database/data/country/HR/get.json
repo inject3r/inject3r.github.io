@@ -516,7 +516,13 @@
     "country_name": "Croatia"
   },
   {
-    "network": "45.95.168.0/23",
+    "network": "45.95.168.0/25",
+    "continent_code": "EU",
+    "country_code": "HR",
+    "country_name": "Croatia"
+  },
+  {
+    "network": "45.95.169.0/24",
     "continent_code": "EU",
     "country_code": "HR",
     "country_name": "Croatia"
@@ -822,19 +828,13 @@
     "country_name": "Croatia"
   },
   {
-    "network": "77.110.144.0/22",
+    "network": "77.110.146.0/23",
     "continent_code": "EU",
     "country_code": "HR",
     "country_name": "Croatia"
   },
   {
     "network": "77.110.154.0/23",
-    "continent_code": "EU",
-    "country_code": "HR",
-    "country_name": "Croatia"
-  },
-  {
-    "network": "77.110.158.0/23",
     "continent_code": "EU",
     "country_code": "HR",
     "country_name": "Croatia"
@@ -1369,12 +1369,6 @@
   },
   {
     "network": "90.139.101.16/28",
-    "continent_code": "EU",
-    "country_code": "HR",
-    "country_name": "Croatia"
-  },
-  {
-    "network": "91.124.240.0/24",
     "continent_code": "EU",
     "country_code": "HR",
     "country_name": "Croatia"
