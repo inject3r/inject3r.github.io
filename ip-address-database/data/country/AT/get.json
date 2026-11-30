@@ -438,6 +438,12 @@
     "country_name": "Austria"
   },
   {
+    "network": "5.182.202.0/23",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
     "network": "5.183.172.0/22",
     "continent_code": "EU",
     "country_code": "AT",
@@ -1470,12 +1476,6 @@
     "country_name": "Austria"
   },
   {
-    "network": "37.153.156.0/23",
-    "continent_code": "EU",
-    "country_code": "AT",
-    "country_name": "Austria"
-  },
-  {
     "network": "37.186.0.0/20",
     "continent_code": "EU",
     "country_code": "AT",
@@ -2484,12 +2484,6 @@
     "country_name": "Austria"
   },
   {
-    "network": "45.81.236.0/22",
-    "continent_code": "EU",
-    "country_code": "AT",
-    "country_name": "Austria"
-  },
-  {
     "network": "45.81.244.0/22",
     "continent_code": "EU",
     "country_code": "AT",
@@ -2605,6 +2599,12 @@
   },
   {
     "network": "45.84.228.0/26",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
+    "network": "45.84.228.72/29",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"
@@ -2773,12 +2773,6 @@
   },
   {
     "network": "45.90.95.245/32",
-    "continent_code": "EU",
-    "country_code": "AT",
-    "country_name": "Austria"
-  },
-  {
-    "network": "45.91.24.0/22",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"
@@ -6120,7 +6114,7 @@
     "country_name": "Austria"
   },
   {
-    "network": "62.240.135.8/29",
+    "network": "62.240.135.8/30",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"
@@ -6835,6 +6829,12 @@
   },
   {
     "network": "77.90.61.94/32",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
+    "network": "77.109.132.56/29",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"
@@ -8910,25 +8910,31 @@
     "country_name": "Austria"
   },
   {
-    "network": "83.216.48.40/29",
+    "network": "83.216.48.40/30",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"
   },
   {
-    "network": "83.216.48.48/30",
+    "network": "83.216.48.44/31",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"
   },
   {
-    "network": "83.216.48.54/31",
+    "network": "83.216.48.48/29",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"
   },
   {
-    "network": "83.216.48.56/29",
+    "network": "83.216.48.56/31",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
+    "network": "83.216.48.62/31",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"
@@ -10410,7 +10416,7 @@
     "country_name": "Austria"
   },
   {
-    "network": "87.85.172.0/23",
+    "network": "87.85.172.0/24",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"
@@ -10566,7 +10572,7 @@
     "country_name": "Austria"
   },
   {
-    "network": "87.251.69.0/26",
+    "network": "87.251.69.0/25",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"
@@ -13536,7 +13542,7 @@
     "country_name": "Austria"
   },
   {
-    "network": "94.194.228.0/22",
+    "network": "94.194.232.0/22",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"
@@ -13855,6 +13861,12 @@
   },
   {
     "network": "103.82.160.0/22",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
+    "network": "103.86.36.0/24",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"
@@ -20058,6 +20070,12 @@
     "country_name": "Austria"
   },
   {
+    "network": "159.173.96.0/24",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
     "network": "159.195.108.0/22",
     "continent_code": "EU",
     "country_code": "AT",
@@ -20874,7 +20892,49 @@
     "country_name": "Austria"
   },
   {
-    "network": "163.116.166.0/24",
+    "network": "163.116.166.0/26",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
+    "network": "163.116.166.64/27",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
+    "network": "163.116.166.96/32",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
+    "network": "163.116.166.98/31",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
+    "network": "163.116.166.100/30",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
+    "network": "163.116.166.104/29",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
+    "network": "163.116.166.112/28",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
+    "network": "163.116.166.128/25",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"
@@ -22039,12 +22099,6 @@
   },
   {
     "network": "185.37.104.0/22",
-    "continent_code": "EU",
-    "country_code": "AT",
-    "country_name": "Austria"
-  },
-  {
-    "network": "185.37.200.0/23",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"
@@ -47928,12 +47982,6 @@
     "country_name": "Austria"
   },
   {
-    "network": "2a07:cec0:8::/45",
-    "continent_code": "EU",
-    "country_code": "AT",
-    "country_name": "Austria"
-  },
-  {
     "network": "2a07:cec0:428::/45",
     "continent_code": "EU",
     "country_code": "AT",
@@ -53610,6 +53658,12 @@
     "country_name": "Austria"
   },
   {
+    "network": "2a07:cec0:c::/46",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
     "network": "2a07:cec0:424::/46",
     "continent_code": "EU",
     "country_code": "AT",
@@ -54433,6 +54487,12 @@
   },
   {
     "network": "2a07:6cc0:70::/47",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
+    "network": "2a07:cec0:a::/47",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"
@@ -58825,6 +58885,12 @@
   },
   {
     "network": "2a07:cec0:5::/48",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
+    "network": "2a07:cec0:8::/48",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"
@@ -67669,6 +67735,12 @@
   },
   {
     "network": "2001:470:1f0b:eea::/64",
+    "continent_code": "EU",
+    "country_code": "AT",
+    "country_name": "Austria"
+  },
+  {
+    "network": "2001:470:1f0b:f0f::/64",
     "continent_code": "EU",
     "country_code": "AT",
     "country_name": "Austria"

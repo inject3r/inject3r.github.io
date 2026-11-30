@@ -7328,14 +7328,6 @@
     "domain": "iseek.com.au"
   },
   {
-    "network": "103.72.202.0/23",
-    "asn": "9723",
-    "country_code": "AU",
-    "name": "ISEEK-AS-AP",
-    "org": "Iseek Communications Pty Ltd",
-    "domain": "iseek.com.au"
-  },
-  {
     "network": "103.95.77.0/24",
     "asn": "9723",
     "country_code": "AU",
@@ -54952,6 +54944,14 @@
     "domain": "gslnetworks.com.au"
   },
   {
+    "network": "212.30.63.0/24",
+    "asn": "137409",
+    "country_code": "AU",
+    "name": "GSLNETWORKS-AS-AP",
+    "org": "GSL Networks Pty LTD",
+    "domain": "gslnetworks.com.au"
+  },
+  {
     "network": "212.32.71.0/24",
     "asn": "137409",
     "country_code": "AU",
@@ -83712,14 +83712,6 @@
     "domain": "aapt.com.au"
   },
   {
-    "network": "2404:bf40:8442::/48",
-    "asn": "2764",
-    "country_code": "AU",
-    "name": "AAPT",
-    "org": "AAPT Limited",
-    "domain": "aapt.com.au"
-  },
-  {
     "network": "2404:bf40:84c2::/48",
     "asn": "2764",
     "country_code": "AU",
@@ -100168,14 +100160,6 @@
     "domain": "aussiebroadband.com.au"
   },
   {
-    "network": "44.31.235.0/24",
-    "asn": "4764",
-    "country_code": "AU",
-    "name": "AUSSIEFIBRE-AS-AP",
-    "org": "Aussie Fibre Pty Ltd",
-    "domain": "aussiebroadband.com.au"
-  },
-  {
     "network": "44.136.138.0/24",
     "asn": "4764",
     "country_code": "AU",
@@ -113672,7 +113656,23 @@
     "domain": "protonmail.com"
   },
   {
+    "network": "2a06:a004:f300::/44",
+    "asn": "214344",
+    "country_code": "AU",
+    "name": "Hanxun-Xu",
+    "org": "Hanxun Xu",
+    "domain": "protonmail.com"
+  },
+  {
     "network": "2a06:a004:f400::/44",
+    "asn": "214344",
+    "country_code": "AU",
+    "name": "Hanxun-Xu",
+    "org": "Hanxun Xu",
+    "domain": "protonmail.com"
+  },
+  {
+    "network": "2a06:a004:f500::/48",
     "asn": "214344",
     "country_code": "AU",
     "name": "Hanxun-Xu",
@@ -121776,7 +121776,7 @@
     "domain": ""
   },
   {
-    "network": "103.0.41.0/24",
+    "network": "103.0.44.0/24",
     "asn": "131074",
     "country_code": "AU",
     "name": "APNIC-JP-RD",
@@ -133552,6 +133552,46 @@
     "domain": "sahmri.com"
   },
   {
+    "network": "103.72.202.0/24",
+    "asn": "142125",
+    "country_code": "AU",
+    "name": "CAPTI-AS-AP",
+    "org": "Capti Networks Pty Ltd",
+    "domain": "capti.com.au"
+  },
+  {
+    "network": "103.72.203.0/24",
+    "asn": "142125",
+    "country_code": "AU",
+    "name": "CAPTI-AS-AP",
+    "org": "Capti Networks Pty Ltd",
+    "domain": "capti.com.au"
+  },
+  {
+    "network": "103.166.148.0/24",
+    "asn": "142125",
+    "country_code": "AU",
+    "name": "CAPTI-AS-AP",
+    "org": "Capti Networks Pty Ltd",
+    "domain": "capti.com.au"
+  },
+  {
+    "network": "103.166.149.0/24",
+    "asn": "142125",
+    "country_code": "AU",
+    "name": "CAPTI-AS-AP",
+    "org": "Capti Networks Pty Ltd",
+    "domain": "capti.com.au"
+  },
+  {
+    "network": "2001:df6:9380::/48",
+    "asn": "142125",
+    "country_code": "AU",
+    "name": "CAPTI-AS-AP",
+    "org": "Capti Networks Pty Ltd",
+    "domain": "capti.com.au"
+  },
+  {
     "network": "103.72.210.0/24",
     "asn": "132424",
     "country_code": "AU",
@@ -142696,23 +142736,7 @@
     "domain": "apcs.com.au"
   },
   {
-    "network": "210.79.17.0/24",
-    "asn": "45411",
-    "country_code": "AU",
-    "name": "APCSNET-AU",
-    "org": "Australia Power Control Systems",
-    "domain": "apcs.com.au"
-  },
-  {
     "network": "210.79.18.0/24",
-    "asn": "45411",
-    "country_code": "AU",
-    "name": "APCSNET-AU",
-    "org": "Australia Power Control Systems",
-    "domain": "apcs.com.au"
-  },
-  {
-    "network": "210.79.19.0/24",
     "asn": "45411",
     "country_code": "AU",
     "name": "APCSNET-AU",
@@ -144230,30 +144254,6 @@
     "name": "ALEXANDRINACOUNCIL-AS-AP",
     "org": "Alexandrina Council",
     "domain": "alexandrina.sa.gov.au"
-  },
-  {
-    "network": "103.166.148.0/24",
-    "asn": "142125",
-    "country_code": "AU",
-    "name": "CAPTI-AS-AP",
-    "org": "Capti Networks Pty Ltd",
-    "domain": "capti.com.au"
-  },
-  {
-    "network": "103.166.149.0/24",
-    "asn": "142125",
-    "country_code": "AU",
-    "name": "CAPTI-AS-AP",
-    "org": "Capti Networks Pty Ltd",
-    "domain": "capti.com.au"
-  },
-  {
-    "network": "2001:df6:9380::/48",
-    "asn": "142125",
-    "country_code": "AU",
-    "name": "CAPTI-AS-AP",
-    "org": "Capti Networks Pty Ltd",
-    "domain": "capti.com.au"
   },
   {
     "network": "103.166.165.0/24",
@@ -148446,6 +148446,14 @@
     "name": "BGPE-AS",
     "org": "Infininet Global Pty Ltd",
     "domain": "ixfabric.net"
+  },
+  {
+    "network": "103.248.51.0/24",
+    "asn": "24322",
+    "country_code": "AU",
+    "name": "INFININET-AS-AP",
+    "org": "Infininet Global Pty Ltd",
+    "domain": "infininet.com.au"
   },
   {
     "network": "103.248.128.0/22",
@@ -161664,14 +161672,6 @@
     "domain": "nexstream.com.au"
   },
   {
-    "network": "185.58.157.0/24",
-    "asn": "208063",
-    "country_code": "AU",
-    "name": "NEXSTREAM",
-    "org": "Nexstream Pty Ltd",
-    "domain": "nexstream.com.au"
-  },
-  {
     "network": "222.167.239.0/24",
     "asn": "208063",
     "country_code": "AU",
@@ -162504,6 +162504,14 @@
     "domain": "nab.com.au"
   },
   {
+    "network": "164.53.86.0/24",
+    "asn": "10235",
+    "country_code": "AU",
+    "name": "NAB-AS-AP",
+    "org": "National Australia Bank Limited",
+    "domain": "nab.com.au"
+  },
+  {
     "network": "164.53.92.0/24",
     "asn": "10235",
     "country_code": "AU",
@@ -162760,6 +162768,14 @@
     "domain": "nab.com.au"
   },
   {
+    "network": "164.53.224.0/22",
+    "asn": "10235",
+    "country_code": "AU",
+    "name": "NAB-AS-AP",
+    "org": "National Australia Bank Limited",
+    "domain": "nab.com.au"
+  },
+  {
     "network": "164.53.230.0/23",
     "asn": "10235",
     "country_code": "AU",
@@ -162809,6 +162825,30 @@
   },
   {
     "network": "164.53.246.0/24",
+    "asn": "10235",
+    "country_code": "AU",
+    "name": "NAB-AS-AP",
+    "org": "National Australia Bank Limited",
+    "domain": "nab.com.au"
+  },
+  {
+    "network": "164.53.252.0/24",
+    "asn": "10235",
+    "country_code": "AU",
+    "name": "NAB-AS-AP",
+    "org": "National Australia Bank Limited",
+    "domain": "nab.com.au"
+  },
+  {
+    "network": "164.53.254.0/24",
+    "asn": "10235",
+    "country_code": "AU",
+    "name": "NAB-AS-AP",
+    "org": "National Australia Bank Limited",
+    "domain": "nab.com.au"
+  },
+  {
+    "network": "203.8.32.0/19",
     "asn": "10235",
     "country_code": "AU",
     "name": "NAB-AS-AP",
@@ -167257,6 +167297,14 @@
   },
   {
     "network": "192.146.251.0/24",
+    "asn": "38302",
+    "country_code": "AU",
+    "name": "UNISYS-SYDMTF-AS-AP",
+    "org": "UNISYS AUSTRALIA PTY LIMITED",
+    "domain": "unisys.com"
+  },
+  {
+    "network": "192.207.96.0/23",
     "asn": "38302",
     "country_code": "AU",
     "name": "UNISYS-SYDMTF-AS-AP",
@@ -176014,14 +176062,6 @@
     "name": "NET-AN",
     "org": "ALEXANDER NICHOLSON",
     "domain": "apartment.coffee"
-  },
-  {
-    "network": "2a11:f2c0:ffe4::/47",
-    "asn": "197245",
-    "country_code": "AU",
-    "name": "patrick-fennell",
-    "org": "Patrick Fennell",
-    "domain": "zelenyy.info"
   },
   {
     "network": "2a12:e6c0:c::/48",

@@ -168,12 +168,6 @@
     "country_name": "Iraq"
   },
   {
-    "network": "31.57.52.0/24",
-    "continent_code": "AS",
-    "country_code": "IQ",
-    "country_name": "Iraq"
-  },
-  {
     "network": "31.59.101.0/24",
     "continent_code": "AS",
     "country_code": "IQ",
@@ -270,7 +264,13 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.236.122.0/28",
+    "network": "37.236.122.4/30",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "37.236.122.8/29",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -288,7 +288,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.236.124.4/30",
+    "network": "37.236.124.0/29",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -312,7 +312,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.236.132.4/31",
+    "network": "37.236.132.4/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -360,13 +360,13 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.236.151.64/30",
+    "network": "37.236.151.12/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "37.236.151.196/30",
+    "network": "37.236.151.192/29",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -402,19 +402,25 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.236.165.14/31",
+    "network": "37.236.165.20/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "37.236.165.26/31",
+    "network": "37.236.165.24/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
     "network": "37.236.165.38/31",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "37.236.165.40/29",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -486,13 +492,19 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.236.180.128/30",
+    "network": "37.236.180.128/29",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "37.236.180.160/29",
+    "network": "37.236.180.148/31",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "37.236.180.160/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -588,13 +600,19 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.236.212.4/31",
+    "network": "37.236.212.4/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
     "network": "37.236.212.18/31",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "37.236.213.18/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -804,13 +822,19 @@
     "country_name": "Iraq"
   },
   {
+    "network": "37.237.163.230/31",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
     "network": "37.237.163.242/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "37.237.164.64/28",
+    "network": "37.237.164.72/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -858,7 +882,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.237.167.184/29",
+    "network": "37.237.167.186/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -906,7 +930,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.237.197.16/30",
+    "network": "37.237.197.18/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -918,13 +942,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.237.198.60/30",
-    "continent_code": "AS",
-    "country_code": "IQ",
-    "country_name": "Iraq"
-  },
-  {
-    "network": "37.237.198.98/31",
+    "network": "37.237.198.56/29",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -1038,7 +1056,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.32.12/30",
+    "network": "37.238.32.8/29",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -1050,43 +1068,31 @@
     "country_name": "Iraq"
   },
   {
+    "network": "37.238.35.24/29",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
     "network": "37.238.37.0/24",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.38.4/31",
+    "network": "37.238.38.8/29",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.38.10/31",
+    "network": "37.238.38.128/29",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.38.12/30",
-    "continent_code": "AS",
-    "country_code": "IQ",
-    "country_name": "Iraq"
-  },
-  {
-    "network": "37.238.38.128/30",
-    "continent_code": "AS",
-    "country_code": "IQ",
-    "country_name": "Iraq"
-  },
-  {
-    "network": "37.238.38.138/31",
-    "continent_code": "AS",
-    "country_code": "IQ",
-    "country_name": "Iraq"
-  },
-  {
-    "network": "37.238.38.192/29",
+    "network": "37.238.38.136/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -1110,7 +1116,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.54.8/29",
+    "network": "37.238.54.12/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -1140,7 +1146,13 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.58.22/31",
+    "network": "37.238.58.20/30",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "37.238.58.26/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -1194,7 +1206,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.75.184/29",
+    "network": "37.238.75.176/28",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -1224,19 +1236,31 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.89.8/29",
+    "network": "37.238.89.0/28",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.90.0/29",
+    "network": "37.238.90.4/31",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "37.238.90.8/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
     "network": "37.238.90.12/31",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "37.238.90.16/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -1332,7 +1356,13 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.101.144/30",
+    "network": "37.238.101.120/30",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "37.238.101.146/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -1440,13 +1470,19 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.103.80/29",
+    "network": "37.238.103.84/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.103.116/31",
+    "network": "37.238.103.104/31",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "37.238.103.116/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -1458,7 +1494,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.103.192/31",
+    "network": "37.238.103.172/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -1482,7 +1518,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.106.64/26",
+    "network": "37.238.106.66/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -1512,13 +1548,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.111.134/31",
-    "continent_code": "AS",
-    "country_code": "IQ",
-    "country_name": "Iraq"
-  },
-  {
-    "network": "37.238.111.136/31",
+    "network": "37.238.111.136/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -1578,7 +1608,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.161.0/26",
+    "network": "37.238.161.32/27",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -1680,7 +1710,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.238.191.12/30",
+    "network": "37.238.191.14/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -1926,7 +1956,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.239.148.216/29",
+    "network": "37.239.148.208/28",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -1986,7 +2016,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.239.171.24/29",
+    "network": "37.239.171.24/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2016,7 +2046,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.239.174.116/30",
+    "network": "37.239.174.116/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2136,7 +2166,13 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.239.211.144/28",
+    "network": "37.239.211.144/31",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "37.239.211.148/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2148,7 +2184,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.239.214.140/31",
+    "network": "37.239.214.140/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2196,13 +2232,13 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.239.225.22/31",
+    "network": "37.239.228.0/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "37.239.228.0/29",
+    "network": "37.239.228.6/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2244,19 +2280,19 @@
     "country_name": "Iraq"
   },
   {
-    "network": "37.239.235.0/29",
+    "network": "37.239.235.4/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "37.239.235.10/31",
+    "network": "37.239.235.20/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "37.239.235.16/28",
+    "network": "37.239.235.24/29",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2299,6 +2335,12 @@
   },
   {
     "network": "37.239.246.0/23",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "37.239.251.4/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2352,13 +2394,19 @@
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.228.96/30",
+    "network": "38.3.228.98/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.228.108/30",
+    "network": "38.3.228.100/31",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "38.3.228.108/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2376,19 +2424,25 @@
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.228.148/30",
+    "network": "38.3.228.150/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.228.152/30",
+    "network": "38.3.228.152/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
     "network": "38.3.228.160/31",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "38.3.228.174/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2418,13 +2472,19 @@
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.229.2/31",
+    "network": "38.3.229.12/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.229.14/31",
+    "network": "38.3.229.42/31",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "38.3.229.48/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2436,7 +2496,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.229.80/29",
+    "network": "38.3.229.80/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2448,7 +2508,13 @@
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.229.120/30",
+    "network": "38.3.229.104/31",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "38.3.229.132/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2472,19 +2538,25 @@
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.229.224/30",
+    "network": "38.3.229.226/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.229.232/29",
+    "network": "38.3.229.232/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.229.240/29",
+    "network": "38.3.229.244/30",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "38.3.230.4/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2496,7 +2568,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.230.28/31",
+    "network": "38.3.230.28/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2520,13 +2592,19 @@
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.230.80/29",
+    "network": "38.3.230.76/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.230.106/31",
+    "network": "38.3.230.80/31",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "38.3.230.104/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2538,13 +2616,13 @@
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.230.140/30",
+    "network": "38.3.230.140/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.230.148/30",
+    "network": "38.3.230.144/28",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2556,13 +2634,13 @@
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.230.190/31",
+    "network": "38.3.230.188/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.230.216/30",
+    "network": "38.3.230.216/29",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2586,7 +2664,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.231.12/31",
+    "network": "38.3.231.12/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2616,13 +2694,13 @@
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.231.66/31",
+    "network": "38.3.231.72/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.231.72/30",
+    "network": "38.3.231.80/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2659,12 +2737,6 @@
   },
   {
     "network": "38.3.231.160/29",
-    "continent_code": "AS",
-    "country_code": "IQ",
-    "country_name": "Iraq"
-  },
-  {
-    "network": "38.3.231.174/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -2712,13 +2784,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "38.3.231.228/31",
-    "continent_code": "AS",
-    "country_code": "IQ",
-    "country_name": "Iraq"
-  },
-  {
-    "network": "38.3.231.238/31",
+    "network": "38.3.231.236/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -3390,7 +3456,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "79.135.105.56/30",
+    "network": "79.135.105.58/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -3523,6 +3589,12 @@
   },
   {
     "network": "81.90.16.0/24",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "81.90.17.16/28",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -4344,7 +4416,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "104.28.106.80/31",
+    "network": "104.28.106.80/30",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -7560,7 +7632,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "217.142.31.12/30",
+    "network": "217.142.31.8/29",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -7572,7 +7644,7 @@
     "country_name": "Iraq"
   },
   {
-    "network": "217.142.31.52/31",
+    "network": "217.142.31.44/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -7584,19 +7656,13 @@
     "country_name": "Iraq"
   },
   {
-    "network": "217.142.31.64/31",
+    "network": "217.142.31.64/29",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
   },
   {
-    "network": "217.142.31.68/30",
-    "continent_code": "AS",
-    "country_code": "IQ",
-    "country_name": "Iraq"
-  },
-  {
-    "network": "217.142.31.106/31",
+    "network": "217.142.31.100/31",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -8215,6 +8281,24 @@
   },
   {
     "network": "2a14:f80::/29",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "2a14:1680::/29",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "2a14:1780::/29",
+    "continent_code": "AS",
+    "country_code": "IQ",
+    "country_name": "Iraq"
+  },
+  {
+    "network": "2a14:1940::/29",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
@@ -10705,12 +10789,6 @@
   },
   {
     "network": "2a02:26f7:df4c:4740::/61",
-    "continent_code": "AS",
-    "country_code": "IQ",
-    "country_name": "Iraq"
-  },
-  {
-    "network": "2001:470:24:24c::/63",
     "continent_code": "AS",
     "country_code": "IQ",
     "country_name": "Iraq"
