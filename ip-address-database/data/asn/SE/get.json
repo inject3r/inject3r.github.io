@@ -4312,6 +4312,14 @@
     "domain": "84grams.se"
   },
   {
+    "network": "192.176.25.0/24",
+    "asn": "57630",
+    "country_code": "SE",
+    "name": "AS-84GRAMS",
+    "org": "84 Grams AB",
+    "domain": "84grams.se"
+  },
+  {
     "network": "193.180.92.0/24",
     "asn": "57630",
     "country_code": "SE",
@@ -4345,6 +4353,14 @@
   },
   {
     "network": "193.183.59.0/24",
+    "asn": "57630",
+    "country_code": "SE",
+    "name": "AS-84GRAMS",
+    "org": "84 Grams AB",
+    "domain": "84grams.se"
+  },
+  {
+    "network": "193.183.212.0/22",
     "asn": "57630",
     "country_code": "SE",
     "name": "AS-84GRAMS",
@@ -11969,14 +11985,6 @@
   },
   {
     "network": "80.239.224.0/19",
-    "asn": "1299",
-    "country_code": "SE",
-    "name": "TWELVE99",
-    "org": "Arelion Sweden AB",
-    "domain": "twelve99.net"
-  },
-  {
-    "network": "83.168.124.0/24",
     "asn": "1299",
     "country_code": "SE",
     "name": "TWELVE99",
@@ -20044,7 +20052,7 @@
     "asn": "44136",
     "country_code": "SE",
     "name": "ASODERLAND",
-    "org": "ODERLAND Webbhotell AB",
+    "org": "Oderland Webbhotell AB",
     "domain": "as44136.net"
   },
   {
@@ -20052,7 +20060,7 @@
     "asn": "44136",
     "country_code": "SE",
     "name": "ASODERLAND",
-    "org": "ODERLAND Webbhotell AB",
+    "org": "Oderland Webbhotell AB",
     "domain": "as44136.net"
   },
   {
@@ -20060,7 +20068,7 @@
     "asn": "44136",
     "country_code": "SE",
     "name": "ASODERLAND",
-    "org": "ODERLAND Webbhotell AB",
+    "org": "Oderland Webbhotell AB",
     "domain": "as44136.net"
   },
   {
@@ -20068,7 +20076,7 @@
     "asn": "44136",
     "country_code": "SE",
     "name": "ASODERLAND",
-    "org": "ODERLAND Webbhotell AB",
+    "org": "Oderland Webbhotell AB",
     "domain": "as44136.net"
   },
   {
@@ -20076,7 +20084,7 @@
     "asn": "44136",
     "country_code": "SE",
     "name": "ASODERLAND",
-    "org": "ODERLAND Webbhotell AB",
+    "org": "Oderland Webbhotell AB",
     "domain": "as44136.net"
   },
   {
@@ -20166,6 +20174,110 @@
     "name": "valvea-as",
     "org": "Valvea AB",
     "domain": "valvea.se"
+  },
+  {
+    "network": "46.32.156.0/22",
+    "asn": "6797",
+    "country_code": "SE",
+    "name": "GLOBALCONNECT-NET",
+    "org": "GlobalConnect AB",
+    "domain": "ip-only.net"
+  },
+  {
+    "network": "62.12.32.0/20",
+    "asn": "6797",
+    "country_code": "SE",
+    "name": "GLOBALCONNECT-NET",
+    "org": "GlobalConnect AB",
+    "domain": "ip-only.net"
+  },
+  {
+    "network": "62.12.48.0/21",
+    "asn": "6797",
+    "country_code": "SE",
+    "name": "GLOBALCONNECT-NET",
+    "org": "GlobalConnect AB",
+    "domain": "ip-only.net"
+  },
+  {
+    "network": "87.104.192.0/19",
+    "asn": "6797",
+    "country_code": "SE",
+    "name": "GLOBALCONNECT-NET",
+    "org": "GlobalConnect AB",
+    "domain": "ip-only.net"
+  },
+  {
+    "network": "87.104.224.0/21",
+    "asn": "6797",
+    "country_code": "SE",
+    "name": "GLOBALCONNECT-NET",
+    "org": "GlobalConnect AB",
+    "domain": "ip-only.net"
+  },
+  {
+    "network": "87.104.233.0/24",
+    "asn": "6797",
+    "country_code": "SE",
+    "name": "GLOBALCONNECT-NET",
+    "org": "GlobalConnect AB",
+    "domain": "ip-only.net"
+  },
+  {
+    "network": "87.104.234.0/23",
+    "asn": "6797",
+    "country_code": "SE",
+    "name": "GLOBALCONNECT-NET",
+    "org": "GlobalConnect AB",
+    "domain": "ip-only.net"
+  },
+  {
+    "network": "87.104.236.0/22",
+    "asn": "6797",
+    "country_code": "SE",
+    "name": "GLOBALCONNECT-NET",
+    "org": "GlobalConnect AB",
+    "domain": "ip-only.net"
+  },
+  {
+    "network": "91.198.227.0/24",
+    "asn": "6797",
+    "country_code": "SE",
+    "name": "GLOBALCONNECT-NET",
+    "org": "GlobalConnect AB",
+    "domain": "ip-only.net"
+  },
+  {
+    "network": "195.93.182.0/23",
+    "asn": "6797",
+    "country_code": "SE",
+    "name": "GLOBALCONNECT-NET",
+    "org": "GlobalConnect AB",
+    "domain": "ip-only.net"
+  },
+  {
+    "network": "2a00:4961::/32",
+    "asn": "6797",
+    "country_code": "SE",
+    "name": "GLOBALCONNECT-NET",
+    "org": "GlobalConnect AB",
+    "domain": "ip-only.net"
+  },
+  {
+    "network": "2a02:18f::/32",
+    "asn": "6797",
+    "country_code": "SE",
+    "name": "GLOBALCONNECT-NET",
+    "org": "GlobalConnect AB",
+    "domain": "ip-only.net"
+  },
+  {
+    "network": "2a02:460::/32",
+    "asn": "6797",
+    "country_code": "SE",
+    "name": "GLOBALCONNECT-NET",
+    "org": "GlobalConnect AB",
+    "domain": "ip-only.net"
   },
   {
     "network": "46.39.96.0/19",
@@ -22805,7 +22917,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "84.17.192.0/19",
@@ -22813,7 +22925,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "89.255.240.0/21",
@@ -22821,7 +22933,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "91.215.92.0/22",
@@ -22829,7 +22941,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "91.218.204.0/22",
@@ -22837,7 +22949,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "158.105.167.0/24",
@@ -22845,7 +22957,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "185.29.112.0/22",
@@ -22853,7 +22965,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "185.134.92.0/22",
@@ -22861,7 +22973,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "192.36.189.0/24",
@@ -22869,7 +22981,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "192.121.173.0/24",
@@ -22877,7 +22989,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "192.165.73.0/24",
@@ -22885,7 +22997,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "193.182.224.0/22",
@@ -22893,7 +23005,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "194.14.1.0/24",
@@ -22901,7 +23013,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "194.14.78.0/24",
@@ -22909,7 +23021,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "194.14.172.0/24",
@@ -22917,7 +23029,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "194.103.224.0/22",
@@ -22925,7 +23037,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "213.108.96.0/21",
@@ -22933,7 +23045,7 @@
     "country_code": "SE",
     "name": "Advania-IMP-SE",
     "org": "Advania Sverige AB",
-    "domain": "advania.se"
+    "domain": "advania.net"
   },
   {
     "network": "77.72.224.0/21",
@@ -23134,22 +23246,6 @@
     "name": "NETNOD-IX",
     "org": "Netnod AB",
     "domain": "netnod.se"
-  },
-  {
-    "network": "77.80.128.0/17",
-    "asn": "25037",
-    "country_code": "SE",
-    "name": "Dreamhack",
-    "org": "EFG Sweden AB",
-    "domain": "dreamhack.se"
-  },
-  {
-    "network": "2a05:2242::/32",
-    "asn": "25037",
-    "country_code": "SE",
-    "name": "Dreamhack",
-    "org": "EFG Sweden AB",
-    "domain": "dreamhack.se"
   },
   {
     "network": "77.80.253.0/24",
@@ -26163,7 +26259,7 @@
     "network": "81.94.160.0/21",
     "asn": "51929",
     "country_code": "SE",
-    "name": "ITM-SE",
+    "name": "ADVANIA-ITM-SE",
     "org": "Advania Sverige AB",
     "domain": "advania.se"
   },
@@ -26171,7 +26267,7 @@
     "network": "81.94.168.0/23",
     "asn": "51929",
     "country_code": "SE",
-    "name": "ITM-SE",
+    "name": "ADVANIA-ITM-SE",
     "org": "Advania Sverige AB",
     "domain": "advania.se"
   },
@@ -26179,7 +26275,7 @@
     "network": "81.94.170.0/23",
     "asn": "51929",
     "country_code": "SE",
-    "name": "ITM-SE",
+    "name": "ADVANIA-ITM-SE",
     "org": "Advania Sverige AB",
     "domain": "advania.se"
   },
@@ -26187,7 +26283,7 @@
     "network": "81.94.172.0/22",
     "asn": "51929",
     "country_code": "SE",
-    "name": "ITM-SE",
+    "name": "ADVANIA-ITM-SE",
     "org": "Advania Sverige AB",
     "domain": "advania.se"
   },
@@ -26195,7 +26291,7 @@
     "network": "81.94.172.0/23",
     "asn": "51929",
     "country_code": "SE",
-    "name": "ITM-SE",
+    "name": "ADVANIA-ITM-SE",
     "org": "Advania Sverige AB",
     "domain": "advania.se"
   },
@@ -26203,7 +26299,7 @@
     "network": "81.94.174.0/23",
     "asn": "51929",
     "country_code": "SE",
-    "name": "ITM-SE",
+    "name": "ADVANIA-ITM-SE",
     "org": "Advania Sverige AB",
     "domain": "advania.se"
   },
@@ -26211,7 +26307,7 @@
     "network": "185.58.76.0/22",
     "asn": "51929",
     "country_code": "SE",
-    "name": "ITM-SE",
+    "name": "ADVANIA-ITM-SE",
     "org": "Advania Sverige AB",
     "domain": "advania.se"
   },
@@ -26219,7 +26315,7 @@
     "network": "193.180.206.0/24",
     "asn": "51929",
     "country_code": "SE",
-    "name": "ITM-SE",
+    "name": "ADVANIA-ITM-SE",
     "org": "Advania Sverige AB",
     "domain": "advania.se"
   },
@@ -26227,7 +26323,7 @@
     "network": "193.183.200.0/22",
     "asn": "51929",
     "country_code": "SE",
-    "name": "ITM-SE",
+    "name": "ADVANIA-ITM-SE",
     "org": "Advania Sverige AB",
     "domain": "advania.se"
   },
@@ -27446,70 +27542,6 @@
     "name": "AS-DCO",
     "org": "Vetenskapsradet / SUNET",
     "domain": "sunet.se"
-  },
-  {
-    "network": "87.104.224.0/21",
-    "asn": "6797",
-    "country_code": "SE",
-    "name": "GLOBALCONNECT-NET",
-    "org": "GlobalConnect AB",
-    "domain": "ip-only.net"
-  },
-  {
-    "network": "87.104.233.0/24",
-    "asn": "6797",
-    "country_code": "SE",
-    "name": "GLOBALCONNECT-NET",
-    "org": "GlobalConnect AB",
-    "domain": "ip-only.net"
-  },
-  {
-    "network": "87.104.234.0/23",
-    "asn": "6797",
-    "country_code": "SE",
-    "name": "GLOBALCONNECT-NET",
-    "org": "GlobalConnect AB",
-    "domain": "ip-only.net"
-  },
-  {
-    "network": "87.104.236.0/22",
-    "asn": "6797",
-    "country_code": "SE",
-    "name": "GLOBALCONNECT-NET",
-    "org": "GlobalConnect AB",
-    "domain": "ip-only.net"
-  },
-  {
-    "network": "91.198.227.0/24",
-    "asn": "6797",
-    "country_code": "SE",
-    "name": "GLOBALCONNECT-NET",
-    "org": "GlobalConnect AB",
-    "domain": "ip-only.net"
-  },
-  {
-    "network": "2a00:4961::/32",
-    "asn": "6797",
-    "country_code": "SE",
-    "name": "GLOBALCONNECT-NET",
-    "org": "GlobalConnect AB",
-    "domain": "ip-only.net"
-  },
-  {
-    "network": "2a02:18f::/32",
-    "asn": "6797",
-    "country_code": "SE",
-    "name": "GLOBALCONNECT-NET",
-    "org": "GlobalConnect AB",
-    "domain": "ip-only.net"
-  },
-  {
-    "network": "2a02:460::/32",
-    "asn": "6797",
-    "country_code": "SE",
-    "name": "GLOBALCONNECT-NET",
-    "org": "GlobalConnect AB",
-    "domain": "ip-only.net"
   },
   {
     "network": "87.237.152.0/22",
@@ -34545,14 +34577,6 @@
   },
   {
     "network": "185.102.101.0/24",
-    "asn": "201641",
-    "country_code": "SE",
-    "name": "SVT",
-    "org": "Sveriges Television Aktiebolag",
-    "domain": "svt.se"
-  },
-  {
-    "network": "185.102.103.0/24",
     "asn": "201641",
     "country_code": "SE",
     "name": "SVT",
@@ -43342,14 +43366,6 @@
     "name": "ARCTIC-TERN-SWEDEN",
     "org": "Kria Elinarbur",
     "domain": "kria.tel"
-  },
-  {
-    "network": "2a0b:4e07:2f0::/44",
-    "asn": "219367",
-    "country_code": "SE",
-    "name": "PITEA-AS",
-    "org": "Andreas Fornberg",
-    "domain": "pitea.xyz"
   },
   {
     "network": "2a0b:4e07:2f0::/48",

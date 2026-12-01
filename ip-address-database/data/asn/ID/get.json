@@ -46064,14 +46064,6 @@
     "domain": "telkom.co.id"
   },
   {
-    "network": "2001:4488:6007::/48",
-    "asn": "7713",
-    "country_code": "ID",
-    "name": "telkomnet-as-ap",
-    "org": "Telekomunikasi Indonesia (PT)",
-    "domain": "telkom.co.id"
-  },
-  {
     "network": "2001:4488:7001::/48",
     "asn": "7713",
     "country_code": "ID",
@@ -58768,7 +58760,7 @@
     "domain": "xl.co.id"
   },
   {
-    "network": "2400:9800:a7e0::/45",
+    "network": "2400:9800:a7e0::/44",
     "asn": "24203",
     "country_code": "ID",
     "name": "NAPXLNET-AS-ID",
@@ -60894,6 +60886,22 @@
     "name": "IDNIC-IDCLOUDHOST-AS-ID",
     "org": "PT Cloud Hosting Indonesia",
     "domain": "idcloudhost.com"
+  },
+  {
+    "network": "27.112.98.0/24",
+    "asn": "154986",
+    "country_code": "ID",
+    "name": "IDNIC-BARAYANET-ID",
+    "org": "PT BARAYA SOLUSI NETWORK",
+    "domain": "baraya.net.id"
+  },
+  {
+    "network": "27.112.99.0/24",
+    "asn": "154986",
+    "country_code": "ID",
+    "name": "IDNIC-BARAYANET-ID",
+    "org": "PT BARAYA SOLUSI NETWORK",
+    "domain": "baraya.net.id"
   },
   {
     "network": "27.121.80.0/24",
@@ -68400,6 +68408,14 @@
     "domain": "ikada.co.id"
   },
   {
+    "network": "79.182.32.0/24",
+    "asn": "141968",
+    "country_code": "ID",
+    "name": "IDNIC-IKADA-AS-ID",
+    "org": "Indonesia Network Information Center",
+    "domain": "ikada.co.id"
+  },
+  {
     "network": "82.25.62.0/24",
     "asn": "141968",
     "country_code": "ID",
@@ -68593,6 +68609,14 @@
   },
   {
     "network": "162.4.17.0/24",
+    "asn": "141968",
+    "country_code": "ID",
+    "name": "IDNIC-IKADA-AS-ID",
+    "org": "Indonesia Network Information Center",
+    "domain": "ikada.co.id"
+  },
+  {
+    "network": "164.37.217.0/24",
     "asn": "141968",
     "country_code": "ID",
     "name": "IDNIC-IKADA-AS-ID",
@@ -78856,6 +78880,22 @@
     "domain": "globalasta.id"
   },
   {
+    "network": "38.45.228.0/22",
+    "asn": "152396",
+    "country_code": "ID",
+    "name": "IDNIC-ATT-AS-ID",
+    "org": "Indonesia Network Information Center",
+    "domain": "mvhome.id"
+  },
+  {
+    "network": "157.15.46.0/23",
+    "asn": "152396",
+    "country_code": "ID",
+    "name": "IDNIC-ATT-AS-ID",
+    "org": "Indonesia Network Information Center",
+    "domain": "mvhome.id"
+  },
+  {
     "network": "38.47.64.0/23",
     "asn": "59134",
     "country_code": "ID",
@@ -80832,14 +80872,6 @@
     "domain": "gelamnet.com"
   },
   {
-    "network": "38.134.45.0/24",
-    "asn": "152023",
-    "country_code": "ID",
-    "name": "IDNIC-GELAMNET-AS-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "gelamnet.com"
-  },
-  {
     "network": "45.123.143.0/24",
     "asn": "152023",
     "country_code": "ID",
@@ -82353,6 +82385,14 @@
   },
   {
     "network": "38.190.149.0/24",
+    "asn": "154123",
+    "country_code": "ID",
+    "name": "IDNIC-RAYUNET-AS-ID",
+    "org": "PT Rayunet Broadcast Solution",
+    "domain": "rayunet.id"
+  },
+  {
+    "network": "38.246.178.0/24",
     "asn": "154123",
     "country_code": "ID",
     "name": "IDNIC-RAYUNET-AS-ID",
@@ -91304,6 +91344,14 @@
     "domain": "medialintas.com"
   },
   {
+    "network": "103.8.224.0/22",
+    "asn": "45312",
+    "country_code": "ID",
+    "name": "MLD-ID",
+    "org": "PT MEDIA LINTAS DATA",
+    "domain": "medialintas.com"
+  },
+  {
     "network": "103.14.44.0/23",
     "asn": "45312",
     "country_code": "ID",
@@ -91344,6 +91392,14 @@
     "domain": "medialintas.com"
   },
   {
+    "network": "103.29.120.0/22",
+    "asn": "45312",
+    "country_code": "ID",
+    "name": "MLD-ID",
+    "org": "PT MEDIA LINTAS DATA",
+    "domain": "medialintas.com"
+  },
+  {
     "network": "103.134.66.0/23",
     "asn": "45312",
     "country_code": "ID",
@@ -91361,6 +91417,14 @@
   },
   {
     "network": "103.134.67.0/24",
+    "asn": "45312",
+    "country_code": "ID",
+    "name": "MLD-ID",
+    "org": "PT MEDIA LINTAS DATA",
+    "domain": "medialintas.com"
+  },
+  {
+    "network": "103.227.220.0/22",
     "asn": "45312",
     "country_code": "ID",
     "name": "MLD-ID",
@@ -91481,6 +91545,14 @@
   },
   {
     "network": "202.81.62.0/24",
+    "asn": "45312",
+    "country_code": "ID",
+    "name": "MLD-ID",
+    "org": "PT MEDIA LINTAS DATA",
+    "domain": "medialintas.com"
+  },
+  {
+    "network": "202.94.80.0/24",
     "asn": "45312",
     "country_code": "ID",
     "name": "MLD-ID",
@@ -99048,14 +99120,6 @@
     "domain": "jsn.net.id"
   },
   {
-    "network": "2400:4ec0:8800::/48",
-    "asn": "64300",
-    "country_code": "ID",
-    "name": "JSN-AS-ID",
-    "org": "PT JARINGANKU SARANA NUSANTARA",
-    "domain": "jsn.net.id"
-  },
-  {
     "network": "2400:4ec0:8805::/48",
     "asn": "64300",
     "country_code": "ID",
@@ -99601,86 +99665,6 @@
   },
   {
     "network": "2400:4ec0:8849::/48",
-    "asn": "64300",
-    "country_code": "ID",
-    "name": "JSN-AS-ID",
-    "org": "PT JARINGANKU SARANA NUSANTARA",
-    "domain": "jsn.net.id"
-  },
-  {
-    "network": "2400:4ec0:8858::/48",
-    "asn": "64300",
-    "country_code": "ID",
-    "name": "JSN-AS-ID",
-    "org": "PT JARINGANKU SARANA NUSANTARA",
-    "domain": "jsn.net.id"
-  },
-  {
-    "network": "2400:4ec0:8859::/48",
-    "asn": "64300",
-    "country_code": "ID",
-    "name": "JSN-AS-ID",
-    "org": "PT JARINGANKU SARANA NUSANTARA",
-    "domain": "jsn.net.id"
-  },
-  {
-    "network": "2400:4ec0:8860::/48",
-    "asn": "64300",
-    "country_code": "ID",
-    "name": "JSN-AS-ID",
-    "org": "PT JARINGANKU SARANA NUSANTARA",
-    "domain": "jsn.net.id"
-  },
-  {
-    "network": "2400:4ec0:8861::/48",
-    "asn": "64300",
-    "country_code": "ID",
-    "name": "JSN-AS-ID",
-    "org": "PT JARINGANKU SARANA NUSANTARA",
-    "domain": "jsn.net.id"
-  },
-  {
-    "network": "2400:4ec0:8863::/48",
-    "asn": "64300",
-    "country_code": "ID",
-    "name": "JSN-AS-ID",
-    "org": "PT JARINGANKU SARANA NUSANTARA",
-    "domain": "jsn.net.id"
-  },
-  {
-    "network": "2400:4ec0:8869::/48",
-    "asn": "64300",
-    "country_code": "ID",
-    "name": "JSN-AS-ID",
-    "org": "PT JARINGANKU SARANA NUSANTARA",
-    "domain": "jsn.net.id"
-  },
-  {
-    "network": "2400:4ec0:8873::/48",
-    "asn": "64300",
-    "country_code": "ID",
-    "name": "JSN-AS-ID",
-    "org": "PT JARINGANKU SARANA NUSANTARA",
-    "domain": "jsn.net.id"
-  },
-  {
-    "network": "2400:4ec0:8875::/48",
-    "asn": "64300",
-    "country_code": "ID",
-    "name": "JSN-AS-ID",
-    "org": "PT JARINGANKU SARANA NUSANTARA",
-    "domain": "jsn.net.id"
-  },
-  {
-    "network": "2400:4ec0:8882::/48",
-    "asn": "64300",
-    "country_code": "ID",
-    "name": "JSN-AS-ID",
-    "org": "PT JARINGANKU SARANA NUSANTARA",
-    "domain": "jsn.net.id"
-  },
-  {
-    "network": "2400:4ec0:88a0::/48",
     "asn": "64300",
     "country_code": "ID",
     "name": "JSN-AS-ID",
@@ -104672,14 +104656,6 @@
     "domain": "biz.net.id"
   },
   {
-    "network": "117.102.118.0/24",
-    "asn": "17451",
-    "country_code": "ID",
-    "name": "BIZNET-AS-AP",
-    "org": "BIZNET NETWORKS",
-    "domain": "biz.net.id"
-  },
-  {
     "network": "117.102.119.0/24",
     "asn": "17451",
     "country_code": "ID",
@@ -108584,6 +108560,14 @@
     "domain": "biz.net.id"
   },
   {
+    "network": "2404:8000:108d::/48",
+    "asn": "17451",
+    "country_code": "ID",
+    "name": "BIZNET-AS-AP",
+    "org": "BIZNET NETWORKS",
+    "domain": "biz.net.id"
+  },
+  {
     "network": "2404:8000:1095::/48",
     "asn": "17451",
     "country_code": "ID",
@@ -108961,6 +108945,22 @@
   },
   {
     "network": "2404:8000:144e::/48",
+    "asn": "17451",
+    "country_code": "ID",
+    "name": "BIZNET-AS-AP",
+    "org": "BIZNET NETWORKS",
+    "domain": "biz.net.id"
+  },
+  {
+    "network": "2404:8000:144f::/48",
+    "asn": "17451",
+    "country_code": "ID",
+    "name": "BIZNET-AS-AP",
+    "org": "BIZNET NETWORKS",
+    "domain": "biz.net.id"
+  },
+  {
+    "network": "2404:8000:1450::/48",
     "asn": "17451",
     "country_code": "ID",
     "name": "BIZNET-AS-AP",
@@ -116376,6 +116376,14 @@
     "domain": "solusi.net.id"
   },
   {
+    "network": "154.8.102.0/24",
+    "asn": "17995",
+    "country_code": "ID",
+    "name": "SOLUSINET-AS-ID",
+    "org": "PT iForte Global Internet",
+    "domain": "solusi.net.id"
+  },
+  {
     "network": "154.8.103.0/24",
     "asn": "17995",
     "country_code": "ID",
@@ -117441,14 +117449,6 @@
   },
   {
     "network": "103.19.78.0/24",
-    "asn": "149359",
-    "country_code": "ID",
-    "name": "IDNIC-PDM-AS-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "pdm.net.id"
-  },
-  {
-    "network": "103.19.79.0/24",
     "asn": "149359",
     "country_code": "ID",
     "name": "IDNIC-PDM-AS-ID",
@@ -124592,22 +124592,6 @@
     "domain": "kkp.go.id"
   },
   {
-    "network": "103.93.190.0/24",
-    "asn": "58488",
-    "country_code": "ID",
-    "name": "IDNIC-KKP-AS-ID",
-    "org": "PUSDATIN KKP",
-    "domain": "kkp.go.id"
-  },
-  {
-    "network": "103.93.191.0/24",
-    "asn": "58488",
-    "country_code": "ID",
-    "name": "IDNIC-KKP-AS-ID",
-    "org": "PUSDATIN KKP",
-    "domain": "kkp.go.id"
-  },
-  {
     "network": "150.107.143.0/24",
     "asn": "58488",
     "country_code": "ID",
@@ -129056,14 +129040,6 @@
     "domain": "ptindotek.co.id"
   },
   {
-    "network": "103.121.123.0/24",
-    "asn": "150187",
-    "country_code": "ID",
-    "name": "IDNIC-JOGLO-AS-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "ptindotek.co.id"
-  },
-  {
     "network": "157.15.73.0/24",
     "asn": "150187",
     "country_code": "ID",
@@ -131573,7 +131549,7 @@
     "country_code": "ID",
     "name": "ADAUNET-AS-ID",
     "org": "PT Adau Putra Network",
-    "domain": "adau-network.com"
+    "domain": "adau.net.id"
   },
   {
     "network": "103.24.213.0/24",
@@ -131581,7 +131557,7 @@
     "country_code": "ID",
     "name": "ADAUNET-AS-ID",
     "org": "PT Adau Putra Network",
-    "domain": "adau-network.com"
+    "domain": "adau.net.id"
   },
   {
     "network": "103.24.214.0/24",
@@ -131589,7 +131565,7 @@
     "country_code": "ID",
     "name": "ADAUNET-AS-ID",
     "org": "PT Adau Putra Network",
-    "domain": "adau-network.com"
+    "domain": "adau.net.id"
   },
   {
     "network": "103.24.215.0/24",
@@ -131597,7 +131573,7 @@
     "country_code": "ID",
     "name": "ADAUNET-AS-ID",
     "org": "PT Adau Putra Network",
-    "domain": "adau-network.com"
+    "domain": "adau.net.id"
   },
   {
     "network": "2406:e900::/48",
@@ -131605,7 +131581,7 @@
     "country_code": "ID",
     "name": "ADAUNET-AS-ID",
     "org": "PT Adau Putra Network",
-    "domain": "adau-network.com"
+    "domain": "adau.net.id"
   },
   {
     "network": "103.25.54.0/24",
@@ -132032,7 +132008,39 @@
     "domain": "b-link.co.id"
   },
   {
+    "network": "103.25.208.0/24",
+    "asn": "132653",
+    "country_code": "ID",
+    "name": "B-LINK-AS-ID",
+    "org": "PT Transdata Sejahtera",
+    "domain": "b-link.co.id"
+  },
+  {
+    "network": "103.25.209.0/24",
+    "asn": "132653",
+    "country_code": "ID",
+    "name": "B-LINK-AS-ID",
+    "org": "PT Transdata Sejahtera",
+    "domain": "b-link.co.id"
+  },
+  {
     "network": "103.25.210.0/23",
+    "asn": "132653",
+    "country_code": "ID",
+    "name": "B-LINK-AS-ID",
+    "org": "PT Transdata Sejahtera",
+    "domain": "b-link.co.id"
+  },
+  {
+    "network": "103.25.210.0/24",
+    "asn": "132653",
+    "country_code": "ID",
+    "name": "B-LINK-AS-ID",
+    "org": "PT Transdata Sejahtera",
+    "domain": "b-link.co.id"
+  },
+  {
+    "network": "103.25.211.0/24",
     "asn": "132653",
     "country_code": "ID",
     "name": "B-LINK-AS-ID",
@@ -142992,14 +143000,6 @@
     "domain": ""
   },
   {
-    "network": "144.79.82.0/24",
-    "asn": "64316",
-    "country_code": "ID",
-    "name": "IDNIC-RADENFATAH-AS-ID",
-    "org": "Universitas Islam Negeri Raden Fatah Palembang",
-    "domain": ""
-  },
-  {
     "network": "103.84.200.0/24",
     "asn": "136095",
     "country_code": "ID",
@@ -147872,6 +147872,46 @@
     "domain": "inisaja.id"
   },
   {
+    "network": "2406:be40:b15a::/48",
+    "asn": "138818",
+    "country_code": "ID",
+    "name": "IIS-AS-ID",
+    "org": "Indonesia Network Information Center",
+    "domain": "inisaja.id"
+  },
+  {
+    "network": "2406:be40:babe::/48",
+    "asn": "138818",
+    "country_code": "ID",
+    "name": "IIS-AS-ID",
+    "org": "Indonesia Network Information Center",
+    "domain": "inisaja.id"
+  },
+  {
+    "network": "2406:be40:cafe::/48",
+    "asn": "138818",
+    "country_code": "ID",
+    "name": "IIS-AS-ID",
+    "org": "Indonesia Network Information Center",
+    "domain": "inisaja.id"
+  },
+  {
+    "network": "2406:be40:dead::/48",
+    "asn": "138818",
+    "country_code": "ID",
+    "name": "IIS-AS-ID",
+    "org": "Indonesia Network Information Center",
+    "domain": "inisaja.id"
+  },
+  {
+    "network": "2406:be40:ebe5::/48",
+    "asn": "138818",
+    "country_code": "ID",
+    "name": "IIS-AS-ID",
+    "org": "Indonesia Network Information Center",
+    "domain": "inisaja.id"
+  },
+  {
     "network": "103.103.144.0/24",
     "asn": "136861",
     "country_code": "ID",
@@ -148313,6 +148353,14 @@
   },
   {
     "network": "110.35.85.0/24",
+    "asn": "17727",
+    "country_code": "ID",
+    "name": "NAPINFO-AS-AP",
+    "org": "PT. NAP Info Lintas Nusa",
+    "domain": "nap.net.id"
+  },
+  {
+    "network": "154.18.204.0/23",
     "asn": "17727",
     "country_code": "ID",
     "name": "NAPINFO-AS-AP",
@@ -149966,6 +150014,22 @@
     "name": "IDNIC-SANBE-AS-ID",
     "org": "Indonesia Network Information Center",
     "domain": "sanbe-farma.com"
+  },
+  {
+    "network": "103.111.218.0/24",
+    "asn": "137323",
+    "country_code": "ID",
+    "name": "IDNIC-PEMPROVPAPUABARAT-AS-ID",
+    "org": "Indonesia Network Information Center",
+    "domain": "pemprovpapuabarat.com"
+  },
+  {
+    "network": "103.111.219.0/24",
+    "asn": "137323",
+    "country_code": "ID",
+    "name": "IDNIC-PEMPROVPAPUABARAT-AS-ID",
+    "org": "Indonesia Network Information Center",
+    "domain": "pemprovpapuabarat.com"
   },
   {
     "network": "103.111.248.0/24",
@@ -151734,6 +151798,14 @@
     "name": "IDNIC-STIKOMSURABAYA-AS-ID",
     "org": "Indonesia Network Information Center",
     "domain": "stikom.edu"
+  },
+  {
+    "network": "103.121.123.0/24",
+    "asn": "138059",
+    "country_code": "ID",
+    "name": "IDNIC-PEMKAB-PURWOREJO-AS-ID",
+    "org": "Indonesia Network Information Center",
+    "domain": "purworejokab.go.id"
   },
   {
     "network": "103.121.159.0/24",
@@ -156574,14 +156646,6 @@
     "name": "IDNIC-NINJA-AS-ID",
     "org": "Indonesia Network Information Center",
     "domain": "ninjaserver.co.id"
-  },
-  {
-    "network": "103.143.196.0/24",
-    "asn": "139409",
-    "country_code": "ID",
-    "name": "JERNIHNETWORK-AS-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "jernihmultikomunikasi.net.id"
   },
   {
     "network": "103.143.197.0/24",
@@ -164456,6 +164520,14 @@
     "domain": "eastmedia.id"
   },
   {
+    "network": "103.213.128.0/24",
+    "asn": "141114",
+    "country_code": "ID",
+    "name": "EASTMEDIA-AS-ID",
+    "org": "Indonesia Network Information Center",
+    "domain": "eastmedia.id"
+  },
+  {
     "network": "202.90.195.0/24",
     "asn": "141114",
     "country_code": "ID",
@@ -166112,14 +166184,6 @@
     "domain": "sandya.net.id"
   },
   {
-    "network": "103.161.129.0/24",
-    "asn": "150536",
-    "country_code": "ID",
-    "name": "IDNIC-PMN-AS-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "polarindomedia.co.id"
-  },
-  {
     "network": "103.161.130.0/23",
     "asn": "141613",
     "country_code": "ID",
@@ -166857,14 +166921,6 @@
   },
   {
     "network": "110.50.87.0/24",
-    "asn": "17670",
-    "country_code": "ID",
-    "name": "MNCKABELMEDIACOM-ID",
-    "org": "PT. MNC Kabel Mediacom",
-    "domain": "mncplaymedia.com"
-  },
-  {
-    "network": "123.253.235.0/24",
     "asn": "17670",
     "country_code": "ID",
     "name": "MNCKABELMEDIACOM-ID",
@@ -171544,14 +171600,6 @@
     "domain": "smunet.co.id"
   },
   {
-    "network": "103.173.164.0/24",
-    "asn": "147081",
-    "country_code": "ID",
-    "name": "IDNIC-PUSATNET-AS-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "pusatnet.id"
-  },
-  {
     "network": "103.173.165.0/24",
     "asn": "147081",
     "country_code": "ID",
@@ -172385,14 +172433,6 @@
   },
   {
     "network": "103.177.144.0/23",
-    "asn": "147155",
-    "country_code": "ID",
-    "name": "IDNIC-GATEWAYNET-AS-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "gatewaynet.id"
-  },
-  {
-    "network": "2001:df0:3a40::/48",
     "asn": "147155",
     "country_code": "ID",
     "name": "IDNIC-GATEWAYNET-AS-ID",
@@ -175232,22 +175272,6 @@
     "domain": "pratama-komunika.com"
   },
   {
-    "network": "103.189.112.0/24",
-    "asn": "149896",
-    "country_code": "ID",
-    "name": "IDNIC-AZKYAL-AS-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "azkyalnetwork.com"
-  },
-  {
-    "network": "103.189.113.0/24",
-    "asn": "149896",
-    "country_code": "ID",
-    "name": "IDNIC-AZKYAL-AS-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "azkyalnetwork.com"
-  },
-  {
     "network": "103.189.114.0/24",
     "asn": "149753",
     "country_code": "ID",
@@ -175902,14 +175926,6 @@
     "name": "IDNIC-UINSUSKA-AS-ID",
     "org": "Universitas Islam Negeri Suska Riau",
     "domain": "uinsuska.ac.id"
-  },
-  {
-    "network": "103.193.146.0/24",
-    "asn": "150986",
-    "country_code": "ID",
-    "name": "IDNIC-ALTAFOCUSMEDIACENTER-AS-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "altafocus.id"
   },
   {
     "network": "103.193.147.0/24",
@@ -178840,6 +178856,14 @@
     "domain": "datelindo.com"
   },
   {
+    "network": "103.239.165.0/24",
+    "asn": "131719",
+    "country_code": "ID",
+    "name": "IDNIC-PROVSS-AS-ID",
+    "org": "Dinas Perhubungan Kominfo Provinsi Sumatera Selatan",
+    "domain": "elnus.net.id"
+  },
+  {
     "network": "103.240.0.0/24",
     "asn": "151596",
     "country_code": "ID",
@@ -181529,6 +181553,14 @@
   },
   {
     "network": "117.102.102.0/24",
+    "asn": "38060",
+    "country_code": "ID",
+    "name": "BIZNET-IXP-INA-AP",
+    "org": "BIZNET",
+    "domain": "biznetnetworks.com"
+  },
+  {
+    "network": "117.102.118.0/24",
     "asn": "38060",
     "country_code": "ID",
     "name": "BIZNET-IXP-INA-AP",
@@ -189016,30 +189048,6 @@
     "domain": "pika.net.id"
   },
   {
-    "network": "117.103.174.0/23",
-    "asn": "38506",
-    "country_code": "ID",
-    "name": "PIKANET-AS-ID",
-    "org": "PT Pika Media Komunika",
-    "domain": "pika.net.id"
-  },
-  {
-    "network": "117.103.174.0/24",
-    "asn": "38506",
-    "country_code": "ID",
-    "name": "PIKANET-AS-ID",
-    "org": "PT Pika Media Komunika",
-    "domain": "pika.net.id"
-  },
-  {
-    "network": "117.103.175.0/24",
-    "asn": "38506",
-    "country_code": "ID",
-    "name": "PIKANET-AS-ID",
-    "org": "PT Pika Media Komunika",
-    "domain": "pika.net.id"
-  },
-  {
     "network": "2406:9300::/32",
     "asn": "38506",
     "country_code": "ID",
@@ -193296,30 +193304,6 @@
     "domain": "pekanbaru.go.id"
   },
   {
-    "network": "151.158.240.0/23",
-    "asn": "154527",
-    "country_code": "ID",
-    "name": "IDNIC-MIKROLINKNET-AS-ID",
-    "org": "PT Mikrolink Elektra Data",
-    "domain": "mikrolink.id"
-  },
-  {
-    "network": "151.158.240.0/24",
-    "asn": "154527",
-    "country_code": "ID",
-    "name": "IDNIC-MIKROLINKNET-AS-ID",
-    "org": "PT Mikrolink Elektra Data",
-    "domain": "mikrolink.id"
-  },
-  {
-    "network": "151.158.241.0/24",
-    "asn": "154527",
-    "country_code": "ID",
-    "name": "IDNIC-MIKROLINKNET-AS-ID",
-    "org": "PT Mikrolink Elektra Data",
-    "domain": "mikrolink.id"
-  },
-  {
     "network": "151.158.250.0/24",
     "asn": "142566",
     "country_code": "ID",
@@ -193513,22 +193497,6 @@
   },
   {
     "network": "153.60.144.0/23",
-    "asn": "149877",
-    "country_code": "ID",
-    "name": "IJE-AS-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "weave.co.id"
-  },
-  {
-    "network": "153.60.188.0/23",
-    "asn": "149877",
-    "country_code": "ID",
-    "name": "IJE-AS-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "weave.co.id"
-  },
-  {
-    "network": "153.60.190.0/23",
     "asn": "149877",
     "country_code": "ID",
     "name": "IJE-AS-ID",
@@ -193854,14 +193822,6 @@
     "name": "SHEEPNET-AS-ID",
     "org": "Indonesia Network Information Center",
     "domain": "sheepnet.id"
-  },
-  {
-    "network": "157.15.46.0/23",
-    "asn": "152396",
-    "country_code": "ID",
-    "name": "IDNIC-ATT-AS-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "mvhome.id"
   },
   {
     "network": "157.15.64.0/24",
@@ -195376,6 +195336,14 @@
     "domain": "ptdsm.net"
   },
   {
+    "network": "160.19.165.0/24",
+    "asn": "152779",
+    "country_code": "ID",
+    "name": "IDNIC-DSI-AS-ID",
+    "org": "Indonesia Network Information Center",
+    "domain": "deltanet.co.id"
+  },
+  {
     "network": "160.19.176.0/24",
     "asn": "153083",
     "country_code": "ID",
@@ -196136,14 +196104,6 @@
     "domain": "maxlink.net.id"
   },
   {
-    "network": "160.25.45.0/24",
-    "asn": "153069",
-    "country_code": "ID",
-    "name": "IDNIC-AKJINDO-AS-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "akjindo.com"
-  },
-  {
     "network": "160.25.46.0/23",
     "asn": "153059",
     "country_code": "ID",
@@ -196616,14 +196576,6 @@
     "domain": "routemedia.id"
   },
   {
-    "network": "160.25.248.0/24",
-    "asn": "153091",
-    "country_code": "ID",
-    "name": "IDNIC-BERKAHID-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "berkahjaringannusantara.id"
-  },
-  {
     "network": "160.30.25.0/24",
     "asn": "153176",
     "country_code": "ID",
@@ -196982,6 +196934,14 @@
     "name": "IDNIC-RPNET-AS-ID",
     "org": "Indonesia Network Information Center",
     "domain": "creativenusantara.com"
+  },
+  {
+    "network": "160.191.62.0/24",
+    "asn": "153137",
+    "country_code": "ID",
+    "name": "IDNIC-MULTIINTERLINKTEKNIK-AS-ID",
+    "org": "Indonesia Network Information Center",
+    "domain": "multiinterlinkteknik.com"
   },
   {
     "network": "160.191.63.0/24",
@@ -197470,6 +197430,22 @@
     "name": "IDNIC-VIALINK-ID",
     "org": "PT VIALINK TEKNOLOGI DIGITAL",
     "domain": "vialinkteknologidigital.id"
+  },
+  {
+    "network": "160.236.106.0/24",
+    "asn": "134776",
+    "country_code": "ID",
+    "name": "IDNIC-MERKO-AS-ID",
+    "org": "PT Merko Network Indonesia",
+    "domain": "merko.id"
+  },
+  {
+    "network": "2001:df7:34c0::/48",
+    "asn": "134776",
+    "country_code": "ID",
+    "name": "IDNIC-MERKO-AS-ID",
+    "org": "PT Merko Network Indonesia",
+    "domain": "merko.id"
   },
   {
     "network": "160.236.114.0/23",
@@ -198030,22 +198006,6 @@
     "name": "IDNIC-STARLIGHTNETWORK-AS-ID",
     "org": "PT Bintang Jaringan Indonesia",
     "domain": "starlightnetwork.id"
-  },
-  {
-    "network": "161.248.152.0/24",
-    "asn": "153151",
-    "country_code": "ID",
-    "name": "IDNIC-DIAPA-AS-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "diapa.id"
-  },
-  {
-    "network": "161.248.153.0/24",
-    "asn": "153151",
-    "country_code": "ID",
-    "name": "IDNIC-DIAPA-AS-ID",
-    "org": "Indonesia Network Information Center",
-    "domain": "diapa.id"
   },
   {
     "network": "161.248.158.0/24",
@@ -198680,38 +198640,6 @@
     "domain": "garudaakses.net"
   },
   {
-    "network": "163.52.154.0/23",
-    "asn": "154905",
-    "country_code": "ID",
-    "name": "IDNIC-SINADATA-NET-ID",
-    "org": "PT Sina Data Bersama",
-    "domain": "sinadata.id"
-  },
-  {
-    "network": "163.52.154.0/24",
-    "asn": "154905",
-    "country_code": "ID",
-    "name": "IDNIC-SINADATA-NET-ID",
-    "org": "PT Sina Data Bersama",
-    "domain": "sinadata.id"
-  },
-  {
-    "network": "163.52.155.0/24",
-    "asn": "154905",
-    "country_code": "ID",
-    "name": "IDNIC-SINADATA-NET-ID",
-    "org": "PT Sina Data Bersama",
-    "domain": "sinadata.id"
-  },
-  {
-    "network": "2001:df7:7d40::/48",
-    "asn": "154905",
-    "country_code": "ID",
-    "name": "IDNIC-SINADATA-NET-ID",
-    "org": "PT Sina Data Bersama",
-    "domain": "sinadata.id"
-  },
-  {
     "network": "163.52.157.0/24",
     "asn": "154912",
     "country_code": "ID",
@@ -198784,6 +198712,14 @@
     "domain": "armeda.id"
   },
   {
+    "network": "2001:df7:8140::/48",
+    "asn": "154914",
+    "country_code": "ID",
+    "name": "IDNIC-ARMEDA-ID",
+    "org": "PT ARUS MEDIA DATA",
+    "domain": "armeda.id"
+  },
+  {
     "network": "163.52.175.0/24",
     "asn": "154929",
     "country_code": "ID",
@@ -198824,6 +198760,14 @@
     "domain": "infinitynet.id"
   },
   {
+    "network": "163.52.200.0/24",
+    "asn": "154926",
+    "country_code": "ID",
+    "name": "IDNIC-DIGNET-ID",
+    "org": "PT Durroh Inti Global Network",
+    "domain": "dignet.id"
+  },
+  {
     "network": "163.52.201.0/24",
     "asn": "154926",
     "country_code": "ID",
@@ -198862,14 +198806,6 @@
     "name": "IDNIC-KHANSA-ID",
     "org": "PT Khansa Lipu Solusindo",
     "domain": "khansalipusolusindo.id"
-  },
-  {
-    "network": "163.52.228.0/24",
-    "asn": "154941",
-    "country_code": "ID",
-    "name": "IDNIC-JINORA-ID",
-    "org": "PT Jaringan Inovasi Nusantara",
-    "domain": "jinora.id"
   },
   {
     "network": "163.52.229.0/24",
@@ -199478,22 +199414,6 @@
     "name": "IDNIC-GARUDALINK-AS-ID",
     "org": "PT Garuda Network Nusantara Sinergi",
     "domain": "garuda-link.co.id"
-  },
-  {
-    "network": "163.128.195.0/24",
-    "asn": "154607",
-    "country_code": "ID",
-    "name": "IDNIC-EXAFIBER-ID",
-    "org": "PT EXTREME AKSES TELEKOMUNIKASI",
-    "domain": "exafiber.id"
-  },
-  {
-    "network": "2001:df6:e740::/48",
-    "asn": "154607",
-    "country_code": "ID",
-    "name": "IDNIC-EXAFIBER-ID",
-    "org": "PT EXTREME AKSES TELEKOMUNIKASI",
-    "domain": "exafiber.id"
   },
   {
     "network": "163.128.198.0/24",
@@ -201590,22 +201510,6 @@
     "name": "IDNIC-DISKOMINFOKABKAIMANA-AS-ID",
     "org": "Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Kaimana",
     "domain": "kaimanakab.go.id"
-  },
-  {
-    "network": "192.203.208.0/24",
-    "asn": "141171",
-    "country_code": "ID",
-    "name": "IDNIC-SLN-ID",
-    "org": "PT Sakti Lintas Nusantara",
-    "domain": "saktinet.co.id"
-  },
-  {
-    "network": "2001:df7:9ec0::/48",
-    "asn": "141171",
-    "country_code": "ID",
-    "name": "IDNIC-SLN-ID",
-    "org": "PT Sakti Lintas Nusantara",
-    "domain": "saktinet.co.id"
   },
   {
     "network": "192.207.254.0/24",
@@ -208153,6 +208057,22 @@
   },
   {
     "network": "2a14:7581:4343::/48",
+    "asn": "44817",
+    "country_code": "ID",
+    "name": "AS-RHZAHRA",
+    "org": "M Alhuda",
+    "domain": "hostkita.net"
+  },
+  {
+    "network": "2a14:7581:4540::/48",
+    "asn": "44817",
+    "country_code": "ID",
+    "name": "AS-RHZAHRA",
+    "org": "M Alhuda",
+    "domain": "hostkita.net"
+  },
+  {
+    "network": "2a14:7581:4545::/48",
     "asn": "44817",
     "country_code": "ID",
     "name": "AS-RHZAHRA",

@@ -1,6 +1,22 @@
 [
   {
-    "network": "2602:f24d::/40",
+    "network": "2602:f24d::/48",
+    "asn": "403239",
+    "country_code": "US",
+    "name": "ALIINET",
+    "org": "Ali'i Cyber",
+    "domain": "aliicyber.com"
+  },
+  {
+    "network": "2602:f24d:1::/48",
+    "asn": "403239",
+    "country_code": "US",
+    "name": "ALIINET",
+    "org": "Ali'i Cyber",
+    "domain": "aliicyber.com"
+  },
+  {
+    "network": "2602:f24d:2::/48",
     "asn": "403239",
     "country_code": "US",
     "name": "ALIINET",

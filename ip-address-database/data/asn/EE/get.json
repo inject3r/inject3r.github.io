@@ -4240,14 +4240,6 @@
     "domain": "bluevps.com"
   },
   {
-    "network": "140.225.199.0/24",
-    "asn": "62005",
-    "country_code": "EE",
-    "name": "BV-EU-AS",
-    "org": "BlueVPS OU",
-    "domain": "bluevps.com"
-  },
-  {
     "network": "146.19.49.0/24",
     "asn": "62005",
     "country_code": "EE",
@@ -4929,6 +4921,14 @@
   },
   {
     "network": "193.93.55.0/24",
+    "asn": "48539",
+    "country_code": "EE",
+    "name": "bifrost-systems",
+    "org": "Bifrost Systems OU",
+    "domain": "bifrost.systems"
+  },
+  {
+    "network": "193.108.105.0/24",
     "asn": "48539",
     "country_code": "EE",
     "name": "bifrost-systems",
@@ -10024,46 +10024,6 @@
     "domain": "eenet.ee"
   },
   {
-    "network": "45.14.167.0/24",
-    "asn": "215955",
-    "country_code": "EE",
-    "name": "ALTEASYSTEMS-AS",
-    "org": "ALTEASYSTEMS OU",
-    "domain": "alteasystems.com"
-  },
-  {
-    "network": "82.21.199.0/24",
-    "asn": "215955",
-    "country_code": "EE",
-    "name": "ALTEASYSTEMS-AS",
-    "org": "ALTEASYSTEMS OU",
-    "domain": "alteasystems.com"
-  },
-  {
-    "network": "82.29.110.0/24",
-    "asn": "215955",
-    "country_code": "EE",
-    "name": "ALTEASYSTEMS-AS",
-    "org": "ALTEASYSTEMS OU",
-    "domain": "alteasystems.com"
-  },
-  {
-    "network": "82.29.111.0/24",
-    "asn": "215955",
-    "country_code": "EE",
-    "name": "ALTEASYSTEMS-AS",
-    "org": "ALTEASYSTEMS OU",
-    "domain": "alteasystems.com"
-  },
-  {
-    "network": "82.39.149.0/24",
-    "asn": "215955",
-    "country_code": "EE",
-    "name": "ALTEASYSTEMS-AS",
-    "org": "ALTEASYSTEMS OU",
-    "domain": "alteasystems.com"
-  },
-  {
     "network": "45.67.18.0/24",
     "asn": "209537",
     "country_code": "EE",
@@ -10707,7 +10667,7 @@
     "network": "45.129.164.0/24",
     "asn": "49191",
     "country_code": "EE",
-    "name": "SOFTERIUM-AS",
+    "name": "PLEXELO-AS",
     "org": "Global Software Investment OU",
     "domain": "hmara.cloud"
   },
@@ -10715,7 +10675,7 @@
     "network": "185.190.249.0/24",
     "asn": "49191",
     "country_code": "EE",
-    "name": "SOFTERIUM-AS",
+    "name": "PLEXELO-AS",
     "org": "Global Software Investment OU",
     "domain": "hmara.cloud"
   },
@@ -10723,7 +10683,7 @@
     "network": "2a07:ddc0::/48",
     "asn": "49191",
     "country_code": "EE",
-    "name": "SOFTERIUM-AS",
+    "name": "PLEXELO-AS",
     "org": "Global Software Investment OU",
     "domain": "hmara.cloud"
   },
@@ -10731,7 +10691,7 @@
     "network": "2a07:ddc0:1::/48",
     "asn": "49191",
     "country_code": "EE",
-    "name": "SOFTERIUM-AS",
+    "name": "PLEXELO-AS",
     "org": "Global Software Investment OU",
     "domain": "hmara.cloud"
   },
@@ -10739,7 +10699,7 @@
     "network": "2a07:ddc0:2::/48",
     "asn": "49191",
     "country_code": "EE",
-    "name": "SOFTERIUM-AS",
+    "name": "PLEXELO-AS",
     "org": "Global Software Investment OU",
     "domain": "hmara.cloud"
   },
@@ -10747,7 +10707,7 @@
     "network": "2a07:ddc0:3::/48",
     "asn": "49191",
     "country_code": "EE",
-    "name": "SOFTERIUM-AS",
+    "name": "PLEXELO-AS",
     "org": "Global Software Investment OU",
     "domain": "hmara.cloud"
   },
@@ -12030,6 +11990,38 @@
     "name": "MurphyHolding",
     "org": "MurphyHolding OU",
     "domain": "proton.me"
+  },
+  {
+    "network": "82.21.199.0/24",
+    "asn": "215955",
+    "country_code": "EE",
+    "name": "ALTEASYSTEMS-AS",
+    "org": "ALTEASYSTEMS OU",
+    "domain": "alteasystems.com"
+  },
+  {
+    "network": "82.29.110.0/24",
+    "asn": "215955",
+    "country_code": "EE",
+    "name": "ALTEASYSTEMS-AS",
+    "org": "ALTEASYSTEMS OU",
+    "domain": "alteasystems.com"
+  },
+  {
+    "network": "82.29.111.0/24",
+    "asn": "215955",
+    "country_code": "EE",
+    "name": "ALTEASYSTEMS-AS",
+    "org": "ALTEASYSTEMS OU",
+    "domain": "alteasystems.com"
+  },
+  {
+    "network": "82.39.149.0/24",
+    "asn": "215955",
+    "country_code": "EE",
+    "name": "ALTEASYSTEMS-AS",
+    "org": "ALTEASYSTEMS OU",
+    "domain": "alteasystems.com"
   },
   {
     "network": "82.39.111.0/24",
@@ -14308,7 +14300,7 @@
     "asn": "200804",
     "country_code": "EE",
     "name": "NSS",
-    "org": "OU NORTHSIDE SOLUTIONS",
+    "org": "OSAUHING NORTHSIDE SOLUTIONS",
     "domain": "nss.ee"
   },
   {
@@ -14316,7 +14308,7 @@
     "asn": "200804",
     "country_code": "EE",
     "name": "NSS",
-    "org": "OU NORTHSIDE SOLUTIONS",
+    "org": "OSAUHING NORTHSIDE SOLUTIONS",
     "domain": "nss.ee"
   },
   {

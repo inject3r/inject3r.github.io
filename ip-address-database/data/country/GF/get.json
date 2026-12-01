@@ -84,13 +84,13 @@
     "country_name": "French Guiana"
   },
   {
-    "network": "82.123.128.0/20",
+    "network": "82.123.128.0/19",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
   },
   {
-    "network": "82.123.152.0/21",
+    "network": "82.123.168.0/21",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -102,7 +102,31 @@
     "country_name": "French Guiana"
   },
   {
-    "network": "82.123.240.0/20",
+    "network": "82.123.200.0/21",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "82.123.232.0/21",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "82.123.240.0/21",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "82.123.248.0/22",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "82.123.252.0/23",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -294,6 +318,24 @@
     "country_name": "French Guiana"
   },
   {
+    "network": "90.82.56.152/32",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "90.82.56.172/32",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "90.82.58.4/30",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
     "network": "90.96.190.212/32",
     "continent_code": "SA",
     "country_code": "GF",
@@ -306,43 +348,13 @@
     "country_name": "French Guiana"
   },
   {
-    "network": "92.142.16.0/24",
+    "network": "92.142.24.0/21",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
   },
   {
-    "network": "92.142.28.0/22",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.34.0/24",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.36.0/23",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.38.0/24",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.40.0/22",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.46.0/23",
+    "network": "92.142.32.0/20",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -354,91 +366,7 @@
     "country_name": "French Guiana"
   },
   {
-    "network": "92.142.64.0/21",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.88.0/21",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.96.0/20",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.112.0/21",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.120.0/26",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.120.64/28",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.120.80/30",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.120.85/32",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.120.86/31",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.120.88/29",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.120.96/27",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.120.128/25",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.121.0/24",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.122.0/23",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "92.142.124.0/22",
+    "network": "92.142.64.0/18",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -505,6 +433,12 @@
   },
   {
     "network": "93.176.58.0/25",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "93.176.58.128/26",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -648,12 +582,6 @@
     "country_name": "French Guiana"
   },
   {
-    "network": "109.62.24.0/21",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
     "network": "109.62.56.0/21",
     "continent_code": "SA",
     "country_code": "GF",
@@ -726,7 +654,55 @@
     "country_name": "French Guiana"
   },
   {
+    "network": "140.248.57.79/32",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "140.248.58.79/32",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "140.248.59.79/32",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "140.248.60.79/32",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "140.248.61.79/32",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "140.248.62.79/32",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "140.248.63.79/32",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
     "network": "143.246.176.81/32",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "143.246.176.82/32",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -739,12 +715,6 @@
   },
   {
     "network": "148.227.102.0/23",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "150.48.178.218/31",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -816,6 +786,12 @@
     "country_name": "French Guiana"
   },
   {
+    "network": "185.21.215.0/24",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
     "network": "185.198.10.123/32",
     "continent_code": "SA",
     "country_code": "GF",
@@ -840,7 +816,19 @@
     "country_name": "French Guiana"
   },
   {
+    "network": "188.115.76.0/22",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
     "network": "188.115.80.0/22",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "188.115.112.0/22",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -865,6 +853,24 @@
   },
   {
     "network": "193.220.95.0/24",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "193.248.17.0/24",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "193.248.64.0/20",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "193.251.163.194/31",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -972,25 +978,19 @@
     "country_name": "French Guiana"
   },
   {
+    "network": "2a01:cb20:8000::/34",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
     "network": "2a01:cde0:c000::/34",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
   },
   {
-    "network": "2a01:cb20:a000::/35",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
     "network": "2a01:cb20:e000::/35",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "2a01:cb20:9000::/36",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -1008,7 +1008,7 @@
     "country_name": "French Guiana"
   },
   {
-    "network": "2a01:cb20:8800::/37",
+    "network": "2a01:cb20:c800::/37",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -1020,13 +1020,7 @@
     "country_name": "French Guiana"
   },
   {
-    "network": "2a01:cb20:8400::/38",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "2a01:cb20:8200::/39",
+    "network": "2a01:cb20:c400::/38",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -1050,25 +1044,7 @@
     "country_name": "French Guiana"
   },
   {
-    "network": "2a01:cb20:8100::/40",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
     "network": "2a04:1d41:c800::/40",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "2a04:1d42:c800::/40",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "2a04:1d43:c800::/40",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -1087,12 +1063,6 @@
   },
   {
     "network": "2a04:1d46:c800::/40",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "2a04:1d47:c800::/40",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -1123,12 +1093,6 @@
   },
   {
     "network": "2a14:2d45:4f00::/40",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "2a01:cb20:8080::/41",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -1231,12 +1195,6 @@
   },
   {
     "network": "2a0a:6044:f488::/46",
-    "continent_code": "SA",
-    "country_code": "GF",
-    "country_name": "French Guiana"
-  },
-  {
-    "network": "2607:8940:257e::/47",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -1404,13 +1362,49 @@
     "country_name": "French Guiana"
   },
   {
-    "network": "2a0c:9a40:95b4:c000::/52",
+    "network": "2a04:4e41:4024:f000::/52",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
   },
   {
-    "network": "2607:8940:4200:a500::/56",
+    "network": "2a04:4e41:4034:f000::/52",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "2a04:4e41:4044:f000::/52",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "2a04:4e41:4054:f000::/52",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "2a04:4e41:4064:f000::/52",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "2a04:4e41:4074:f000::/52",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "2a04:4e41:4084:f000::/52",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "2a0c:9a40:95b4:c000::/52",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"

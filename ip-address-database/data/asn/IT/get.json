@@ -6400,22 +6400,6 @@
     "domain": "novaconn.it"
   },
   {
-    "network": "82.22.0.0/24",
-    "asn": "203462",
-    "country_code": "IT",
-    "name": "asnovaconn",
-    "org": "NOVACONN SRL",
-    "domain": "novaconn.it"
-  },
-  {
-    "network": "82.22.1.0/24",
-    "asn": "203462",
-    "country_code": "IT",
-    "name": "asnovaconn",
-    "org": "NOVACONN SRL",
-    "domain": "novaconn.it"
-  },
-  {
     "network": "185.134.68.0/22",
     "asn": "203462",
     "country_code": "IT",
@@ -12456,14 +12440,6 @@
     "domain": ""
   },
   {
-    "network": "193.104.86.0/24",
-    "asn": "3269",
-    "country_code": "IT",
-    "name": "ASN-IBSNAZ",
-    "org": "Telecom Italia S.p.A.",
-    "domain": ""
-  },
-  {
     "network": "193.110.151.0/24",
     "asn": "3269",
     "country_code": "IT",
@@ -15416,14 +15392,6 @@
     "domain": "rfcom.it"
   },
   {
-    "network": "2a07:f380::/29",
-    "asn": "198800",
-    "country_code": "IT",
-    "name": "PKLOSS",
-    "org": "RXT Srl",
-    "domain": "rfcom.it"
-  },
-  {
     "network": "5.42.144.0/22",
     "asn": "50627",
     "country_code": "IT",
@@ -16209,6 +16177,14 @@
   },
   {
     "network": "41.92.250.0/24",
+    "asn": "29286",
+    "country_code": "IT",
+    "name": "SKYLOGIC-AS",
+    "org": "SKYLOGIC S.P.A.",
+    "domain": "skylogic.it"
+  },
+  {
+    "network": "41.92.251.0/24",
     "asn": "29286",
     "country_code": "IT",
     "name": "SKYLOGIC-AS",
@@ -17024,6 +17000,14 @@
     "domain": "skylogic.it"
   },
   {
+    "network": "95.210.4.0/24",
+    "asn": "29286",
+    "country_code": "IT",
+    "name": "SKYLOGIC-AS",
+    "org": "SKYLOGIC S.P.A.",
+    "domain": "skylogic.it"
+  },
+  {
     "network": "95.210.5.0/24",
     "asn": "29286",
     "country_code": "IT",
@@ -17209,6 +17193,14 @@
   },
   {
     "network": "95.210.61.0/24",
+    "asn": "29286",
+    "country_code": "IT",
+    "name": "SKYLOGIC-AS",
+    "org": "SKYLOGIC S.P.A.",
+    "domain": "skylogic.it"
+  },
+  {
+    "network": "95.210.63.0/24",
     "asn": "29286",
     "country_code": "IT",
     "name": "SKYLOGIC-AS",
@@ -18129,6 +18121,14 @@
   },
   {
     "network": "2a00:ca0::/32",
+    "asn": "29286",
+    "country_code": "IT",
+    "name": "SKYLOGIC-AS",
+    "org": "SKYLOGIC S.P.A.",
+    "domain": "skylogic.it"
+  },
+  {
+    "network": "2a00:ca0:2000::/48",
     "asn": "29286",
     "country_code": "IT",
     "name": "SKYLOGIC-AS",
@@ -25312,7 +25312,39 @@
     "domain": "isiline.net"
   },
   {
+    "network": "213.144.64.0/24",
+    "asn": "13113",
+    "country_code": "IT",
+    "name": "ISILINE-AS",
+    "org": "ISI Line srl",
+    "domain": "isiline.net"
+  },
+  {
+    "network": "213.144.68.0/24",
+    "asn": "13113",
+    "country_code": "IT",
+    "name": "ISILINE-AS",
+    "org": "ISI Line srl",
+    "domain": "isiline.net"
+  },
+  {
     "network": "2a03:3d80::/29",
+    "asn": "13113",
+    "country_code": "IT",
+    "name": "ISILINE-AS",
+    "org": "ISI Line srl",
+    "domain": "isiline.net"
+  },
+  {
+    "network": "2a03:3d80:ffff::/48",
+    "asn": "13113",
+    "country_code": "IT",
+    "name": "ISILINE-AS",
+    "org": "ISI Line srl",
+    "domain": "isiline.net"
+  },
+  {
+    "network": "2a03:3d87::/48",
     "asn": "13113",
     "country_code": "IT",
     "name": "ISILINE-AS",
@@ -32689,6 +32721,30 @@
   },
   {
     "network": "82.193.49.0/24",
+    "asn": "47902",
+    "country_code": "IT",
+    "name": "ISP-INASSET-AS",
+    "org": "Retelit Digital Services S.p.A.",
+    "domain": "inasset.net"
+  },
+  {
+    "network": "82.193.56.0/21",
+    "asn": "47902",
+    "country_code": "IT",
+    "name": "ISP-INASSET-AS",
+    "org": "Retelit Digital Services S.p.A.",
+    "domain": "inasset.net"
+  },
+  {
+    "network": "82.193.60.0/22",
+    "asn": "47902",
+    "country_code": "IT",
+    "name": "ISP-INASSET-AS",
+    "org": "Retelit Digital Services S.p.A.",
+    "domain": "inasset.net"
+  },
+  {
+    "network": "82.193.63.0/24",
     "asn": "47902",
     "country_code": "IT",
     "name": "ISP-INASSET-AS",
@@ -41345,6 +41401,14 @@
   },
   {
     "network": "154.46.175.0/24",
+    "asn": "208337",
+    "country_code": "IT",
+    "name": "TELEMANAPOLI",
+    "org": "TELEMANAPOLI S.R.L.",
+    "domain": "telemanapoli.it"
+  },
+  {
+    "network": "217.172.220.0/22",
     "asn": "208337",
     "country_code": "IT",
     "name": "TELEMANAPOLI",
@@ -51432,14 +51496,6 @@
     "domain": "bper.it"
   },
   {
-    "network": "79.141.181.0/24",
-    "asn": "43954",
-    "country_code": "IT",
-    "name": "BPER-AS",
-    "org": "BPER Banca SPA",
-    "domain": "bper.it"
-  },
-  {
     "network": "79.182.36.0/24",
     "asn": "198316",
     "country_code": "IT",
@@ -55280,14 +55336,6 @@
     "domain": "csi.it"
   },
   {
-    "network": "158.102.114.0/24",
-    "asn": "2594",
-    "country_code": "IT",
-    "name": "ASN-CSI",
-    "org": "CSI Piemonte",
-    "domain": "csi.it"
-  },
-  {
     "network": "158.102.161.0/24",
     "asn": "2594",
     "country_code": "IT",
@@ -55313,14 +55361,6 @@
   },
   {
     "network": "185.244.184.0/22",
-    "asn": "2594",
-    "country_code": "IT",
-    "name": "ASN-CSI",
-    "org": "CSI Piemonte",
-    "domain": "csi.it"
-  },
-  {
-    "network": "185.244.184.0/24",
     "asn": "2594",
     "country_code": "IT",
     "name": "ASN-CSI",
@@ -55697,6 +55737,14 @@
   },
   {
     "network": "85.116.158.0/24",
+    "asn": "207594",
+    "country_code": "IT",
+    "name": "CONNECTIVIA",
+    "org": "Connectivia S.r.l",
+    "domain": "connectivia.it"
+  },
+  {
+    "network": "85.116.159.0/24",
     "asn": "207594",
     "country_code": "IT",
     "name": "CONNECTIVIA",
@@ -65044,7 +65092,7 @@
     "asn": "209191",
     "country_code": "IT",
     "name": "MEDIATECH",
-    "org": "Mediatech s.r.l.",
+    "org": "RELATECH CLOUDSECURITY SRL",
     "domain": "mnt.it"
   },
   {
@@ -65052,7 +65100,7 @@
     "asn": "209191",
     "country_code": "IT",
     "name": "MEDIATECH",
-    "org": "Mediatech s.r.l.",
+    "org": "RELATECH CLOUDSECURITY SRL",
     "domain": "mnt.it"
   },
   {
@@ -65060,7 +65108,7 @@
     "asn": "209191",
     "country_code": "IT",
     "name": "MEDIATECH",
-    "org": "Mediatech s.r.l.",
+    "org": "RELATECH CLOUDSECURITY SRL",
     "domain": "mnt.it"
   },
   {
@@ -65068,7 +65116,7 @@
     "asn": "209191",
     "country_code": "IT",
     "name": "MEDIATECH",
-    "org": "Mediatech s.r.l.",
+    "org": "RELATECH CLOUDSECURITY SRL",
     "domain": "mnt.it"
   },
   {
@@ -72360,6 +72408,22 @@
     "domain": "wi-fly.it"
   },
   {
+    "network": "185.168.176.0/24",
+    "asn": "207013",
+    "country_code": "IT",
+    "name": "WIFLY-AS",
+    "org": "Wifly S.R.L.",
+    "domain": "wi-fly.it"
+  },
+  {
+    "network": "185.168.177.0/24",
+    "asn": "207013",
+    "country_code": "IT",
+    "name": "WIFLY-AS",
+    "org": "Wifly S.R.L.",
+    "domain": "wi-fly.it"
+  },
+  {
     "network": "185.168.178.0/24",
     "asn": "207013",
     "country_code": "IT",
@@ -72369,6 +72433,14 @@
   },
   {
     "network": "185.168.179.0/24",
+    "asn": "207013",
+    "country_code": "IT",
+    "name": "WIFLY-AS",
+    "org": "Wifly S.R.L.",
+    "domain": "wi-fly.it"
+  },
+  {
+    "network": "2a0b:ffc0::/32",
     "asn": "207013",
     "country_code": "IT",
     "name": "WIFLY-AS",
@@ -73608,6 +73680,14 @@
     "domain": "mairnet.it"
   },
   {
+    "network": "185.219.0.0/24",
+    "asn": "202514",
+    "country_code": "IT",
+    "name": "IT-KME",
+    "org": "KME srl",
+    "domain": "kme.com"
+  },
+  {
     "network": "185.219.1.0/24",
     "asn": "202514",
     "country_code": "IT",
@@ -74742,14 +74822,6 @@
     "name": "OPAE",
     "org": "Opera della Primaziale Pisana",
     "domain": "opapisa.it"
-  },
-  {
-    "network": "193.25.106.0/23",
-    "asn": "208019",
-    "country_code": "IT",
-    "name": "AGL",
-    "org": "Attilio Giusti Leombruni SPA",
-    "domain": "agl.com"
   },
   {
     "network": "193.25.106.0/24",
@@ -76777,6 +76849,14 @@
   },
   {
     "network": "2a0e:46c4:2d12::/48",
+    "asn": "208753",
+    "country_code": "IT",
+    "name": "NETSIX",
+    "org": "Marco d'Angelo",
+    "domain": "6project.org"
+  },
+  {
+    "network": "2a0e:46c4:2d13::/48",
     "asn": "208753",
     "country_code": "IT",
     "name": "NETSIX",

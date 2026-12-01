@@ -864,6 +864,14 @@
     "domain": "gamerhost.pro"
   },
   {
+    "network": "5.231.52.0/24",
+    "asn": "50338",
+    "country_code": "CZ",
+    "name": "GAMERHOST",
+    "org": "GamerHost s.r.o.",
+    "domain": "gamerhost.pro"
+  },
+  {
     "network": "13.143.68.0/22",
     "asn": "50338",
     "country_code": "CZ",
@@ -8232,6 +8240,14 @@
     "domain": "wedos.com"
   },
   {
+    "network": "89.221.208.0/24",
+    "asn": "208414",
+    "country_code": "CZ",
+    "name": "WEDOS-GLOBAL",
+    "org": "WEDOS Internet, a.s.",
+    "domain": "wedos.com"
+  },
+  {
     "network": "89.221.211.0/24",
     "asn": "208414",
     "country_code": "CZ",
@@ -8736,14 +8752,6 @@
     "domain": "wedos.com"
   },
   {
-    "network": "2a0e:acc0:ac59::/48",
-    "asn": "208414",
-    "country_code": "CZ",
-    "name": "WEDOS-GLOBAL",
-    "org": "WEDOS Internet, a.s.",
-    "domain": "wedos.com"
-  },
-  {
     "network": "2a0e:acc0:ac60::/48",
     "asn": "208414",
     "country_code": "CZ",
@@ -8897,6 +8905,14 @@
   },
   {
     "network": "2a0e:acc0:ac82::/48",
+    "asn": "208414",
+    "country_code": "CZ",
+    "name": "WEDOS-GLOBAL",
+    "org": "WEDOS Internet, a.s.",
+    "domain": "wedos.com"
+  },
+  {
+    "network": "2a0e:acc0:ac83::/48",
     "asn": "208414",
     "country_code": "CZ",
     "name": "WEDOS-GLOBAL",
@@ -12451,25 +12467,9 @@
     "network": "78.17.193.0/24",
     "asn": "218589",
     "country_code": "CZ",
-    "name": "DATAPATH-AS",
+    "name": "NOVERIC",
     "org": "Jan Benes",
-    "domain": "datapath.network"
-  },
-  {
-    "network": "2a14:7581:3700::/40",
-    "asn": "218589",
-    "country_code": "CZ",
-    "name": "DATAPATH-AS",
-    "org": "Jan Benes",
-    "domain": "datapath.network"
-  },
-  {
-    "network": "2a14:7583:ea00::/40",
-    "asn": "218589",
-    "country_code": "CZ",
-    "name": "DATAPATH-AS",
-    "org": "Jan Benes",
-    "domain": "datapath.network"
+    "domain": "noveric.cc"
   },
   {
     "network": "78.24.232.0/21",
@@ -12913,14 +12913,6 @@
   },
   {
     "network": "195.113.0.0/16",
-    "asn": "2852",
-    "country_code": "CZ",
-    "name": "CESNET2",
-    "org": "CESNET z.s.p.o.",
-    "domain": "cesnet.cz"
-  },
-  {
-    "network": "195.113.144.0/24",
     "asn": "2852",
     "country_code": "CZ",
     "name": "CESNET2",
@@ -15177,33 +15169,9 @@
   },
   {
     "network": "89.107.128.0/24",
-    "asn": "31368",
+    "asn": "40964",
     "country_code": "CZ",
-    "name": "PROMOCOM-NET",
-    "org": "ASTELNET s.r.o.",
-    "domain": "astelnet.com"
-  },
-  {
-    "network": "185.173.156.0/24",
-    "asn": "31368",
-    "country_code": "CZ",
-    "name": "PROMOCOM-NET",
-    "org": "ASTELNET s.r.o.",
-    "domain": "astelnet.com"
-  },
-  {
-    "network": "185.173.158.0/24",
-    "asn": "31368",
-    "country_code": "CZ",
-    "name": "PROMOCOM-NET",
-    "org": "ASTELNET s.r.o.",
-    "domain": "astelnet.com"
-  },
-  {
-    "network": "185.173.159.0/24",
-    "asn": "31368",
-    "country_code": "CZ",
-    "name": "PROMOCOM-NET",
+    "name": "ASTELNET",
     "org": "ASTELNET s.r.o.",
     "domain": "astelnet.com"
   },
@@ -23080,6 +23048,30 @@
     "domain": "safedx.eu"
   },
   {
+    "network": "185.173.156.0/24",
+    "asn": "31368",
+    "country_code": "CZ",
+    "name": "PROMOCOM-NET",
+    "org": "ASTELNET s.r.o.",
+    "domain": "astelnet.com"
+  },
+  {
+    "network": "185.173.158.0/24",
+    "asn": "31368",
+    "country_code": "CZ",
+    "name": "PROMOCOM-NET",
+    "org": "ASTELNET s.r.o.",
+    "domain": "astelnet.com"
+  },
+  {
+    "network": "185.173.159.0/24",
+    "asn": "31368",
+    "country_code": "CZ",
+    "name": "PROMOCOM-NET",
+    "org": "ASTELNET s.r.o.",
+    "domain": "astelnet.com"
+  },
+  {
     "network": "185.174.168.0/24",
     "asn": "206712",
     "country_code": "CZ",
@@ -26126,6 +26118,14 @@
     "name": "AS208816",
     "org": "It services company s.r.o.",
     "domain": "hostiserver.com"
+  },
+  {
+    "network": "2a0f:6284:600::/44",
+    "asn": "208790",
+    "country_code": "CZ",
+    "name": "Stepan-Duda",
+    "org": "Stepan Duda",
+    "domain": "duda.fun"
   },
   {
     "network": "2a0f:6284:620::/44",

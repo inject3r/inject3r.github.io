@@ -18,6 +18,12 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "8.48.7.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "9.170.156.0/22",
     "continent_code": "NA",
     "country_code": "PR",
@@ -42,49 +48,61 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.35.148.0/23",
+    "network": "12.35.148.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.35.150.0/25",
+    "network": "12.35.150.104/29",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.35.150.128/26",
+    "network": "12.35.150.112/28",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.41.128.0/21",
+    "network": "12.35.150.128/25",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.86.208.64/26",
+    "network": "12.35.151.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.94.217.0/24",
+    "network": "12.41.128.0/22",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.118.146.0/24",
+    "network": "12.41.133.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.118.166.0/24",
+    "network": "12.41.134.0/23",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "12.49.30.168/29",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "12.124.80.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -102,13 +120,13 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.174.240.0/22",
+    "network": "12.174.241.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.174.244.0/23",
+    "network": "12.174.242.0/23",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -126,13 +144,13 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.174.252.0/23",
+    "network": "12.174.253.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.174.254.0/24",
+    "network": "12.174.254.0/23",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -150,25 +168,19 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.204.8.0/23",
+    "network": "12.204.8.0/22",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.204.10.0/24",
+    "network": "12.204.13.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.204.12.0/23",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "12.204.15.0/24",
+    "network": "12.204.14.0/23",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -180,13 +192,73 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.208.168.0/22",
+    "network": "12.205.97.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "12.248.153.0/24",
+    "network": "12.206.180.0/22",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "12.208.168.0/23",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "12.208.170.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "12.248.153.0/28",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "12.248.153.16/29",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "12.248.153.24/30",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "12.248.153.32/30",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "12.248.153.40/29",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "12.248.153.48/28",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "12.248.153.64/26",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "12.248.153.128/25",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -258,18 +330,6 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "13.106.95.232/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "13.106.95.240/28",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "13.106.114.0/23",
     "continent_code": "NA",
     "country_code": "PR",
@@ -300,7 +360,7 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "23.130.120.0/24",
+    "network": "23.130.120.0/23",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -522,7 +582,73 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "24.41.128.0/17",
+    "network": "24.41.128.128/25",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.41.129.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.41.130.0/23",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.41.132.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.41.134.0/23",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.41.136.0/21",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.41.144.0/22",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.41.148.0/23",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.41.150.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.41.152.0/21",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.41.160.0/19",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.41.192.0/18",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -546,37 +672,7 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "24.54.192.0/20",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "24.54.208.0/21",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "24.54.216.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "24.54.218.0/23",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "24.54.220.0/22",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "24.54.224.0/19",
+    "network": "24.54.192.0/18",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -660,49 +756,109 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "24.139.64.0/18",
+    "network": "24.139.64.0/19",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "24.139.128.0/19",
+    "network": "24.139.96.0/23",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "24.139.160.0/20",
+    "network": "24.139.98.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "24.139.176.0/22",
+    "network": "24.139.100.0/22",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "24.139.180.0/23",
+    "network": "24.139.104.0/21",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "24.139.182.0/24",
+    "network": "24.139.112.0/20",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "24.139.184.0/21",
+    "network": "24.139.128.0/20",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "24.139.192.0/18",
+    "network": "24.139.144.0/21",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.139.152.0/22",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.139.156.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.139.158.0/23",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.139.160.0/19",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.139.192.0/20",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.139.208.0/21",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.139.216.0/22",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.139.220.0/23",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.139.223.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "24.139.224.0/19",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -726,72 +882,6 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "24.227.8.0/25",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "24.227.8.128/28",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "24.227.8.144/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "24.227.8.148/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "24.227.8.150/32",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "24.227.8.153/32",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "24.227.8.154/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "24.227.8.156/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "24.227.8.160/27",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "24.227.8.192/26",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "24.227.9.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "24.227.10.0/23",
     "continent_code": "NA",
     "country_code": "PR",
@@ -805,12 +895,6 @@
   },
   {
     "network": "24.227.16.0/20",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "38.2.160.0/19",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -882,6 +966,12 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "38.57.96.0/21",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "38.66.24.0/21",
     "continent_code": "NA",
     "country_code": "PR",
@@ -900,13 +990,13 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "38.99.8.144/30",
+    "network": "38.92.201.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "38.107.88.0/21",
+    "network": "38.92.205.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -1278,6 +1368,12 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "38.120.174.128/31",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "38.120.174.132/30",
     "continent_code": "NA",
     "country_code": "PR",
@@ -1536,6 +1632,12 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "63.98.12.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "63.102.160.0/24",
     "continent_code": "NA",
     "country_code": "PR",
@@ -1572,19 +1674,13 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "63.245.90.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "63.245.93.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "63.245.94.0/23",
+    "network": "63.245.95.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -1776,37 +1872,25 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "64.93.69.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "64.117.0.0/19",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "64.117.32.0/20",
+    "network": "64.117.40.0/23",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "64.117.48.0/21",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "64.117.56.0/23",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "64.117.59.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "64.117.60.0/22",
+    "network": "64.117.56.112/30",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -1849,6 +1933,18 @@
   },
   {
     "network": "64.186.14.0/23",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "64.208.40.240/29",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "64.208.158.154/32",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -1956,25 +2052,7 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "65.87.200.0/23",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "65.87.202.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "65.87.204.0/23",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "65.87.206.0/24",
+    "network": "65.87.200.0/21",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -2058,7 +2136,25 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "66.129.160.0/20",
+    "network": "66.129.160.0/23",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "66.129.162.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "66.129.164.0/22",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "66.129.168.0/21",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -2172,72 +2268,6 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "67.142.130.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "67.142.165.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "67.142.168.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "67.142.173.0/28",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "67.142.173.16/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "67.142.173.20/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "67.142.173.24/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "67.142.173.32/27",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "67.142.173.64/26",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "67.142.173.128/25",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "67.142.174.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "67.142.184.0/23",
     "continent_code": "NA",
     "country_code": "PR",
@@ -2251,6 +2281,54 @@
   },
   {
     "network": "67.142.188.0/23",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "67.143.208.0/28",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "67.143.208.17/32",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "67.143.208.18/31",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "67.143.208.20/30",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "67.143.208.24/29",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "67.143.208.32/27",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "67.143.208.64/26",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "67.143.208.128/25",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -2466,37 +2544,19 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "67.230.81.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "67.230.84.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "67.230.87.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "67.230.88.0/23",
+    "network": "67.230.89.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
     "network": "67.230.91.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "67.230.92.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -2521,12 +2581,6 @@
   },
   {
     "network": "67.230.118.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "67.230.126.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -2574,6 +2628,12 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "69.36.36.0/22",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "69.79.5.0/24",
     "continent_code": "NA",
     "country_code": "PR",
@@ -2616,7 +2676,7 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "69.79.224.0/22",
+    "network": "69.79.224.0/23",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -2826,6 +2886,18 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "75.122.14.239/32",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "75.122.22.40/32",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "76.72.240.0/20",
     "continent_code": "NA",
     "country_code": "PR",
@@ -2916,7 +2988,7 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "98.159.39.0/24",
+    "network": "98.159.39.0/25",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -3162,30 +3234,6 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "131.125.105.16/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "131.125.107.29/32",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "131.125.107.30/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "131.125.107.32/32",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "134.82.73.16/29",
     "continent_code": "NA",
     "country_code": "PR",
@@ -3210,31 +3258,85 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "134.202.32.0/20",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "134.202.107.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "134.202.136.0/21",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "134.202.144.0/20",
+    "network": "134.202.192.0/21",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "134.202.160.0/20",
+    "network": "134.202.201.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "134.202.202.0/23",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "134.202.204.0/22",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "134.202.209.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "134.202.210.0/23",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "134.202.213.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "134.202.215.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "134.202.216.0/21",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "134.202.225.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "134.202.233.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "134.202.242.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "134.202.253.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -3295,6 +3397,48 @@
   },
   {
     "network": "140.248.44.88/31",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "140.248.57.181/32",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "140.248.58.181/32",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "140.248.59.181/32",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "140.248.60.181/32",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "140.248.61.181/32",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "140.248.62.181/32",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "140.248.63.181/32",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -3378,18 +3522,6 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "149.18.39.161/32",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "149.18.39.163/32",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "149.71.240.0/24",
     "continent_code": "NA",
     "country_code": "PR",
@@ -3402,121 +3534,25 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "150.48.180.6/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "150.48.180.8/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "150.48.180.16/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "150.48.180.20/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "151.245.235.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "154.3.184.0/22",
+    "network": "154.3.184.0/21",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "154.6.23.192/27",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "154.50.208.60/32",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "154.64.208.0/22",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "154.64.212.0/23",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "154.64.214.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "154.64.216.0/22",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "154.64.220.0/23",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "154.64.222.0/24",
+    "network": "154.64.208.0/20",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
     "network": "155.117.56.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "157.5.67.147/32",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "157.5.67.148/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "157.5.67.150/32",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "157.5.91.146/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "157.5.91.148/31",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -3613,6 +3649,12 @@
   },
   {
     "network": "161.38.240.0/22",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "161.129.76.0/22",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -3786,384 +3828,6 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "172.59.24.0/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.10/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.12/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.16/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.24/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.29/32",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.36/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.40/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.52/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.58/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.60/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.64/28",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.88/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.96/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.112/28",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.132/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.136/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.140/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.168/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.176/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.192/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.210/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.212/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.220/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.224/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.232/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.240/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.248/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.24.252/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.0/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.4/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.16/28",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.34/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.36/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.40/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.48/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.52/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.56/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.62/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.64/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.76/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.80/28",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.96/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.108/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.114/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.118/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.120/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.132/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.136/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.144/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.152/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.160/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.168/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.176/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.179/32",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.188/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.200/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.208/28",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.224/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.236/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.240/30",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.244/31",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.59.25.248/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "172.71.225.0/24",
     "continent_code": "NA",
     "country_code": "PR",
@@ -4189,12 +3853,6 @@
   },
   {
     "network": "172.93.7.0/24",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.94.98.0/23",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -4284,6 +3942,24 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "172.225.166.32/27",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "172.225.166.64/26",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "172.225.166.128/25",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "172.225.167.16/28",
     "continent_code": "NA",
     "country_code": "PR",
@@ -4291,6 +3967,12 @@
   },
   {
     "network": "172.225.167.32/27",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "172.225.167.112/28",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -4315,18 +3997,6 @@
   },
   {
     "network": "172.225.248.16/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.226.11.88/29",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "172.226.11.96/28",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -4650,6 +4320,12 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "193.186.4.221/32",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "196.1.2.0/24",
     "continent_code": "NA",
     "country_code": "PR",
@@ -4878,6 +4554,12 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "199.48.171.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "199.71.93.0/24",
     "continent_code": "NA",
     "country_code": "PR",
@@ -4980,7 +4662,19 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "200.30.24.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "200.30.37.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "200.30.53.0/24",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -5286,18 +4980,6 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "208.68.40.0/22",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "208.74.141.192/27",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "208.80.236.0/22",
     "continent_code": "NA",
     "country_code": "PR",
@@ -5502,6 +5184,12 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "216.45.54.0/24",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "216.66.18.0/23",
     "continent_code": "NA",
     "country_code": "PR",
@@ -5509,6 +5197,12 @@
   },
   {
     "network": "216.66.20.0/23",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "216.66.49.48/28",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -5533,6 +5227,12 @@
   },
   {
     "network": "216.87.43.152/32",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "216.147.124.0/23",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -5677,12 +5377,6 @@
   },
   {
     "network": "2605:b800::/32",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2605:ba00::/32",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -5874,6 +5568,12 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "2605:ba00::/33",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "2606:2ac0::/33",
     "continent_code": "NA",
     "country_code": "PR",
@@ -5886,6 +5586,18 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "2604:2e8d:c000::/34",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:c000::/34",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "2606:2ac0:c000::/34",
     "continent_code": "NA",
     "country_code": "PR",
@@ -5893,6 +5605,12 @@
   },
   {
     "network": "2604:19a0:2000::/35",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:8000::/35",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -6042,6 +5760,12 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "2605:ba00:a000::/36",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "2606:2440::/36",
     "continent_code": "NA",
     "country_code": "PR",
@@ -6066,12 +5790,6 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2602:fcf6:800::/37",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2602:fe96:800::/37",
     "continent_code": "NA",
     "country_code": "PR",
@@ -6084,6 +5802,12 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "2605:ba00:b800::/37",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "2606:2ac0:8800::/37",
     "continent_code": "NA",
     "country_code": "PR",
@@ -6091,12 +5815,6 @@
   },
   {
     "network": "2a14:1c4:7000::/37",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2602:fcf6:400::/38",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -6120,13 +5838,13 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2606:2ac0:8400::/38",
+    "network": "2605:ba00:b400::/38",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2602:fcf6:200::/39",
+    "network": "2606:2ac0:8400::/38",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -6198,55 +5916,37 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "2605:ba00:b000::/40",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b300::/40",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "2606:2ac0:8100::/40",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
+    "network": "2607:fb90:7600::/40",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2607:fb90:cd00::/40",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "2607:fb92:c00::/40",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a04:1d41:2800::/40",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a04:1d42:2800::/40",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a04:1d43:2800::/40",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a04:1d44:2800::/40",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a04:1d45:2800::/40",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a04:1d46:2800::/40",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a04:1d47:2800::/40",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -6294,19 +5994,19 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2602:fcf6:80::/41",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2602:fcf6:180::/41",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2604:19a0:80::/41",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b180::/41",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b280::/41",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -6318,31 +6018,19 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2607:fb90:7680::/41",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a04:4e41:3680::/41",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2602:fcf6:40::/42",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2602:fcf6:140::/42",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2604:19a0:40::/42",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b140::/42",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b240::/42",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -6354,49 +6042,37 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2607:fb90:7640::/42",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2607:fb90:ccc0::/42",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2607:fb90:cd40::/42",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cdc0::/42",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a04:4e41:3640::/42",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2602:fcf6:20::/43",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2602:fcf6:120::/43",
+    "network": "2a09:bac3:d5c0::/42",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
     "network": "2604:19a0:20::/43",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b120::/43",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b220::/43",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ef80:340::/43",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -6438,18 +6114,6 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2602:fcf6:10::/44",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2602:fcf6:110::/44",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2602:feda:cf0::/44",
     "continent_code": "NA",
     "country_code": "PR",
@@ -6468,31 +6132,13 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2607:fb90:7610::/44",
+    "network": "2a02:26f7:e7d0::/44",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2607:fb90:7630::/44",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd30::/44",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cdb0::/44",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a04:4e41:3630::/44",
+    "network": "2a09:bac3:d5b0::/44",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -6528,12 +6174,6 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2602:fcf6:108::/45",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2604:19a0:8::/45",
     "continent_code": "NA",
     "country_code": "PR",
@@ -6553,18 +6193,6 @@
   },
   {
     "network": "2606:54c0:4fd0::/45",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:7608::/45",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a02:26f7:e7d8::/45",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -6601,6 +6229,12 @@
   },
   {
     "network": "2a09:bac3:d4b0::/45",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2a09:bac3:d5a8::/45",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -6684,37 +6318,55 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2602:fcf6:104::/46",
+    "network": "2605:ba00:b100::/46",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b10c::/46",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b110::/46",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b11c::/46",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b200::/46",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b20c::/46",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b210::/46",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b21c::/46",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
     "network": "2606:2ac0:8004::/46",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:7600::/46",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cdac::/46",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a02:26f7:e7d4::/46",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a04:4e41:362c::/46",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -6727,6 +6379,12 @@
   },
   {
     "network": "2a0a:6044:fc9c::/46",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2001:5b0:48ca::/47",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -6756,13 +6414,55 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2602:fcf6:100::/47",
+    "network": "2604:19a0::/47",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2604:19a0::/47",
+    "network": "2605:ba00:b104::/47",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b10a::/47",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b114::/47",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b11a::/47",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b204::/47",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b20a::/47",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b214::/47",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b21a::/47",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -6774,103 +6474,7 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2606:f183:a000::/47",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:8940:264e::/47",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:8940:2652::/47",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:8940:2656::/47",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:8940:265a::/47",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:7604::/47",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd08::/47",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd12::/47",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd1c::/47",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd20::/47",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd88::/47",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd92::/47",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd94::/47",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd98::/47",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd9e::/47",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2620:102:b000::/47",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a02:26f7:e7d2::/47",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -6996,13 +6600,7 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2001:5b0:48d5::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:5b0:48d7::/48",
+    "network": "2001:5b0:48c9::/48",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -7074,18 +6672,6 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2602:fcf6:f::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2602:fcf6:103::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2603:1039:1100::/48",
     "continent_code": "NA",
     "country_code": "PR",
@@ -7098,6 +6684,54 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "2605:ba00:b106::/48",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b109::/48",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b116::/48",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b119::/48",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b206::/48",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b209::/48",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b216::/48",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2605:ba00:b219::/48",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "2606:2ac0:8000::/48",
     "continent_code": "NA",
     "country_code": "PR",
@@ -7105,204 +6739,6 @@
   },
   {
     "network": "2606:f188:185::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:7607::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:7620::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:7622::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:7624::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:7629::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:762a::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:762e::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd00::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd05::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd06::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd0c::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd11::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd14::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd16::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd1a::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd1f::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd23::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd24::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd26::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd29::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd2b::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd2e::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd82::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd84::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd8b::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd8c::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd90::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd97::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd9a::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd9c::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cda0::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cda5::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cda7::/48",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -7350,12 +6786,6 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2a02:26f7:e7d1::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2a04:4e41:3211::/48",
     "continent_code": "NA",
     "country_code": "PR",
@@ -7363,12 +6793,6 @@
   },
   {
     "network": "2a04:4e41:3622::/48",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a04:4e41:362b::/48",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -7447,6 +6871,12 @@
   },
   {
     "network": "2a0e:97c0:4bb7::/48",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2a0e:cbc0:185::/48",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -7542,37 +6972,7 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2607:fb90:cd0a::/49",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd8d::/49",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a02:26f7:e7d0:8000::/49",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2001:1890:12a2:4000::/50",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd8d:8000::/50",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a02:26f7:e7d0::/50",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -7584,37 +6984,7 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2a02:26f7:e7d0:6000::/51",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a04:4e41:51::/51",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a04:4e41:3610:e000::/51",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2001:1890:12a2:1000::/52",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd8d:c000::/52",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a02:26f7:e7d0:5000::/52",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -7638,6 +7008,48 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "2a04:4e41:402b:5000::/52",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2a04:4e41:403b:5000::/52",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2a04:4e41:404b:5000::/52",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2a04:4e41:405b:5000::/52",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2a04:4e41:406b:5000::/52",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2a04:4e41:407b:5000::/52",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2a04:4e41:408b:5000::/52",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "2a0c:9a40:95bb:1000::/52",
     "continent_code": "NA",
     "country_code": "PR",
@@ -7645,12 +7057,6 @@
   },
   {
     "network": "2001:1890:12a2:800::/53",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a02:26f7:e7d0:4000::/53",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -7704,61 +7110,7 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2607:8940:40b1:1000::/54",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a02:26f7:e7d0:4c00::/54",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2001:1890:12a2:200::/55",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:8940:4023:9400::/55",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:8940:4081:1e00::/55",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:8940:4143:9200::/55",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:8940:4143:9400::/55",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd17::/55",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a02:26f7:e7d0:4800::/55",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a04:4e41:4b:1200::/55",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -7782,42 +7134,6 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2607:8940:4023:9300::/56",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:8940:4023:9600::/56",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:8940:4081:1d00::/56",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:8940:4081:2000::/56",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd8d:d000::/56",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a02:26f7:e7d0:4a00::/56",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2a13:a5c7:25ff:b500::/56",
     "continent_code": "NA",
     "country_code": "PR",
@@ -7836,55 +7152,7 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2607:fb90:cd17:200::/57",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a02:26f7:e7d0:4b00::/57",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd0a:8000::/58",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a02:26f7:e7d0:4bc0::/58",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd17:280::/59",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a02:26f7:e7d0:4ba0::/59",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a02:26f7:e7d0:4b90::/60",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2a0b:4e07:3:6300::/60",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2607:fb90:cd0a:8040::/61",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -7896,31 +7164,13 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2a02:26f7:e7d0:4b80::/61",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2a02:26f7:e7c0:4b88::/62",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2a02:26f7:e7d0:4b8c::/62",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2a02:26f7:e7c0:4b8c::/63",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a02:26f7:e7d0:4b88::/63",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -8064,6 +7314,60 @@
     "country_name": "Puerto Rico"
   },
   {
+    "network": "2001:550:2:146::/64",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2001:4860:7:30c::/64",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2001:4860:7:70c::/64",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2001:4860:7:e0c::/64",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2001:4860:7:f0c::/64",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2001:4860:7:100c::/64",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2001:4860:7:110c::/64",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2001:4860:7:120c::/64",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
+    "network": "2001:4860:7:130c::/64",
+    "continent_code": "NA",
+    "country_code": "PR",
+    "country_name": "Puerto Rico"
+  },
+  {
     "network": "2401:3620:231:b9::/64",
     "continent_code": "NA",
     "country_code": "PR",
@@ -8142,12 +7446,6 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2607:fb90:cd0a:8048::/64",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2a02:26f7:e7c0:4000::/64",
     "continent_code": "NA",
     "country_code": "PR",
@@ -8185,12 +7483,6 @@
   },
   {
     "network": "2a02:26f7:e7cd:4000::/64",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2a02:26f7:e7d0:4b8b::/64",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
@@ -8298,288 +7590,6 @@
     "country_name": "Puerto Rico"
   },
   {
-    "network": "2001:550:2:146:8000::/65",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:4000::/66",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:2000::/67",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:1000::/68",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:800::/69",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:400::/70",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:200::/71",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:100::/72",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:80::/73",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:40::/74",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:20::/75",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:10::/76",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:8::/77",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:4::/78",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:2::/79",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:1::/80",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:0:8000::/81",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:0:4000::/82",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:0:2000::/83",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:0:1000::/84",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:0:800::/85",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:0:400::/86",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:0:200::/87",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:0:100::/88",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:0:80::/89",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:0:40::/90",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:0:20::/91",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:0:10::/92",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:0:8::/93",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:0:4::/94",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:0:2::/95",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146:0:1::/96",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::8000:0/97",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::4000:0/98",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::2000:0/99",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::1000:0/100",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::800:0/101",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::400:0/102",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::200:0/103",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::100:0/104",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::80:0/105",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::40:0/106",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::20:0/107",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::10:0/108",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::8:0/109",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::4:0/110",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::2:0/111",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
     "network": "2001:550:2:19::b4:0/112",
     "continent_code": "NA",
     "country_code": "PR",
@@ -8587,102 +7597,6 @@
   },
   {
     "network": "2001:550:2:2f::3:0/112",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::1:0/112",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::8000/113",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::4000/114",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::2000/115",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::1000/116",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::800/117",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::400/118",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::200/119",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::100/120",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::80/121",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::40/122",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::20/123",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::10/124",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::/125",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::c/126",
-    "continent_code": "NA",
-    "country_code": "PR",
-    "country_name": "Puerto Rico"
-  },
-  {
-    "network": "2001:550:2:146::8/127",
     "continent_code": "NA",
     "country_code": "PR",
     "country_name": "Puerto Rico"
