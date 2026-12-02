@@ -7768,6 +7768,14 @@
     "domain": "hop179.net"
   },
   {
+    "network": "2a0b:4e07:2c0::/44",
+    "asn": "11967",
+    "country_code": "EE",
+    "name": "HOP179",
+    "org": "Hop179 OU",
+    "domain": "hop179.net"
+  },
+  {
     "network": "2a0b:4e07:2d0::/44",
     "asn": "11967",
     "country_code": "EE",
@@ -10136,22 +10144,6 @@
     "domain": "isif.net"
   },
   {
-    "network": "82.163.64.0/23",
-    "asn": "209554",
-    "country_code": "EE",
-    "name": "ISIF-AS",
-    "org": "ISIF OU",
-    "domain": "isif.net"
-  },
-  {
-    "network": "82.163.66.0/23",
-    "asn": "209554",
-    "country_code": "EE",
-    "name": "ISIF-AS",
-    "org": "ISIF OU",
-    "domain": "isif.net"
-  },
-  {
     "network": "82.163.168.0/23",
     "asn": "209554",
     "country_code": "EE",
@@ -10632,14 +10624,6 @@
     "domain": "gmhost.hosting"
   },
   {
-    "network": "216.87.53.0/24",
-    "asn": "208440",
-    "country_code": "EE",
-    "name": "GMHOST-EE",
-    "org": "GmhostGrupp OU",
-    "domain": "gmhost.hosting"
-  },
-  {
     "network": "2a0e:a840::/48",
     "asn": "208440",
     "country_code": "EE",
@@ -10649,14 +10633,6 @@
   },
   {
     "network": "2a0e:a840:1::/48",
-    "asn": "208440",
-    "country_code": "EE",
-    "name": "GMHOST-EE",
-    "org": "GmhostGrupp OU",
-    "domain": "gmhost.hosting"
-  },
-  {
-    "network": "2a0e:a840:20::/48",
     "asn": "208440",
     "country_code": "EE",
     "name": "GMHOST-EE",
@@ -15214,5 +15190,13 @@
     "name": "NOMD-AS",
     "org": "Nomadl OU",
     "domain": "nomadl.com"
+  },
+  {
+    "network": "2a14:1580::/48",
+    "asn": "217964",
+    "country_code": "EE",
+    "name": "ZUGSPITZE",
+    "org": "Zugspitze Ventures OU",
+    "domain": "ipbroker.com"
   }
 ]

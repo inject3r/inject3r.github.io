@@ -162,6 +162,12 @@
     "country_name": "Vietnam"
   },
   {
+    "network": "5.133.199.2/31",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
     "network": "5.133.199.166/31",
     "continent_code": "AS",
     "country_code": "VN",
@@ -199,12 +205,6 @@
   },
   {
     "network": "5.133.202.168/30",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
-    "network": "5.133.203.2/31",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"
@@ -630,18 +630,6 @@
     "country_name": "Vietnam"
   },
   {
-    "network": "23.228.65.64/26",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
-    "network": "23.228.65.128/25",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
     "network": "27.0.12.0/22",
     "continent_code": "AS",
     "country_code": "VN",
@@ -990,13 +978,25 @@
     "country_name": "Vietnam"
   },
   {
+    "network": "45.40.209.0/24",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
     "network": "45.40.211.0/24",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"
   },
   {
-    "network": "45.40.212.0/24",
+    "network": "45.40.212.0/23",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
+    "network": "45.40.214.0/24",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"
@@ -1375,6 +1375,12 @@
   },
   {
     "network": "45.198.184.0/24",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
+    "network": "45.249.63.0/24",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"
@@ -2124,12 +2130,6 @@
     "country_name": "Vietnam"
   },
   {
-    "network": "87.81.253.146/31",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
     "network": "87.81.255.232/31",
     "continent_code": "AS",
     "country_code": "VN",
@@ -2466,13 +2466,7 @@
     "country_name": "Vietnam"
   },
   {
-    "network": "101.32.72.0/22",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
-    "network": "101.32.76.0/23",
+    "network": "101.32.72.0/21",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"
@@ -3565,6 +3559,12 @@
   },
   {
     "network": "103.73.86.0/23",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
+    "network": "103.74.76.0/22",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"
@@ -8316,7 +8316,7 @@
     "country_name": "Vietnam"
   },
   {
-    "network": "108.171.109.0/26",
+    "network": "108.171.109.0/24",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"
@@ -10092,30 +10092,6 @@
     "country_name": "Vietnam"
   },
   {
-    "network": "154.196.4.0/26",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
-    "network": "154.196.4.80/28",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
-    "network": "154.196.4.96/27",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
-    "network": "154.196.4.128/25",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
     "network": "154.198.169.0/24",
     "continent_code": "AS",
     "country_code": "VN",
@@ -10291,6 +10267,18 @@
   },
   {
     "network": "155.94.169.0/24",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
+    "network": "155.102.3.0/24",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
+    "network": "155.102.18.0/23",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"
@@ -11364,19 +11352,7 @@
     "country_name": "Vietnam"
   },
   {
-    "network": "160.191.96.0/22",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
-    "network": "160.191.100.0/23",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
-    "network": "160.191.102.0/24",
+    "network": "160.191.96.0/21",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"
@@ -12120,6 +12096,12 @@
     "country_name": "Vietnam"
   },
   {
+    "network": "163.116.193.100/32",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
     "network": "163.116.193.106/32",
     "continent_code": "AS",
     "country_code": "VN",
@@ -12127,18 +12109,6 @@
   },
   {
     "network": "163.116.200.96/32",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
-    "network": "163.116.222.100/32",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
-    "network": "163.116.222.103/32",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"
@@ -12175,6 +12145,12 @@
   },
   {
     "network": "163.181.54.0/24",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
+    "network": "163.181.103.0/24",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"
@@ -12894,12 +12870,6 @@
     "country_name": "Vietnam"
   },
   {
-    "network": "178.95.106.0/24",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
     "network": "178.212.138.0/24",
     "continent_code": "AS",
     "country_code": "VN",
@@ -13141,12 +13111,6 @@
   },
   {
     "network": "185.139.164.112/28",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
-    "network": "185.141.88.240/28",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"
@@ -17208,12 +17172,6 @@
     "country_name": "Vietnam"
   },
   {
-    "network": "240b:400a::/32",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
     "network": "2a0b:b747::/32",
     "continent_code": "AS",
     "country_code": "VN",
@@ -17394,6 +17352,12 @@
     "country_name": "Vietnam"
   },
   {
+    "network": "2a0c:9e05:ac00::/39",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
     "network": "2a14:7583:f000::/39",
     "continent_code": "AS",
     "country_code": "VN",
@@ -17431,12 +17395,6 @@
   },
   {
     "network": "2602:f9ca:500::/40",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
-    "network": "2a01:528:e00::/40",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"
@@ -23448,6 +23406,12 @@
     "country_name": "Vietnam"
   },
   {
+    "network": "2001:470:efb4::/48",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
     "network": "2001:470:efd1::/48",
     "continent_code": "AS",
     "country_code": "VN",
@@ -26700,6 +26664,12 @@
     "country_name": "Vietnam"
   },
   {
+    "network": "2001:df7:f240::/48",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
     "network": "2001:df7:fd80::/48",
     "continent_code": "AS",
     "country_code": "VN",
@@ -26755,6 +26725,18 @@
   },
   {
     "network": "2403:ad80:5020::/48",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
+    "network": "2404:2280:179::/48",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
+    "network": "2404:2280:322::/48",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"
@@ -27192,12 +27174,6 @@
     "country_name": "Vietnam"
   },
   {
-    "network": "2a09:3f00:1016::/48",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
     "network": "2a0a:6040:fd3::/48",
     "continent_code": "AS",
     "country_code": "VN",
@@ -27343,12 +27319,6 @@
   },
   {
     "network": "2a10:fa81:18f0::/48",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
-    "network": "2a12:cb41:a10::/48",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"
@@ -28452,12 +28422,6 @@
     "country_name": "Vietnam"
   },
   {
-    "network": "2001:470:24:994::/64",
-    "continent_code": "AS",
-    "country_code": "VN",
-    "country_name": "Vietnam"
-  },
-  {
     "network": "2001:470:24:1386::/64",
     "continent_code": "AS",
     "country_code": "VN",
@@ -28759,6 +28723,12 @@
   },
   {
     "network": "2001:470:36:965::/64",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
+    "network": "2001:470:36:9ac::/64",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"

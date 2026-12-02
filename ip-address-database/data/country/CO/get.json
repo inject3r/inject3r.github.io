@@ -348,12 +348,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "8.242.113.224/27",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "8.242.114.0/23",
     "continent_code": "SA",
     "country_code": "CO",
@@ -480,7 +474,13 @@
     "country_name": "Colombia"
   },
   {
-    "network": "16.221.192.0/23",
+    "network": "16.221.192.0/21",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "18.68.62.0/25",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -1896,25 +1896,7 @@
     "country_name": "Colombia"
   },
   {
-    "network": "38.199.17.0/24",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "38.199.18.0/23",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "38.199.20.0/22",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "38.199.24.0/21",
+    "network": "38.199.16.0/20",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -1993,12 +1975,6 @@
   },
   {
     "network": "38.210.12.0/22",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "38.210.78.0/24",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -2124,7 +2100,7 @@
     "country_name": "Colombia"
   },
   {
-    "network": "38.224.18.0/24",
+    "network": "38.224.18.0/23",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -2340,31 +2316,7 @@
     "country_name": "Colombia"
   },
   {
-    "network": "38.236.224.0/20",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "38.236.240.0/23",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "38.236.243.0/24",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "38.236.244.0/22",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "38.236.248.0/21",
+    "network": "38.236.224.0/19",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -2755,12 +2707,6 @@
   },
   {
     "network": "45.135.54.0/26",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "45.135.54.192/27",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -3468,6 +3414,12 @@
     "country_name": "Colombia"
   },
   {
+    "network": "45.196.88.0/23",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
     "network": "45.196.91.0/24",
     "continent_code": "SA",
     "country_code": "CO",
@@ -3732,7 +3684,7 @@
     "country_name": "Colombia"
   },
   {
-    "network": "57.144.114.0/23",
+    "network": "57.144.115.128/25",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -3930,7 +3882,7 @@
     "country_name": "Colombia"
   },
   {
-    "network": "65.243.120.0/24",
+    "network": "65.243.120.0/23",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -4812,7 +4764,7 @@
     "country_name": "Colombia"
   },
   {
-    "network": "82.139.232.0/24",
+    "network": "82.117.86.0/24",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -4867,12 +4819,6 @@
   },
   {
     "network": "86.43.51.96/29",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "87.81.253.156/31",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -7770,12 +7716,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "134.238.206.255/32",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "135.106.30.0/24",
     "continent_code": "SA",
     "country_code": "CO",
@@ -8778,6 +8718,48 @@
     "country_name": "Colombia"
   },
   {
+    "network": "143.204.17.0/24",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "143.204.18.0/23",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "143.204.20.0/22",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "143.204.24.0/24",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "143.204.57.0/24",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "143.204.58.0/23",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "143.204.60.0/23",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
     "network": "143.208.52.0/22",
     "continent_code": "SA",
     "country_code": "CO",
@@ -9126,13 +9108,7 @@
     "country_name": "Colombia"
   },
   {
-    "network": "151.241.250.0/24",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "151.245.100.224/27",
+    "network": "151.245.100.0/24",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -9541,6 +9517,12 @@
   },
   {
     "network": "157.254.152.0/24",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "157.254.238.0/24",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -9955,12 +9937,6 @@
   },
   {
     "network": "165.1.224.188/31",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "165.1.224.232/29",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -10806,7 +10782,7 @@
     "country_name": "Colombia"
   },
   {
-    "network": "173.255.173.0/24",
+    "network": "173.255.173.0/25",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -13524,12 +13500,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "178.92.9.0/24",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "178.132.60.224/27",
     "continent_code": "SA",
     "country_code": "CO",
@@ -15703,12 +15673,6 @@
   },
   {
     "network": "185.198.101.0/24",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "185.207.37.128/25",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -19788,7 +19752,37 @@
     "country_name": "Colombia"
   },
   {
-    "network": "190.60.64.0/21",
+    "network": "190.60.64.0/24",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "190.60.65.0/26",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "190.60.65.96/27",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "190.60.65.128/25",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "190.60.66.0/23",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "190.60.68.0/22",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -19993,12 +19987,6 @@
   },
   {
     "network": "190.61.192.0/21",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "190.61.200.128/25",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -28632,12 +28620,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "192.135.95.0/24",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "192.140.124.0/23",
     "continent_code": "SA",
     "country_code": "CO",
@@ -28980,6 +28962,12 @@
     "country_name": "Colombia"
   },
   {
+    "network": "199.100.8.212/31",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
     "network": "199.100.8.224/31",
     "continent_code": "SA",
     "country_code": "CO",
@@ -29280,7 +29268,25 @@
     "country_name": "Colombia"
   },
   {
-    "network": "200.13.192.0/20",
+    "network": "200.13.192.0/21",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "200.13.200.0/22",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "200.13.205.0/24",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "200.13.206.0/23",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -29448,19 +29454,7 @@
     "country_name": "Colombia"
   },
   {
-    "network": "200.14.232.0/24",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "200.14.234.0/23",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "200.14.236.0/22",
+    "network": "200.14.232.0/21",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -32646,12 +32640,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "204.119.27.0/24",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "204.137.167.0/24",
     "continent_code": "SA",
     "country_code": "CO",
@@ -32826,7 +32814,7 @@
     "country_name": "Colombia"
   },
   {
-    "network": "206.62.161.178/31",
+    "network": "206.62.161.0/24",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -35658,12 +35646,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2a11:3784::/32",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2a12:5645::/32",
     "continent_code": "SA",
     "country_code": "CO",
@@ -36174,13 +36156,13 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2001:13b4:800::/40",
+    "network": "2a0c:9e05:c600::/39",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
   },
   {
-    "network": "2001:4b28:ae00::/40",
+    "network": "2001:13b4:800::/40",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -36504,12 +36486,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2a01:528:ae00::/40",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2a02:6ea0:4100::/40",
     "continent_code": "SA",
     "country_code": "CO",
@@ -36534,19 +36510,13 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2a04:1d43:ae00::/40",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2a04:1d44:ae00::/40",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
   },
   {
-    "network": "2a04:1d46:ae00::/40",
+    "network": "2a04:1d47:ae00::/40",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -36661,12 +36631,6 @@
   },
   {
     "network": "2803:e350::/41",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a00::/41",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -37560,30 +37524,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2a09:bac1:1a90::/44",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ab0::/44",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ad0::/44",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1af0::/44",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2a09:bac5:26b0::/44",
     "continent_code": "SA",
     "country_code": "CO",
@@ -37651,30 +37591,6 @@
   },
   {
     "network": "2803:e350:f0::/45",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a88::/45",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa8::/45",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac8::/45",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae8::/45",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -42528,37 +42444,7 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2803:b9c0:9fc0::/46",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2803:e350:f8::/46",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a84::/46",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa4::/46",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac4::/46",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae4::/46",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -42708,18 +42594,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2803:b9c0:90c0::/47",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2803:b9c0:90c6::/47",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2803:b9c0:90ca::/47",
     "continent_code": "SA",
     "country_code": "CO",
@@ -42750,31 +42624,13 @@
     "country_name": "Colombia"
   },
   {
+    "network": "2803:b9c0:9fc0::/47",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
     "network": "2803:e350:fc::/47",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a82::/47",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa2::/47",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac2::/47",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae2::/47",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -42871,6 +42727,12 @@
   },
   {
     "network": "2001:470:8a2b::/48",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2001:470:8d41::/48",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -43740,12 +43602,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2800:1e0:1030::/48",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2800:1e0:2450::/48",
     "continent_code": "SA",
     "country_code": "CO",
@@ -43945,12 +43801,6 @@
   },
   {
     "network": "2801:10:e800::/48",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2801:10:f000::/48",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -44892,12 +44742,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2801:1c:300f::/48",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2801:1c:3800::/48",
     "continent_code": "SA",
     "country_code": "CO",
@@ -45402,6 +45246,18 @@
     "country_name": "Colombia"
   },
   {
+    "network": "2803:b9c0:90c0::/48",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2803:b9c0:90c7::/48",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
     "network": "2803:b9c0:90c8::/48",
     "continent_code": "SA",
     "country_code": "CO",
@@ -45421,6 +45277,12 @@
   },
   {
     "network": "2803:b9c0:91c1::/48",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2803:b9c0:9fc2::/48",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -45576,7 +45438,7 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2a03:2880:f32f::/48",
+    "network": "2a03:2880:f38e::/48",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -45739,30 +45601,6 @@
   },
   {
     "network": "2a07:54c0:ffee::/48",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a81::/48",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa1::/48",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac1::/48",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae1::/48",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -45972,31 +45810,13 @@
     "country_name": "Colombia"
   },
   {
+    "network": "2803:b9c0:90c1::/49",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
     "network": "2a04:4e41:3a11:8000::/49",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a80:8000::/49",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa0:8000::/49",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac0:8000::/49",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae0:8000::/49",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -46014,37 +45834,7 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2803:b9c0:90c3::/50",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2a04:4e41:3a11:4000::/50",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a80:4000::/50",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa0:4000::/50",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac0:4000::/50",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae0:4000::/50",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -46057,36 +45847,6 @@
   },
   {
     "network": "2800:490:8001:c000::/51",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2803:b9c0:90c3:4000::/51",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a80:2000::/51",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa0:2000::/51",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac0:2000::/51",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae0:2000::/51",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -46152,30 +45912,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2a09:bac1:1a80:1000::/52",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa0:1000::/52",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac0:1000::/52",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae0:1000::/52",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2a0c:9a40:95b2:f000::/52",
     "continent_code": "SA",
     "country_code": "CO",
@@ -46189,30 +45925,6 @@
   },
   {
     "network": "2800:490:8001:e000::/53",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a80:800::/53",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa0:800::/53",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac0:800::/53",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae0:800::/53",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -46284,30 +45996,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2a09:bac1:1a80:400::/54",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa0:400::/54",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac0:400::/54",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae0:400::/54",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2800:3d0:10c0:400::/55",
     "continent_code": "SA",
     "country_code": "CO",
@@ -46369,30 +46057,6 @@
   },
   {
     "network": "2a04:4e41:74:9c00::/55",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a80:200::/55",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa0:200::/55",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac0:200::/55",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae0:200::/55",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -46542,6 +46206,18 @@
     "country_name": "Colombia"
   },
   {
+    "network": "2a04:4e41:92:5600::/56",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a04:4e41:94:5600::/56",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
     "network": "2a04:4e41:98:5600::/56",
     "continent_code": "SA",
     "country_code": "CO",
@@ -46549,30 +46225,6 @@
   },
   {
     "network": "2a04:4e41:9c:5600::/56",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a80:100::/56",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa0:100::/56",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac0:100::/56",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae0:100::/56",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -46596,30 +46248,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2a09:bac1:1a80:80::/57",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa0:80::/57",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac0:80::/57",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae0:80::/57",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2a02:26f7:f7cc:500::/58",
     "continent_code": "SA",
     "country_code": "CO",
@@ -46627,54 +46255,6 @@
   },
   {
     "network": "2a02:26f7:f7d8:500::/58",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a80:40::/58",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa0:40::/58",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac0:40::/58",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae0:40::/58",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a80:20::/59",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa0:20::/59",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac0:20::/59",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae0:20::/59",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -46723,30 +46303,6 @@
   },
   {
     "network": "2a02:26f7:f7d8:e160::/60",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a80:10::/60",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa0:10::/60",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac0:10::/60",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae0:10::/60",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -46872,54 +46428,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2a09:bac1:1a80:4::/62",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a80:c::/62",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa0:4::/62",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa0:c::/62",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac0:4::/62",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac0:c::/62",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae0:4::/62",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae0:c::/62",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2001:470:1f17:182::/63",
     "continent_code": "SA",
     "country_code": "CO",
@@ -47023,54 +46531,6 @@
   },
   {
     "network": "2a09:bac0:1000:992::/63",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a80:2::/63",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1a80:a::/63",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa0:2::/63",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1aa0:a::/63",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac0:2::/63",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ac0:a::/63",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae0:2::/63",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2a09:bac1:1ae0:a::/63",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -48126,12 +47586,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2001:5a0:5400::/64",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2001:668:1f:43::/64",
     "continent_code": "SA",
     "country_code": "CO",
@@ -48882,49 +48336,433 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2a09:bac1:1a80:1::/64",
+    "network": "2a09:bac1:1a00::/64",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
   },
   {
-    "network": "2a09:bac1:1a80:9::/64",
+    "network": "2a09:bac1:1a00:8::/64",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
   },
   {
-    "network": "2a09:bac1:1aa0:1::/64",
+    "network": "2a09:bac1:1a00:10::/64",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
   },
   {
-    "network": "2a09:bac1:1aa0:9::/64",
+    "network": "2a09:bac1:1a00:18::/64",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
   },
   {
-    "network": "2a09:bac1:1ac0:1::/64",
+    "network": "2a09:bac1:1a00:20::/64",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
   },
   {
-    "network": "2a09:bac1:1ac0:9::/64",
+    "network": "2a09:bac1:1a00:28::/64",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
   },
   {
-    "network": "2a09:bac1:1ae0:1::/64",
+    "network": "2a09:bac1:1a00:30::/64",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
   },
   {
-    "network": "2a09:bac1:1ae0:9::/64",
+    "network": "2a09:bac1:1a00:38::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a00:40::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a00:48::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a00:50::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a00:58::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a00:60::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a00:68::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a00:70::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a00:78::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a00:80::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a00:88::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:8::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:10::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:18::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:20::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:28::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:30::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:38::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:40::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:48::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:50::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:58::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:60::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:68::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:70::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:78::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:80::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a20:88::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:8::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:10::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:18::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:20::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:28::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:30::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:38::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:40::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:48::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:50::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:58::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:60::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:68::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:70::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:78::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:80::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a40:88::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:8::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:10::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:18::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:20::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:28::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:30::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:38::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:40::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:48::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:50::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:58::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:60::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:68::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:70::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:78::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:80::/64",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2a09:bac1:1a60:88::/64",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -49170,6 +49008,12 @@
     "country_name": "Colombia"
   },
   {
+    "network": "2001:5a0:5400::/110",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
     "network": "2804:5330:2:2::18:0/111",
     "continent_code": "SA",
     "country_code": "CO",
@@ -49224,78 +49068,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2803:b0e0:1::8000/113",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2803:b0e0:1::4000/114",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2803:b0e0:1::2000/115",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2803:b0e0:1::1000/116",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2803:b0e0:1::800/117",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2803:b0e0:1::400/118",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2803:b0e0:1::200/119",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2803:b0e0:1::100/120",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2803:b0e0:1::80/121",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2803:b0e0:1::40/122",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2803:b0e0:1::20/123",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2803:b0e0:1::10/124",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2804:5330:2:2::1c:10/124",
     "continent_code": "SA",
     "country_code": "CO",
@@ -49326,7 +49098,7 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2803:b0e0:1::c/126",
+    "network": "2600:1488:c001::/126",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -49350,6 +49122,12 @@
     "country_name": "Colombia"
   },
   {
+    "network": "2804:5330:2:2::1c:48/126",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
     "network": "2804:5330:2:6::2:4/126",
     "continent_code": "SA",
     "country_code": "CO",
@@ -49362,13 +49140,25 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2600:1488:5fc4::1a/127",
+    "network": "2600:1419:5a00:40a::/127",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
   },
   {
-    "network": "2600:1488:c001::/127",
+    "network": "2600:1419:5a00:603::/127",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2600:1419:5a00:60a::/127",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2600:1488:5fc4::1a/127",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -49393,12 +49183,6 @@
   },
   {
     "network": "2804:5330:2:2::1c:3c/127",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2804:5330:2:2::1c:48/127",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -49488,12 +49272,6 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2600:1419:5a00:406::1/128",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2600:1419:5a00:502::1/128",
     "continent_code": "SA",
     "country_code": "CO",
@@ -49501,6 +49279,12 @@
   },
   {
     "network": "2600:1419:5a00:506::1/128",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2600:1419:5a00:50a::1/128",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -49555,6 +49339,12 @@
   },
   {
     "network": "2600:1419:c600:302::1/128",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2600:1419:c600:303::1/128",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -49794,6 +49584,12 @@
     "country_name": "Colombia"
   },
   {
+    "network": "2600:1419:c600:1402::1/128",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
     "network": "2600:1419:c600:1501::/128",
     "continent_code": "SA",
     "country_code": "CO",
@@ -49806,6 +49602,18 @@
     "country_name": "Colombia"
   },
   {
+    "network": "2600:1419:c600:1a05::1/128",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2600:1419:c600:1a08::1/128",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
     "network": "2600:1419:c600:1a0c::1/128",
     "continent_code": "SA",
     "country_code": "CO",
@@ -49813,6 +49621,18 @@
   },
   {
     "network": "2600:1419:c600:1a0d::1/128",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2600:1419:c600:1b05::1/128",
+    "continent_code": "SA",
+    "country_code": "CO",
+    "country_name": "Colombia"
+  },
+  {
+    "network": "2600:1419:c600:1b07::1/128",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -49842,19 +49662,7 @@
     "country_name": "Colombia"
   },
   {
-    "network": "2600:1419:c600:1c12::1/128",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
     "network": "2600:1419:c600:1d07::1/128",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2600:1419:c600:1d09::1/128",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"
@@ -49873,12 +49681,6 @@
   },
   {
     "network": "2600:1488:5fc4::34/128",
-    "continent_code": "SA",
-    "country_code": "CO",
-    "country_name": "Colombia"
-  },
-  {
-    "network": "2600:1488:c001::3/128",
     "continent_code": "SA",
     "country_code": "CO",
     "country_name": "Colombia"

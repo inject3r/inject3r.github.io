@@ -11776,14 +11776,6 @@
     "domain": "rt.ru"
   },
   {
-    "network": "90.189.136.0/24",
-    "asn": "12389",
-    "country_code": "RU",
-    "name": "ROSTELECOM-AS",
-    "org": "PJSC Rostelecom",
-    "domain": "rt.ru"
-  },
-  {
     "network": "90.189.137.0/24",
     "asn": "12389",
     "country_code": "RU",
@@ -26136,7 +26128,7 @@
     "domain": "smartape.ru"
   },
   {
-    "network": "2a06:dd00::/32",
+    "network": "2a06:dd00::/40",
     "asn": "56694",
     "country_code": "RU",
     "name": "SmartApe",
@@ -26193,14 +26185,6 @@
   },
   {
     "network": "2.27.143.0/24",
-    "asn": "219147",
-    "country_code": "RU",
-    "name": "RAWI-NETWORK-AS",
-    "org": "Moskalev Georgiy",
-    "domain": "rawi.network"
-  },
-  {
-    "network": "13.143.206.0/24",
     "asn": "219147",
     "country_code": "RU",
     "name": "RAWI-NETWORK-AS",
@@ -27097,6 +27081,14 @@
   },
   {
     "network": "185.12.92.0/22",
+    "asn": "210079",
+    "country_code": "RU",
+    "name": "EUROBYTE",
+    "org": "EuroByte LLC",
+    "domain": "eurobyte.ru"
+  },
+  {
+    "network": "185.12.92.0/24",
     "asn": "210079",
     "country_code": "RU",
     "name": "EUROBYTE",
@@ -47761,6 +47753,14 @@
   },
   {
     "network": "195.3.135.0/24",
+    "asn": "201776",
+    "country_code": "RU",
+    "name": "MIRANDA-AS",
+    "org": "Miranda-Media Ltd",
+    "domain": "miranda-media.ru"
+  },
+  {
+    "network": "195.69.200.0/22",
     "asn": "201776",
     "country_code": "RU",
     "name": "MIRANDA-AS",
@@ -76616,6 +76616,14 @@
     "domain": "selectel.ru"
   },
   {
+    "network": "89.191.224.0/24",
+    "asn": "49505",
+    "country_code": "RU",
+    "name": "SELECTEL",
+    "org": "JSC Selectel",
+    "domain": "selectel.ru"
+  },
+  {
     "network": "89.223.24.0/21",
     "asn": "49505",
     "country_code": "RU",
@@ -78473,6 +78481,14 @@
   },
   {
     "network": "185.17.11.0/24",
+    "asn": "49505",
+    "country_code": "RU",
+    "name": "SELECTEL",
+    "org": "JSC Selectel",
+    "domain": "selectel.ru"
+  },
+  {
+    "network": "185.46.154.0/24",
     "asn": "49505",
     "country_code": "RU",
     "name": "SELECTEL",
@@ -92488,6 +92504,14 @@
     "domain": "fortis.host"
   },
   {
+    "network": "178.251.206.0/24",
+    "asn": "41745",
+    "country_code": "RU",
+    "name": "FORTIS-AS",
+    "org": "Ilia Baikov",
+    "domain": "fortis.host"
+  },
+  {
     "network": "185.33.24.0/24",
     "asn": "41745",
     "country_code": "RU",
@@ -92745,6 +92769,14 @@
   },
   {
     "network": "185.255.179.0/24",
+    "asn": "41745",
+    "country_code": "RU",
+    "name": "FORTIS-AS",
+    "org": "Ilia Baikov",
+    "domain": "fortis.host"
+  },
+  {
+    "network": "187.52.41.0/24",
     "asn": "41745",
     "country_code": "RU",
     "name": "FORTIS-AS",
@@ -93270,6 +93302,14 @@
     "name": "Lugalink",
     "org": "OOO \"LUGALINK\"",
     "domain": "yandex.ru"
+  },
+  {
+    "network": "5.42.214.0/24",
+    "asn": "60287",
+    "country_code": "RU",
+    "name": "IPDOM-AS",
+    "org": "IPDOM LLC",
+    "domain": ""
   },
   {
     "network": "5.42.215.0/24",
@@ -98216,14 +98256,6 @@
     "domain": "reg.ru"
   },
   {
-    "network": "5.63.157.0/24",
-    "asn": "197695",
-    "country_code": "RU",
-    "name": "AS-REGRU",
-    "org": "\"Domain names registrar REG.RU\", Ltd",
-    "domain": "reg.ru"
-  },
-  {
     "network": "5.63.158.0/24",
     "asn": "197695",
     "country_code": "RU",
@@ -98393,14 +98425,6 @@
   },
   {
     "network": "37.140.194.0/24",
-    "asn": "197695",
-    "country_code": "RU",
-    "name": "AS-REGRU",
-    "org": "\"Domain names registrar REG.RU\", Ltd",
-    "domain": "reg.ru"
-  },
-  {
-    "network": "37.140.195.0/24",
     "asn": "197695",
     "country_code": "RU",
     "name": "AS-REGRU",
@@ -101352,6 +101376,14 @@
     "domain": "reg.ru"
   },
   {
+    "network": "194.226.113.0/24",
+    "asn": "197695",
+    "country_code": "RU",
+    "name": "AS-REGRU",
+    "org": "\"Domain names registrar REG.RU\", Ltd",
+    "domain": "reg.ru"
+  },
+  {
     "network": "194.226.115.0/24",
     "asn": "197695",
     "country_code": "RU",
@@ -101601,6 +101633,14 @@
   },
   {
     "network": "195.208.3.0/24",
+    "asn": "197695",
+    "country_code": "RU",
+    "name": "AS-REGRU",
+    "org": "\"Domain names registrar REG.RU\", Ltd",
+    "domain": "reg.ru"
+  },
+  {
+    "network": "195.208.39.0/24",
     "asn": "197695",
     "country_code": "RU",
     "name": "AS-REGRU",
@@ -103513,14 +103553,6 @@
   },
   {
     "network": "195.114.122.0/24",
-    "asn": "8369",
-    "country_code": "RU",
-    "name": "INTERSVYAZ-AS",
-    "org": "Intersvyaz-2 JSC",
-    "domain": "is74.ru"
-  },
-  {
-    "network": "195.114.123.0/24",
     "asn": "8369",
     "country_code": "RU",
     "name": "INTERSVYAZ-AS",
@@ -106921,14 +106953,6 @@
   },
   {
     "network": "195.191.88.0/23",
-    "asn": "8595",
-    "country_code": "RU",
-    "name": "WESTCALL-AS",
-    "org": "OOO WestCall Ltd.",
-    "domain": "westcall.ru"
-  },
-  {
-    "network": "195.208.80.0/20",
     "asn": "8595",
     "country_code": "RU",
     "name": "WESTCALL-AS",
@@ -131008,14 +131032,6 @@
     "domain": "kvant-telecom.ru"
   },
   {
-    "network": "5.187.92.0/22",
-    "asn": "44604",
-    "country_code": "RU",
-    "name": "KVANT-TELECOM-AS",
-    "org": "JSC KVANT-TELEKOM",
-    "domain": "kvant-telecom.ru"
-  },
-  {
     "network": "31.210.223.0/24",
     "asn": "44604",
     "country_code": "RU",
@@ -131049,22 +131065,6 @@
   },
   {
     "network": "109.106.143.0/24",
-    "asn": "44604",
-    "country_code": "RU",
-    "name": "KVANT-TELECOM-AS",
-    "org": "JSC KVANT-TELEKOM",
-    "domain": "kvant-telecom.ru"
-  },
-  {
-    "network": "109.106.151.0/24",
-    "asn": "44604",
-    "country_code": "RU",
-    "name": "KVANT-TELECOM-AS",
-    "org": "JSC KVANT-TELEKOM",
-    "domain": "kvant-telecom.ru"
-  },
-  {
-    "network": "109.106.152.0/22",
     "asn": "44604",
     "country_code": "RU",
     "name": "KVANT-TELECOM-AS",
@@ -139776,22 +139776,6 @@
     "domain": ""
   },
   {
-    "network": "93.190.12.0/24",
-    "asn": "218749",
-    "country_code": "RU",
-    "name": "CYBERLAB-AS",
-    "org": "CYBERLAB LLC",
-    "domain": ""
-  },
-  {
-    "network": "185.86.13.0/24",
-    "asn": "218749",
-    "country_code": "RU",
-    "name": "CYBERLAB-AS",
-    "org": "CYBERLAB LLC",
-    "domain": ""
-  },
-  {
     "network": "185.243.180.0/24",
     "asn": "218749",
     "country_code": "RU",
@@ -139801,14 +139785,6 @@
   },
   {
     "network": "185.243.181.0/24",
-    "asn": "218749",
-    "country_code": "RU",
-    "name": "CYBERLAB-AS",
-    "org": "CYBERLAB LLC",
-    "domain": ""
-  },
-  {
-    "network": "185.243.182.0/24",
     "asn": "218749",
     "country_code": "RU",
     "name": "CYBERLAB-AS",
@@ -139953,30 +139929,6 @@
   },
   {
     "network": "212.193.25.0/24",
-    "asn": "218261",
-    "country_code": "RU",
-    "name": "DEN-AS",
-    "org": "Dimitriev Evgeny Nikolaevich",
-    "domain": ""
-  },
-  {
-    "network": "217.60.200.0/24",
-    "asn": "218261",
-    "country_code": "RU",
-    "name": "DEN-AS",
-    "org": "Dimitriev Evgeny Nikolaevich",
-    "domain": ""
-  },
-  {
-    "network": "217.60.203.0/24",
-    "asn": "218261",
-    "country_code": "RU",
-    "name": "DEN-AS",
-    "org": "Dimitriev Evgeny Nikolaevich",
-    "domain": ""
-  },
-  {
-    "network": "217.60.204.0/24",
     "asn": "218261",
     "country_code": "RU",
     "name": "DEN-AS",
@@ -140177,14 +140129,6 @@
   },
   {
     "network": "85.204.240.0/24",
-    "asn": "48347",
-    "country_code": "RU",
-    "name": "MTW-AS",
-    "org": "JSC Mediasoft ekspert",
-    "domain": "mtw.ru"
-  },
-  {
-    "network": "91.229.117.0/24",
     "asn": "48347",
     "country_code": "RU",
     "name": "MTW-AS",
@@ -142048,14 +141992,6 @@
     "domain": "comcor.ru"
   },
   {
-    "network": "2a02:290::/32",
-    "asn": "8732",
-    "country_code": "RU",
-    "name": "COMCOR-AS",
-    "org": "JSC Comcor",
-    "domain": "comcor.ru"
-  },
-  {
     "network": "31.13.45.0/24",
     "asn": "202150",
     "country_code": "RU",
@@ -142545,14 +142481,6 @@
   },
   {
     "network": "81.222.218.0/23",
-    "asn": "16345",
-    "country_code": "RU",
-    "name": "BEE-AS",
-    "org": "PJSC \"Vimpelcom\"",
-    "domain": "beeline.ru"
-  },
-  {
-    "network": "83.220.224.0/24",
     "asn": "16345",
     "country_code": "RU",
     "name": "BEE-AS",
@@ -150152,6 +150080,14 @@
     "domain": "mastertel.ru"
   },
   {
+    "network": "91.229.117.0/24",
+    "asn": "29226",
+    "country_code": "RU",
+    "name": "MASTERTEL-AS",
+    "org": "JSC Mastertel",
+    "domain": "mastertel.ru"
+  },
+  {
     "network": "94.141.104.0/22",
     "asn": "29226",
     "country_code": "RU",
@@ -150329,6 +150265,14 @@
   },
   {
     "network": "195.133.255.0/24",
+    "asn": "29226",
+    "country_code": "RU",
+    "name": "MASTERTEL-AS",
+    "org": "JSC Mastertel",
+    "domain": "mastertel.ru"
+  },
+  {
+    "network": "195.208.80.0/20",
     "asn": "29226",
     "country_code": "RU",
     "name": "MASTERTEL-AS",
@@ -151152,6 +151096,14 @@
     "domain": "turtleguard.cloud"
   },
   {
+    "network": "31.59.159.0/24",
+    "asn": "219506",
+    "country_code": "RU",
+    "name": "TURTLEGUARD-CLOUD-AS",
+    "org": "Vladislav Doniy",
+    "domain": "turtleguard.cloud"
+  },
+  {
     "network": "31.59.188.0/24",
     "asn": "219506",
     "country_code": "RU",
@@ -151817,6 +151769,14 @@
   },
   {
     "network": "132.243.230.0/24",
+    "asn": "33842",
+    "country_code": "RU",
+    "name": "NOT_USED",
+    "org": "Citytelecom LLC",
+    "domain": "citytelecom.ru"
+  },
+  {
+    "network": "143.246.41.0/24",
     "asn": "33842",
     "country_code": "RU",
     "name": "NOT_USED",
@@ -153409,6 +153369,14 @@
   },
   {
     "network": "91.214.123.0/24",
+    "asn": "56701",
+    "country_code": "RU",
+    "name": "AVANTA-AS",
+    "org": "LLC \"AVANTA TELECOM\"",
+    "domain": "avanta-telecom.ru"
+  },
+  {
+    "network": "129.101.85.0/24",
     "asn": "56701",
     "country_code": "RU",
     "name": "AVANTA-AS",
@@ -160912,14 +160880,6 @@
     "domain": "megafon.ru"
   },
   {
-    "network": "178.178.207.0/24",
-    "asn": "31133",
-    "country_code": "RU",
-    "name": "MF-MGSM-AS",
-    "org": "PJSC MegaFon",
-    "domain": "megafon.ru"
-  },
-  {
     "network": "178.178.208.0/23",
     "asn": "31133",
     "country_code": "RU",
@@ -161017,14 +160977,6 @@
   },
   {
     "network": "185.12.208.0/23",
-    "asn": "31133",
-    "country_code": "RU",
-    "name": "MF-MGSM-AS",
-    "org": "PJSC MegaFon",
-    "domain": "megafon.ru"
-  },
-  {
-    "network": "185.210.140.0/23",
     "asn": "31133",
     "country_code": "RU",
     "name": "MF-MGSM-AS",
@@ -197080,510 +197032,6 @@
     "domain": "sibintek.ru"
   },
   {
-    "network": "45.146.131.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "45.151.101.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "45.151.102.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "45.152.198.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "77.221.151.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "79.137.192.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "82.117.87.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "85.192.30.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "85.192.56.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "92.246.138.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "94.228.173.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "94.228.175.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "109.107.189.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "109.120.152.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "138.124.13.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "138.124.14.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "176.124.222.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "176.124.223.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "178.20.208.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "178.159.94.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "178.236.242.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "178.236.250.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "185.96.80.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "185.103.100.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "185.221.199.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.88.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.89.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.90.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.91.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.216.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.217.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.218.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.219.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.220.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.221.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.222.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.223.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.230.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.231.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.244.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.245.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.246.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.247.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.248.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.249.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.250.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "193.233.251.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "194.26.229.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "194.113.106.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "217.144.184.0/24",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "2a01:e5c0::/36",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "2a01:e5c0:1000::/36",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "2a0f:cdc6:2010::/44",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "2a0f:cdc6:2020::/44",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "2a0f:cdc6:5030::/44",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "2a11:fc80::/30",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "2a11:fc84::/30",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "2a12:5940:d000::/36",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "2a12:5940:e000::/36",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "2a14:a084:1000::/36",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "2a14:a084:2000::/36",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "2a14:a084:c000::/36",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
-    "network": "2a14:a084:d000::/36",
-    "asn": "216246",
-    "country_code": "RU",
-    "name": "RU-AEZA-AS",
-    "org": "Aeza Group LLC",
-    "domain": "aeza.ru"
-  },
-  {
     "network": "45.146.228.0/24",
     "asn": "44648",
     "country_code": "RU",
@@ -206952,14 +206400,6 @@
     "domain": "akado-telecom.ru"
   },
   {
-    "network": "2a02:7800::/32",
-    "asn": "15582",
-    "country_code": "RU",
-    "name": "AKADO-B2C-AS",
-    "org": "JSC Comcor",
-    "domain": "akado-telecom.ru"
-  },
-  {
     "network": "46.42.134.0/23",
     "asn": "20919",
     "country_code": "RU",
@@ -208569,14 +208009,6 @@
   },
   {
     "network": "46.46.2.0/23",
-    "asn": "44724",
-    "country_code": "RU",
-    "name": "OCTOPUSNET-AS",
-    "org": "Octopusnet LTD",
-    "domain": "inetvl.ru"
-  },
-  {
-    "network": "46.46.4.0/22",
     "asn": "44724",
     "country_code": "RU",
     "name": "OCTOPUSNET-AS",
@@ -233520,14 +232952,6 @@
     "domain": "starlink.ru"
   },
   {
-    "network": "94.141.163.0/24",
-    "asn": "34602",
-    "country_code": "RU",
-    "name": "STARLINK-AS",
-    "org": "MEGASVYAZ LLC",
-    "domain": "starlink.ru"
-  },
-  {
     "network": "94.141.164.0/22",
     "asn": "34602",
     "country_code": "RU",
@@ -237078,6 +236502,478 @@
     "name": "RESO-AS",
     "org": "JSC Bank RESO Credit",
     "domain": ""
+  },
+  {
+    "network": "77.221.151.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "79.137.192.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "82.117.87.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "85.192.30.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "85.192.56.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "92.246.138.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "94.228.173.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "94.228.175.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "109.107.189.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "109.120.152.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "138.124.13.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "138.124.14.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "176.124.222.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "176.124.223.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "178.20.208.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "178.159.94.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "178.236.242.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "178.236.250.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "185.96.80.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "185.103.100.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "185.221.199.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.88.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.89.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.90.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.91.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.216.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.217.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.218.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.219.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.220.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.221.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.222.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.223.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.230.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.231.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.244.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.245.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.246.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.247.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.248.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.249.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.250.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "193.233.251.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "194.26.229.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "194.113.106.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "217.144.184.0/24",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "2a01:e5c0::/36",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "2a01:e5c0:1000::/36",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "2a0f:cdc6:2010::/44",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "2a0f:cdc6:2020::/44",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "2a0f:cdc6:5030::/44",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "2a11:fc80::/30",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "2a11:fc84::/30",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "2a12:5940:d000::/36",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "2a12:5940:e000::/36",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "2a14:a084:1000::/36",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "2a14:a084:2000::/36",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "2a14:a084:c000::/36",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
+  },
+  {
+    "network": "2a14:a084:d000::/36",
+    "asn": "216246",
+    "country_code": "RU",
+    "name": "RU-AEZA-AS",
+    "org": "Aeza Group LLC",
+    "domain": "aeza.ru"
   },
   {
     "network": "77.222.45.0/24",
@@ -243350,30 +243246,6 @@
     "name": "FT-AS",
     "org": "JSC \"Futures Telecom\"",
     "domain": "futures.ru"
-  },
-  {
-    "network": "78.140.210.0/24",
-    "asn": "200362",
-    "country_code": "RU",
-    "name": "Internet_Systems_LLC",
-    "org": "Internet Systems LLC",
-    "domain": "smart-m2m.ru"
-  },
-  {
-    "network": "94.140.214.0/24",
-    "asn": "200362",
-    "country_code": "RU",
-    "name": "Internet_Systems_LLC",
-    "org": "Internet Systems LLC",
-    "domain": "smart-m2m.ru"
-  },
-  {
-    "network": "94.140.215.0/24",
-    "asn": "200362",
-    "country_code": "RU",
-    "name": "Internet_Systems_LLC",
-    "org": "Internet Systems LLC",
-    "domain": "smart-m2m.ru"
   },
   {
     "network": "78.140.212.0/24",
@@ -251728,14 +251600,6 @@
     "domain": "eesnet.ru"
   },
   {
-    "network": "2a0b:97c0::/29",
-    "asn": "58067",
-    "country_code": "RU",
-    "name": "ASCHITATEH",
-    "org": "JOINT-STOCK COMPANY \"MOSCOW ENERGY COMMUNICATION NODE\"",
-    "domain": "eesnet.ru"
-  },
-  {
     "network": "80.90.65.0/24",
     "asn": "21266",
     "country_code": "RU",
@@ -251870,6 +251734,14 @@
     "name": "RU-KPTUS",
     "org": "Krasnoyarsky PTUS ZAO",
     "domain": "4line.ru"
+  },
+  {
+    "network": "80.91.205.0/24",
+    "asn": "204919",
+    "country_code": "RU",
+    "name": "KRASAVIA",
+    "org": "JSC \"KrasAvia\"",
+    "domain": "krasavia.ru"
   },
   {
     "network": "80.92.32.0/23",
@@ -264928,6 +264800,14 @@
     "domain": "vrn.tv"
   },
   {
+    "network": "84.21.164.0/23",
+    "asn": "60840",
+    "country_code": "RU",
+    "name": "TELECOMSERVICEVRN",
+    "org": "OJSC Telecom-Service",
+    "domain": "vrn.tv"
+  },
+  {
     "network": "84.21.164.0/24",
     "asn": "60840",
     "country_code": "RU",
@@ -264937,6 +264817,14 @@
   },
   {
     "network": "84.21.165.0/24",
+    "asn": "60840",
+    "country_code": "RU",
+    "name": "TELECOMSERVICEVRN",
+    "org": "OJSC Telecom-Service",
+    "domain": "vrn.tv"
+  },
+  {
+    "network": "84.21.166.0/23",
     "asn": "60840",
     "country_code": "RU",
     "name": "TELECOMSERVICEVRN",
@@ -265681,14 +265569,6 @@
   },
   {
     "network": "84.237.4.0/23",
-    "asn": "34479",
-    "country_code": "RU",
-    "name": "tsc-as",
-    "org": "\"Computational technologies - consulting\" LLC",
-    "domain": "ct-consulting.ru"
-  },
-  {
-    "network": "84.237.6.0/23",
     "asn": "34479",
     "country_code": "RU",
     "name": "tsc-as",
@@ -276033,14 +275913,6 @@
   },
   {
     "network": "2a0b:4e07:63f1::/48",
-    "asn": "218750",
-    "country_code": "RU",
-    "name": "CHEESE-AS",
-    "org": "Egor Belanov",
-    "domain": "is-definitely.gay"
-  },
-  {
-    "network": "2a0b:4e07:63ff::/48",
     "asn": "218750",
     "country_code": "RU",
     "name": "CHEESE-AS",
@@ -287880,14 +287752,6 @@
     "domain": "simplex39.ru"
   },
   {
-    "network": "91.208.39.0/24",
-    "asn": "47668",
-    "country_code": "RU",
-    "name": "SCANEX-AS",
-    "org": "LLC \"R&D Center \"ScanEx\"",
-    "domain": "scanex.ru"
-  },
-  {
     "network": "91.208.42.0/24",
     "asn": "47577",
     "country_code": "RU",
@@ -293988,8 +293852,8 @@
     "asn": "197169",
     "country_code": "RU",
     "name": "TaxNet-AS",
-    "org": "ZAO TaxNet",
-    "domain": "taxnet.ru"
+    "org": "SKB Kontur Production JSC",
+    "domain": "skbkontur.ru"
   },
   {
     "network": "91.224.80.0/23",
@@ -296608,6 +296472,14 @@
     "domain": "comtelco.ru"
   },
   {
+    "network": "91.231.218.0/23",
+    "asn": "57354",
+    "country_code": "RU",
+    "name": "SYSTEMA-AS",
+    "org": "SYSTEMA Ltd",
+    "domain": "cyxym.org"
+  },
+  {
     "network": "91.231.218.0/24",
     "asn": "57354",
     "country_code": "RU",
@@ -298800,7 +298672,23 @@
     "domain": "ibrae.ac.ru"
   },
   {
+    "network": "91.238.188.0/24",
+    "asn": "50707",
+    "country_code": "RU",
+    "name": "IBARE-AS",
+    "org": "Autonomous Non-profit Organisation Energy Safety Analysis Center of IBRAE RAN",
+    "domain": "ibrae.ac.ru"
+  },
+  {
     "network": "91.238.189.0/24",
+    "asn": "50707",
+    "country_code": "RU",
+    "name": "IBARE-AS",
+    "org": "Autonomous Non-profit Organisation Energy Safety Analysis Center of IBRAE RAN",
+    "domain": "ibrae.ac.ru"
+  },
+  {
+    "network": "91.238.190.0/24",
     "asn": "50707",
     "country_code": "RU",
     "name": "IBARE-AS",
@@ -301830,6 +301718,38 @@
     "name": "RRPK-Vl-AS",
     "org": "Russian Fishery LLC",
     "domain": "russianfishery.ru"
+  },
+  {
+    "network": "92.242.58.0/24",
+    "asn": "208502",
+    "country_code": "RU",
+    "name": "DSC-AS",
+    "org": "Data Storage Center JSC",
+    "domain": "rt-dc.ru"
+  },
+  {
+    "network": "185.129.206.0/24",
+    "asn": "208502",
+    "country_code": "RU",
+    "name": "DSC-AS",
+    "org": "Data Storage Center JSC",
+    "domain": "rt-dc.ru"
+  },
+  {
+    "network": "185.129.207.0/24",
+    "asn": "208502",
+    "country_code": "RU",
+    "name": "DSC-AS",
+    "org": "Data Storage Center JSC",
+    "domain": "rt-dc.ru"
+  },
+  {
+    "network": "2a00:9720::/32",
+    "asn": "208502",
+    "country_code": "RU",
+    "name": "DSC-AS",
+    "org": "Data Storage Center JSC",
+    "domain": "rt-dc.ru"
   },
   {
     "network": "92.246.148.0/22",
@@ -305952,6 +305872,22 @@
     "domain": "kassir.ru"
   },
   {
+    "network": "94.140.214.0/24",
+    "asn": "200362",
+    "country_code": "RU",
+    "name": "Internet_Systems_LLC",
+    "org": "Internet Systems LLC",
+    "domain": "smart-m2m.ru"
+  },
+  {
+    "network": "94.140.215.0/24",
+    "asn": "200362",
+    "country_code": "RU",
+    "name": "Internet_Systems_LLC",
+    "org": "Internet Systems LLC",
+    "domain": "smart-m2m.ru"
+  },
+  {
     "network": "94.140.216.0/24",
     "asn": "56669",
     "country_code": "RU",
@@ -306752,6 +306688,14 @@
     "domain": "unit7.ru"
   },
   {
+    "network": "94.159.94.0/24",
+    "asn": "211845",
+    "country_code": "RU",
+    "name": "ddevice",
+    "org": "OOO PROAYTI",
+    "domain": "citytelecom.ru"
+  },
+  {
     "network": "94.159.95.0/24",
     "asn": "211845",
     "country_code": "RU",
@@ -307097,14 +307041,6 @@
   },
   {
     "network": "94.230.252.0/23",
-    "asn": "49732",
-    "country_code": "RU",
-    "name": "TYVASVIAZINFORM-AS",
-    "org": "Joint Stock Company Tyvasviazinform",
-    "domain": "tuva.ru"
-  },
-  {
-    "network": "94.230.254.0/23",
     "asn": "49732",
     "country_code": "RU",
     "name": "TYVASVIAZINFORM-AS",
@@ -310800,14 +310736,6 @@
     "domain": "60500.ru"
   },
   {
-    "network": "95.215.127.0/24",
-    "asn": "43594",
-    "country_code": "RU",
-    "name": "SVYAZ-AS",
-    "org": "Svyaz LLC",
-    "domain": "60500.ru"
-  },
-  {
     "network": "185.184.232.0/22",
     "asn": "43594",
     "country_code": "RU",
@@ -312664,6 +312592,30 @@
     "domain": "abcd.company"
   },
   {
+    "network": "134.19.128.0/21",
+    "asn": "204137",
+    "country_code": "RU",
+    "name": "ORIONNET-IRK",
+    "org": "Orion telecom ltd",
+    "domain": "orionnet.ru"
+  },
+  {
+    "network": "134.19.135.0/24",
+    "asn": "204137",
+    "country_code": "RU",
+    "name": "ORIONNET-IRK",
+    "org": "Orion telecom ltd",
+    "domain": "orionnet.ru"
+  },
+  {
+    "network": "2a02:6860::/34",
+    "asn": "204137",
+    "country_code": "RU",
+    "name": "ORIONNET-IRK",
+    "org": "Orion telecom ltd",
+    "domain": "orionnet.ru"
+  },
+  {
     "network": "136.144.30.0/24",
     "asn": "215601",
     "country_code": "RU",
@@ -313062,6 +313014,14 @@
     "name": "SPRINTHOST",
     "org": "SPRINTHOST.RU LLC",
     "domain": "sprinthost.ru"
+  },
+  {
+    "network": "138.249.2.0/24",
+    "asn": "197286",
+    "country_code": "RU",
+    "name": "SOLIDBANK-AS",
+    "org": "JSC Solid Bank",
+    "domain": "solidbank.ru"
   },
   {
     "network": "138.249.12.0/23",
@@ -319518,126 +319478,6 @@
     "name": "BUFFHOST-AS",
     "org": "Aleksei Pautov",
     "domain": "buff.host"
-  },
-  {
-    "network": "177.166.211.0/24",
-    "asn": "48209",
-    "country_code": "RU",
-    "name": "LANCRONIX-AS",
-    "org": "OOO LANCRONIX",
-    "domain": "lancronix.ru"
-  },
-  {
-    "network": "188.75.0.0/19",
-    "asn": "48209",
-    "country_code": "RU",
-    "name": "LANCRONIX-AS",
-    "org": "OOO LANCRONIX",
-    "domain": "lancronix.ru"
-  },
-  {
-    "network": "188.75.5.0/24",
-    "asn": "48209",
-    "country_code": "RU",
-    "name": "LANCRONIX-AS",
-    "org": "OOO LANCRONIX",
-    "domain": "lancronix.ru"
-  },
-  {
-    "network": "188.75.6.0/23",
-    "asn": "48209",
-    "country_code": "RU",
-    "name": "LANCRONIX-AS",
-    "org": "OOO LANCRONIX",
-    "domain": "lancronix.ru"
-  },
-  {
-    "network": "188.75.11.0/24",
-    "asn": "48209",
-    "country_code": "RU",
-    "name": "LANCRONIX-AS",
-    "org": "OOO LANCRONIX",
-    "domain": "lancronix.ru"
-  },
-  {
-    "network": "188.75.31.0/24",
-    "asn": "48209",
-    "country_code": "RU",
-    "name": "LANCRONIX-AS",
-    "org": "OOO LANCRONIX",
-    "domain": "lancronix.ru"
-  },
-  {
-    "network": "188.75.32.0/21",
-    "asn": "48209",
-    "country_code": "RU",
-    "name": "LANCRONIX-AS",
-    "org": "OOO LANCRONIX",
-    "domain": "lancronix.ru"
-  },
-  {
-    "network": "188.75.40.0/24",
-    "asn": "48209",
-    "country_code": "RU",
-    "name": "LANCRONIX-AS",
-    "org": "OOO LANCRONIX",
-    "domain": "lancronix.ru"
-  },
-  {
-    "network": "188.75.48.0/20",
-    "asn": "48209",
-    "country_code": "RU",
-    "name": "LANCRONIX-AS",
-    "org": "OOO LANCRONIX",
-    "domain": "lancronix.ru"
-  },
-  {
-    "network": "217.79.224.0/20",
-    "asn": "48209",
-    "country_code": "RU",
-    "name": "LANCRONIX-AS",
-    "org": "OOO LANCRONIX",
-    "domain": "lancronix.ru"
-  },
-  {
-    "network": "217.79.228.0/23",
-    "asn": "48209",
-    "country_code": "RU",
-    "name": "LANCRONIX-AS",
-    "org": "OOO LANCRONIX",
-    "domain": "lancronix.ru"
-  },
-  {
-    "network": "217.79.231.0/24",
-    "asn": "48209",
-    "country_code": "RU",
-    "name": "LANCRONIX-AS",
-    "org": "OOO LANCRONIX",
-    "domain": "lancronix.ru"
-  },
-  {
-    "network": "217.79.232.0/23",
-    "asn": "48209",
-    "country_code": "RU",
-    "name": "LANCRONIX-AS",
-    "org": "OOO LANCRONIX",
-    "domain": "lancronix.ru"
-  },
-  {
-    "network": "217.79.234.0/23",
-    "asn": "48209",
-    "country_code": "RU",
-    "name": "LANCRONIX-AS",
-    "org": "OOO LANCRONIX",
-    "domain": "lancronix.ru"
-  },
-  {
-    "network": "217.79.236.0/23",
-    "asn": "48209",
-    "country_code": "RU",
-    "name": "LANCRONIX-AS",
-    "org": "OOO LANCRONIX",
-    "domain": "lancronix.ru"
   },
   {
     "network": "178.17.192.0/20",
@@ -327928,30 +327768,6 @@
     "domain": "ytss.ru"
   },
   {
-    "network": "185.129.206.0/24",
-    "asn": "208502",
-    "country_code": "RU",
-    "name": "DSC-AS",
-    "org": "Data Storage Center JSC",
-    "domain": "rt-dc.ru"
-  },
-  {
-    "network": "185.129.207.0/24",
-    "asn": "208502",
-    "country_code": "RU",
-    "name": "DSC-AS",
-    "org": "Data Storage Center JSC",
-    "domain": "rt-dc.ru"
-  },
-  {
-    "network": "2a00:9720::/32",
-    "asn": "208502",
-    "country_code": "RU",
-    "name": "DSC-AS",
-    "org": "Data Storage Center JSC",
-    "domain": "rt-dc.ru"
-  },
-  {
     "network": "185.134.148.0/22",
     "asn": "30852",
     "country_code": "RU",
@@ -331590,6 +331406,150 @@
     "name": "HR-LINK-AS",
     "org": "Innovatsii v upravlenii kadrami LLC",
     "domain": "hr-link.ru"
+  },
+  {
+    "network": "187.98.213.0/24",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "188.75.0.0/19",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "188.75.5.0/24",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "188.75.6.0/23",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "188.75.11.0/24",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "188.75.31.0/24",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "188.75.32.0/21",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "188.75.40.0/24",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "188.75.48.0/20",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "191.133.10.0/24",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "191.133.134.0/24",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "191.133.135.0/24",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "217.79.224.0/20",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "217.79.228.0/23",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "217.79.231.0/24",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "217.79.232.0/23",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "217.79.234.0/23",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
+  },
+  {
+    "network": "217.79.236.0/23",
+    "asn": "48209",
+    "country_code": "RU",
+    "name": "LANCRONIX-AS",
+    "org": "OOO LANCRONIX",
+    "domain": "lancronix.ru"
   },
   {
     "network": "188.0.0.0/19",
@@ -336102,14 +336062,6 @@
     "name": "MARAPHON-AS",
     "org": "Maraphon JSC",
     "domain": "pegnet.ru"
-  },
-  {
-    "network": "193.228.158.0/24",
-    "asn": "58306",
-    "country_code": "RU",
-    "name": "Galactika-service-AS",
-    "org": "PE Krylov Dmitriy Viktorovich",
-    "domain": ""
   },
   {
     "network": "193.228.231.0/24",
@@ -341928,14 +341880,6 @@
     "domain": "uran.ru"
   },
   {
-    "network": "195.19.197.0/24",
-    "asn": "61041",
-    "country_code": "RU",
-    "name": "ALBVVP-AS",
-    "org": "Federal Budgetary Institution \"Administration of the Lensky Basin of Inland Waterways\"",
-    "domain": "albvvp.ru"
-  },
-  {
     "network": "195.19.198.0/24",
     "asn": "34561",
     "country_code": "RU",
@@ -342662,22 +342606,6 @@
     "name": "ICMM-UB-RAS",
     "org": "Perm Federal Research Center of the Ural Branch of the Russian Academy of Sciences",
     "domain": "icmm.ru"
-  },
-  {
-    "network": "195.69.200.0/22",
-    "asn": "29031",
-    "country_code": "RU",
-    "name": "LTC",
-    "org": "Lugansk Telephone Company LLC",
-    "domain": "lugtel.com"
-  },
-  {
-    "network": "195.69.203.0/24",
-    "asn": "29031",
-    "country_code": "RU",
-    "name": "LTC",
-    "org": "Lugansk Telephone Company LLC",
-    "domain": "lugtel.com"
   },
   {
     "network": "195.69.204.0/22",
@@ -347678,14 +347606,6 @@
     "name": "PMV1SHH-Networks",
     "org": "Petr Buzikov",
     "domain": "as219442.cc"
-  },
-  {
-    "network": "2a02:6860::/34",
-    "asn": "204137",
-    "country_code": "RU",
-    "name": "ORIONNET-IRK",
-    "org": "Orion telecom ltd",
-    "domain": "orionnet.ru"
   },
   {
     "network": "2a02:ddc3::/48",

@@ -62448,6 +62448,14 @@
     "domain": "gscdn.com"
   },
   {
+    "network": "183.111.238.128/25",
+    "asn": "38688",
+    "country_code": "KR",
+    "name": "WISEN-AS-KR",
+    "org": "GSNeotek",
+    "domain": "gscdn.com"
+  },
+  {
     "network": "183.111.251.128/25",
     "asn": "38688",
     "country_code": "KR",
@@ -62497,6 +62505,14 @@
   },
   {
     "network": "211.47.30.0/24",
+    "asn": "38688",
+    "country_code": "KR",
+    "name": "WISEN-AS-KR",
+    "org": "GSNeotek",
+    "domain": "gscdn.com"
+  },
+  {
+    "network": "211.47.30.0/25",
     "asn": "38688",
     "country_code": "KR",
     "name": "WISEN-AS-KR",
@@ -71465,6 +71481,14 @@
   },
   {
     "network": "211.175.187.0/24",
+    "asn": "9457",
+    "country_code": "KR",
+    "name": "DREAMX-AS",
+    "org": "DREAMLINE CO.",
+    "domain": "dreamline.co.kr"
+  },
+  {
+    "network": "211.175.189.0/24",
     "asn": "9457",
     "country_code": "KR",
     "name": "DREAMX-AS",
@@ -84601,14 +84625,6 @@
   },
   {
     "network": "175.207.140.0/24",
-    "asn": "38701",
-    "country_code": "KR",
-    "name": "PIRANHA-AS-KR",
-    "org": "Piranha Systems",
-    "domain": "piranha.co.kr"
-  },
-  {
-    "network": "175.210.113.0/24",
     "asn": "38701",
     "country_code": "KR",
     "name": "PIRANHA-AS-KR",
@@ -152712,6 +152728,38 @@
     "domain": "slc.or.kr"
   },
   {
+    "network": "103.55.35.0/24",
+    "asn": "4671",
+    "country_code": "KR",
+    "name": "KTOA-AS-KR",
+    "org": "KTOA",
+    "domain": "ktoa.or.kr"
+  },
+  {
+    "network": "125.131.87.0/25",
+    "asn": "4671",
+    "country_code": "KR",
+    "name": "KTOA-AS-KR",
+    "org": "KTOA",
+    "domain": "ktoa.or.kr"
+  },
+  {
+    "network": "220.75.238.128/25",
+    "asn": "4671",
+    "country_code": "KR",
+    "name": "KTOA-AS-KR",
+    "org": "KTOA",
+    "domain": "ktoa.or.kr"
+  },
+  {
+    "network": "2401:8ac0:120::/48",
+    "asn": "4671",
+    "country_code": "KR",
+    "name": "KTOA-AS-KR",
+    "org": "KTOA",
+    "domain": "ktoa.or.kr"
+  },
+  {
     "network": "103.59.156.0/24",
     "asn": "45971",
     "country_code": "KR",
@@ -168782,30 +168830,6 @@
     "name": "KOTRA-AS-KR",
     "org": "KOTRA",
     "domain": "kotra.or.kr"
-  },
-  {
-    "network": "125.131.87.0/25",
-    "asn": "4671",
-    "country_code": "KR",
-    "name": "KTOA-AS-KR",
-    "org": "KTOA",
-    "domain": "ktoa.or.kr"
-  },
-  {
-    "network": "220.75.238.128/25",
-    "asn": "4671",
-    "country_code": "KR",
-    "name": "KTOA-AS-KR",
-    "org": "KTOA",
-    "domain": "ktoa.or.kr"
-  },
-  {
-    "network": "2401:8ac0:120::/48",
-    "asn": "4671",
-    "country_code": "KR",
-    "name": "KTOA-AS-KR",
-    "org": "KTOA",
-    "domain": "ktoa.or.kr"
   },
   {
     "network": "125.132.159.0/24",
@@ -186016,6 +186040,62 @@
     "domain": "kodit.or.kr"
   },
   {
+    "network": "210.97.155.0/24",
+    "asn": "18343",
+    "country_code": "KR",
+    "name": "TAEGUTECH-AS-KR",
+    "org": "Daegu Technical College",
+    "domain": "ttc.ac.kr"
+  },
+  {
+    "network": "210.97.156.0/22",
+    "asn": "18343",
+    "country_code": "KR",
+    "name": "TAEGUTECH-AS-KR",
+    "org": "Daegu Technical College",
+    "domain": "ttc.ac.kr"
+  },
+  {
+    "network": "220.66.201.0/24",
+    "asn": "18343",
+    "country_code": "KR",
+    "name": "TAEGUTECH-AS-KR",
+    "org": "Daegu Technical College",
+    "domain": "ttc.ac.kr"
+  },
+  {
+    "network": "220.66.202.0/23",
+    "asn": "18343",
+    "country_code": "KR",
+    "name": "TAEGUTECH-AS-KR",
+    "org": "Daegu Technical College",
+    "domain": "ttc.ac.kr"
+  },
+  {
+    "network": "220.66.204.0/22",
+    "asn": "18343",
+    "country_code": "KR",
+    "name": "TAEGUTECH-AS-KR",
+    "org": "Daegu Technical College",
+    "domain": "ttc.ac.kr"
+  },
+  {
+    "network": "220.66.208.0/23",
+    "asn": "18343",
+    "country_code": "KR",
+    "name": "TAEGUTECH-AS-KR",
+    "org": "Daegu Technical College",
+    "domain": "ttc.ac.kr"
+  },
+  {
+    "network": "220.66.210.0/24",
+    "asn": "18343",
+    "country_code": "KR",
+    "name": "TAEGUTECH-AS-KR",
+    "org": "Daegu Technical College",
+    "domain": "ttc.ac.kr"
+  },
+  {
     "network": "210.98.46.0/24",
     "asn": "131869",
     "country_code": "KR",
@@ -189536,6 +189616,14 @@
     "domain": "synthetixlabs.xyz"
   },
   {
+    "network": "2a0f:6284:33f6::/48",
+    "asn": "218681",
+    "country_code": "KR",
+    "name": "XR3AZN-AS",
+    "org": "Geonwoo Kim trading as Xr3azn Network",
+    "domain": "xr3azn.com"
+  },
+  {
     "network": "2a0f:6284:33f9::/48",
     "asn": "218681",
     "country_code": "KR",
@@ -189553,14 +189641,6 @@
   },
   {
     "network": "2a14:7580:5e0::/43",
-    "asn": "218681",
-    "country_code": "KR",
-    "name": "XR3AZN-AS",
-    "org": "Geonwoo Kim trading as Xr3azn Network",
-    "domain": "xr3azn.com"
-  },
-  {
-    "network": "2a14:7580:5fe::/48",
     "asn": "218681",
     "country_code": "KR",
     "name": "XR3AZN-AS",
