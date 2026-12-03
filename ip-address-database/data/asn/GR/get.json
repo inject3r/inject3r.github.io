@@ -9400,7 +9400,23 @@
     "domain": "forthnet.gr"
   },
   {
+    "network": "2a03:f003:1800::/48",
+    "asn": "25472",
+    "country_code": "GR",
+    "name": "WIND-AS",
+    "org": "Nova Telecommunications & Media Single Member S.A",
+    "domain": "forthnet.gr"
+  },
+  {
     "network": "2a03:f003:1801::/48",
+    "asn": "25472",
+    "country_code": "GR",
+    "name": "WIND-AS",
+    "org": "Nova Telecommunications & Media Single Member S.A",
+    "domain": "forthnet.gr"
+  },
+  {
+    "network": "2a03:f003:1900::/42",
     "asn": "25472",
     "country_code": "GR",
     "name": "WIND-AS",
@@ -19088,22 +19104,6 @@
     "domain": "daminet.gr"
   },
   {
-    "network": "2a06:9801:81::/48",
-    "asn": "203704",
-    "country_code": "GR",
-    "name": "SPANAGIOT",
-    "org": "Spyridon Rafail Panagiotopoulos",
-    "domain": "spanagiot.gr"
-  },
-  {
-    "network": "2a0d:3dc2::/48",
-    "asn": "203704",
-    "country_code": "GR",
-    "name": "SPANAGIOT",
-    "org": "Spyridon Rafail Panagiotopoulos",
-    "domain": "spanagiot.gr"
-  },
-  {
     "network": "2a06:9801:74d::/48",
     "asn": "197174",
     "country_code": "GR",
@@ -19144,11 +19144,35 @@
     "domain": "hermes-solutions.org"
   },
   {
-    "network": "2a0d:3dc1:bc4c::/48",
+    "network": "2a0c:9a40:e210::/44",
+    "asn": "203704",
+    "country_code": "GR",
+    "name": "SPANAGIOT",
+    "org": "Spyridon Rafail Panagiotopoulos",
+    "domain": "spanagiot.gr"
+  },
+  {
+    "network": "2a0d:3dc2::/48",
+    "asn": "203704",
+    "country_code": "GR",
+    "name": "SPANAGIOT",
+    "org": "Spyridon Rafail Panagiotopoulos",
+    "domain": "spanagiot.gr"
+  },
+  {
+    "network": "2a0d:3dc1:bcdc::/48",
     "asn": "210312",
     "country_code": "GR",
     "name": "BGP-CLOCK",
     "org": "Antonios A. Chariton",
     "domain": "daknob.net"
+  },
+  {
+    "network": "2a14:6f44:20::/44",
+    "asn": "217936",
+    "country_code": "GR",
+    "name": "AI7KU",
+    "org": "Panagiotis Michail Plessas",
+    "domain": "fttp.gr"
   }
 ]

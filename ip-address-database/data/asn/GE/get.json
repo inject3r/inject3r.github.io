@@ -912,6 +912,14 @@
     "domain": "mhost.ee"
   },
   {
+    "network": "193.5.250.0/24",
+    "asn": "200823",
+    "country_code": "GE",
+    "name": "MHost-AS",
+    "org": "MHost LLC",
+    "domain": "mhost.ee"
+  },
+  {
     "network": "193.41.68.0/24",
     "asn": "200823",
     "country_code": "GE",
@@ -977,6 +985,14 @@
   },
   {
     "network": "2a14:a087:f::/48",
+    "asn": "200823",
+    "country_code": "GE",
+    "name": "MHost-AS",
+    "org": "MHost LLC",
+    "domain": "mhost.ee"
+  },
+  {
+    "network": "2a14:a087:11::/48",
     "asn": "200823",
     "country_code": "GE",
     "name": "MHost-AS",
@@ -1264,14 +1280,6 @@
     "domain": "silknet.com"
   },
   {
-    "network": "92.54.203.0/24",
-    "asn": "35805",
-    "country_code": "GE",
-    "name": "SILKNET-AS",
-    "org": "JSC \"Silknet\"",
-    "domain": "silknet.com"
-  },
-  {
     "network": "92.54.204.0/24",
     "asn": "35805",
     "country_code": "GE",
@@ -1465,14 +1473,6 @@
   },
   {
     "network": "188.169.56.0/24",
-    "asn": "35805",
-    "country_code": "GE",
-    "name": "SILKNET-AS",
-    "org": "JSC \"Silknet\"",
-    "domain": "silknet.com"
-  },
-  {
-    "network": "188.169.57.0/24",
     "asn": "35805",
     "country_code": "GE",
     "name": "SILKNET-AS",
@@ -7662,6 +7662,14 @@
     "name": "AS",
     "org": "GENET LTD",
     "domain": "genet.ge"
+  },
+  {
+    "network": "194.31.8.0/24",
+    "asn": "210580",
+    "country_code": "GE",
+    "name": "GEORGIAIXP",
+    "org": "Internet Exchange Association of Georgia",
+    "domain": "ixp.ge"
   },
   {
     "network": "194.165.62.0/24",

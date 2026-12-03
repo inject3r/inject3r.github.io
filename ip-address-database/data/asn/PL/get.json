@@ -1344,6 +1344,14 @@
     "domain": "cloudferro.com"
   },
   {
+    "network": "5.102.41.0/24",
+    "asn": "200999",
+    "country_code": "PL",
+    "name": "pl-cloudferro",
+    "org": "CloudFerro S.A",
+    "domain": "cloudferro.com"
+  },
+  {
     "network": "5.102.42.0/24",
     "asn": "200999",
     "country_code": "PL",
@@ -2313,6 +2321,14 @@
   },
   {
     "network": "88.218.48.0/22",
+    "asn": "200088",
+    "country_code": "PL",
+    "name": "ARTNET2",
+    "org": "Artnet Sp. z o.o.",
+    "domain": "artnet.pl"
+  },
+  {
+    "network": "89.43.197.0/24",
     "asn": "200088",
     "country_code": "PL",
     "name": "ARTNET2",
@@ -18648,62 +18664,6 @@
     "domain": "smsnet.pl"
   },
   {
-    "network": "45.140.237.0/24",
-    "asn": "219498",
-    "country_code": "PL",
-    "name": "TRIFONOV-AS",
-    "org": "Artem Kovalchuk",
-    "domain": "trifonov.beer"
-  },
-  {
-    "network": "45.158.11.0/24",
-    "asn": "219498",
-    "country_code": "PL",
-    "name": "TRIFONOV-AS",
-    "org": "Artem Kovalchuk",
-    "domain": "trifonov.beer"
-  },
-  {
-    "network": "79.98.36.0/24",
-    "asn": "219498",
-    "country_code": "PL",
-    "name": "TRIFONOV-AS",
-    "org": "Artem Kovalchuk",
-    "domain": "trifonov.beer"
-  },
-  {
-    "network": "104.234.156.0/24",
-    "asn": "219498",
-    "country_code": "PL",
-    "name": "TRIFONOV-AS",
-    "org": "Artem Kovalchuk",
-    "domain": "trifonov.beer"
-  },
-  {
-    "network": "130.78.186.0/24",
-    "asn": "219498",
-    "country_code": "PL",
-    "name": "TRIFONOV-AS",
-    "org": "Artem Kovalchuk",
-    "domain": "trifonov.beer"
-  },
-  {
-    "network": "201.3.229.0/24",
-    "asn": "219498",
-    "country_code": "PL",
-    "name": "TRIFONOV-AS",
-    "org": "Artem Kovalchuk",
-    "domain": "trifonov.beer"
-  },
-  {
-    "network": "2a0d:d940:9009::/48",
-    "asn": "219498",
-    "country_code": "PL",
-    "name": "TRIFONOV-AS",
-    "org": "Artem Kovalchuk",
-    "domain": "trifonov.beer"
-  },
-  {
     "network": "45.141.0.0/24",
     "asn": "212663",
     "country_code": "PL",
@@ -19486,38 +19446,6 @@
     "name": "PADUCHNET-AS",
     "org": "Michal Paduch trading as PaduchNET",
     "domain": "paduchnet.pl"
-  },
-  {
-    "network": "45.158.108.0/22",
-    "asn": "199585",
-    "country_code": "PL",
-    "name": "TELNET",
-    "org": "TELNET Ropczyce Sp. z o.o.",
-    "domain": "r-ce.pl"
-  },
-  {
-    "network": "80.68.146.0/24",
-    "asn": "199585",
-    "country_code": "PL",
-    "name": "TELNET",
-    "org": "TELNET Ropczyce Sp. z o.o.",
-    "domain": "r-ce.pl"
-  },
-  {
-    "network": "81.162.208.0/21",
-    "asn": "199585",
-    "country_code": "PL",
-    "name": "TELNET",
-    "org": "TELNET Ropczyce Sp. z o.o.",
-    "domain": "r-ce.pl"
-  },
-  {
-    "network": "194.93.99.0/24",
-    "asn": "199585",
-    "country_code": "PL",
-    "name": "TELNET",
-    "org": "TELNET Ropczyce Sp. z o.o.",
-    "domain": "r-ce.pl"
   },
   {
     "network": "45.159.80.0/24",
@@ -23536,47 +23464,7 @@
     "domain": "proton.me"
   },
   {
-    "network": "79.176.13.0/24",
-    "asn": "215133",
-    "country_code": "PL",
-    "name": "JAKUB-WITKOWSKI",
-    "org": "Jakub Witkowski",
-    "domain": "proton.me"
-  },
-  {
-    "network": "79.182.228.0/24",
-    "asn": "215133",
-    "country_code": "PL",
-    "name": "JAKUB-WITKOWSKI",
-    "org": "Jakub Witkowski",
-    "domain": "proton.me"
-  },
-  {
-    "network": "79.182.241.0/24",
-    "asn": "215133",
-    "country_code": "PL",
-    "name": "JAKUB-WITKOWSKI",
-    "org": "Jakub Witkowski",
-    "domain": "proton.me"
-  },
-  {
-    "network": "79.182.251.0/24",
-    "asn": "215133",
-    "country_code": "PL",
-    "name": "JAKUB-WITKOWSKI",
-    "org": "Jakub Witkowski",
-    "domain": "proton.me"
-  },
-  {
     "network": "130.78.11.0/24",
-    "asn": "215133",
-    "country_code": "PL",
-    "name": "JAKUB-WITKOWSKI",
-    "org": "Jakub Witkowski",
-    "domain": "proton.me"
-  },
-  {
-    "network": "164.37.219.0/24",
     "asn": "215133",
     "country_code": "PL",
     "name": "JAKUB-WITKOWSKI",
@@ -28232,6 +28120,38 @@
     "domain": "netgp.pl"
   },
   {
+    "network": "79.98.36.0/24",
+    "asn": "219498",
+    "country_code": "PL",
+    "name": "TRIFONOV-AS",
+    "org": "Artem Kovalchuk",
+    "domain": "trifonov.beer"
+  },
+  {
+    "network": "130.78.186.0/24",
+    "asn": "219498",
+    "country_code": "PL",
+    "name": "TRIFONOV-AS",
+    "org": "Artem Kovalchuk",
+    "domain": "trifonov.beer"
+  },
+  {
+    "network": "201.3.229.0/24",
+    "asn": "219498",
+    "country_code": "PL",
+    "name": "TRIFONOV-AS",
+    "org": "Artem Kovalchuk",
+    "domain": "trifonov.beer"
+  },
+  {
+    "network": "2a0d:d940:9009::/48",
+    "asn": "219498",
+    "country_code": "PL",
+    "name": "TRIFONOV-AS",
+    "org": "Artem Kovalchuk",
+    "domain": "trifonov.beer"
+  },
+  {
     "network": "79.98.144.0/21",
     "asn": "39310",
     "country_code": "PL",
@@ -28942,6 +28862,30 @@
     "name": "SYRION-AS",
     "org": "Miconet Sp. z o.o.",
     "domain": "syrion.pl"
+  },
+  {
+    "network": "80.68.146.0/24",
+    "asn": "199585",
+    "country_code": "PL",
+    "name": "TELNET",
+    "org": "TELNET Ropczyce Sp. z o.o.",
+    "domain": "r-ce.pl"
+  },
+  {
+    "network": "81.162.208.0/21",
+    "asn": "199585",
+    "country_code": "PL",
+    "name": "TELNET",
+    "org": "TELNET Ropczyce Sp. z o.o.",
+    "domain": "r-ce.pl"
+  },
+  {
+    "network": "194.93.99.0/24",
+    "asn": "199585",
+    "country_code": "PL",
+    "name": "TELNET",
+    "org": "TELNET Ropczyce Sp. z o.o.",
+    "domain": "r-ce.pl"
   },
   {
     "network": "80.68.224.0/21",
@@ -30349,14 +30293,6 @@
     "country_code": "PL",
     "name": "KETY-AS",
     "org": "Grupa Kety S.A",
-    "domain": "exatel.pl"
-  },
-  {
-    "network": "81.15.218.0/24",
-    "asn": "207764",
-    "country_code": "PL",
-    "name": "EWB2-AS",
-    "org": "Elektrownia Wiatrowa Baltica-2 sp. z o. o.",
     "domain": "exatel.pl"
   },
   {
@@ -45016,6 +44952,78 @@
     "domain": "bgcom.pl"
   },
   {
+    "network": "91.222.226.0/23",
+    "asn": "197697",
+    "country_code": "PL",
+    "name": "PL-LUB-DERKOM-AS",
+    "org": "Dariusz Klimczuk trading as DERKOM Sp. J.",
+    "domain": "derkom.pl"
+  },
+  {
+    "network": "91.223.6.0/24",
+    "asn": "197697",
+    "country_code": "PL",
+    "name": "PL-LUB-DERKOM-AS",
+    "org": "Dariusz Klimczuk trading as DERKOM Sp. J.",
+    "domain": "derkom.pl"
+  },
+  {
+    "network": "95.156.240.0/21",
+    "asn": "197697",
+    "country_code": "PL",
+    "name": "PL-LUB-DERKOM-AS",
+    "org": "Dariusz Klimczuk trading as DERKOM Sp. J.",
+    "domain": "derkom.pl"
+  },
+  {
+    "network": "95.214.4.0/22",
+    "asn": "197697",
+    "country_code": "PL",
+    "name": "PL-LUB-DERKOM-AS",
+    "org": "Dariusz Klimczuk trading as DERKOM Sp. J.",
+    "domain": "derkom.pl"
+  },
+  {
+    "network": "185.54.56.0/22",
+    "asn": "197697",
+    "country_code": "PL",
+    "name": "PL-LUB-DERKOM-AS",
+    "org": "Dariusz Klimczuk trading as DERKOM Sp. J.",
+    "domain": "derkom.pl"
+  },
+  {
+    "network": "185.122.96.0/22",
+    "asn": "197697",
+    "country_code": "PL",
+    "name": "PL-LUB-DERKOM-AS",
+    "org": "Dariusz Klimczuk trading as DERKOM Sp. J.",
+    "domain": "derkom.pl"
+  },
+  {
+    "network": "185.122.104.0/22",
+    "asn": "197697",
+    "country_code": "PL",
+    "name": "PL-LUB-DERKOM-AS",
+    "org": "Dariusz Klimczuk trading as DERKOM Sp. J.",
+    "domain": "derkom.pl"
+  },
+  {
+    "network": "192.162.92.0/22",
+    "asn": "197697",
+    "country_code": "PL",
+    "name": "PL-LUB-DERKOM-AS",
+    "org": "Dariusz Klimczuk trading as DERKOM Sp. J.",
+    "domain": "derkom.pl"
+  },
+  {
+    "network": "193.186.204.0/22",
+    "asn": "197697",
+    "country_code": "PL",
+    "name": "PL-LUB-DERKOM-AS",
+    "org": "Dariusz Klimczuk trading as DERKOM Sp. J.",
+    "domain": "derkom.pl"
+  },
+  {
     "network": "91.223.4.0/24",
     "asn": "59670",
     "country_code": "PL",
@@ -47016,62 +47024,6 @@
     "domain": "tsm.tarnobrzeg.pl"
   },
   {
-    "network": "91.231.205.0/24",
-    "asn": "198611",
-    "country_code": "PL",
-    "name": "M-NETWORKS-AS",
-    "org": "M-Networks Sp. z o.o.",
-    "domain": "m-networks.pl"
-  },
-  {
-    "network": "91.237.68.0/24",
-    "asn": "198611",
-    "country_code": "PL",
-    "name": "M-NETWORKS-AS",
-    "org": "M-Networks Sp. z o.o.",
-    "domain": "m-networks.pl"
-  },
-  {
-    "network": "91.237.69.0/24",
-    "asn": "198611",
-    "country_code": "PL",
-    "name": "M-NETWORKS-AS",
-    "org": "M-Networks Sp. z o.o.",
-    "domain": "m-networks.pl"
-  },
-  {
-    "network": "91.237.70.0/24",
-    "asn": "198611",
-    "country_code": "PL",
-    "name": "M-NETWORKS-AS",
-    "org": "M-Networks Sp. z o.o.",
-    "domain": "m-networks.pl"
-  },
-  {
-    "network": "91.237.71.0/24",
-    "asn": "198611",
-    "country_code": "PL",
-    "name": "M-NETWORKS-AS",
-    "org": "M-Networks Sp. z o.o.",
-    "domain": "m-networks.pl"
-  },
-  {
-    "network": "185.212.67.0/24",
-    "asn": "198611",
-    "country_code": "PL",
-    "name": "M-NETWORKS-AS",
-    "org": "M-Networks Sp. z o.o.",
-    "domain": "m-networks.pl"
-  },
-  {
-    "network": "193.239.204.0/24",
-    "asn": "198611",
-    "country_code": "PL",
-    "name": "M-NETWORKS-AS",
-    "org": "M-Networks Sp. z o.o.",
-    "domain": "m-networks.pl"
-  },
-  {
     "network": "91.231.230.0/23",
     "asn": "57360",
     "country_code": "PL",
@@ -47390,6 +47342,14 @@
     "name": "NETPOL",
     "org": "NETPOL Piotr Pruba",
     "domain": "nask.pl"
+  },
+  {
+    "network": "91.233.60.0/24",
+    "asn": "57593",
+    "country_code": "PL",
+    "name": "PSG-AS-TA",
+    "org": "Polska Spolka Gazownictwa SP. Z O.O.",
+    "domain": "psgaz.pl"
   },
   {
     "network": "91.233.76.0/22",
@@ -50478,62 +50438,6 @@
     "name": "neurosoft-pl",
     "org": "Neurosoft Sp. z o.o.",
     "domain": "neurosoft.pl"
-  },
-  {
-    "network": "95.156.240.0/21",
-    "asn": "197697",
-    "country_code": "PL",
-    "name": "PL-LUB-DERKOM-AS",
-    "org": "Dariusz Klimczuk trading as DERKOM Sp. J.",
-    "domain": "derkom.pl"
-  },
-  {
-    "network": "95.214.4.0/22",
-    "asn": "197697",
-    "country_code": "PL",
-    "name": "PL-LUB-DERKOM-AS",
-    "org": "Dariusz Klimczuk trading as DERKOM Sp. J.",
-    "domain": "derkom.pl"
-  },
-  {
-    "network": "185.54.56.0/22",
-    "asn": "197697",
-    "country_code": "PL",
-    "name": "PL-LUB-DERKOM-AS",
-    "org": "Dariusz Klimczuk trading as DERKOM Sp. J.",
-    "domain": "derkom.pl"
-  },
-  {
-    "network": "185.122.96.0/22",
-    "asn": "197697",
-    "country_code": "PL",
-    "name": "PL-LUB-DERKOM-AS",
-    "org": "Dariusz Klimczuk trading as DERKOM Sp. J.",
-    "domain": "derkom.pl"
-  },
-  {
-    "network": "185.122.104.0/22",
-    "asn": "197697",
-    "country_code": "PL",
-    "name": "PL-LUB-DERKOM-AS",
-    "org": "Dariusz Klimczuk trading as DERKOM Sp. J.",
-    "domain": "derkom.pl"
-  },
-  {
-    "network": "192.162.92.0/22",
-    "asn": "197697",
-    "country_code": "PL",
-    "name": "PL-LUB-DERKOM-AS",
-    "org": "Dariusz Klimczuk trading as DERKOM Sp. J.",
-    "domain": "derkom.pl"
-  },
-  {
-    "network": "193.186.204.0/22",
-    "asn": "197697",
-    "country_code": "PL",
-    "name": "PL-LUB-DERKOM-AS",
-    "org": "Dariusz Klimczuk trading as DERKOM Sp. J.",
-    "domain": "derkom.pl"
   },
   {
     "network": "95.160.57.0/24",
@@ -58088,6 +57992,14 @@
     "domain": "ckpartnet.pl"
   },
   {
+    "network": "185.212.67.0/24",
+    "asn": "198611",
+    "country_code": "PL",
+    "name": "M-NETWORKS-AS",
+    "org": "M-Networks Sp. z o.o.",
+    "domain": "m-networks.pl"
+  },
+  {
     "network": "185.216.173.0/24",
     "asn": "214487",
     "country_code": "PL",
@@ -60064,7 +59976,7 @@
     "domain": "nask.pl"
   },
   {
-    "network": "195.164.181.0/24",
+    "network": "195.164.232.0/24",
     "asn": "204679",
     "country_code": "PL",
     "name": "OSE",

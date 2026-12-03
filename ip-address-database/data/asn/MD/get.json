@@ -1912,14 +1912,6 @@
     "domain": "moldtelecom.md"
   },
   {
-    "network": "109.185.128.0/18",
-    "asn": "8926",
-    "country_code": "MD",
-    "name": "MOLDTELECOM-AS",
-    "org": "Moldtelecom SA",
-    "domain": "moldtelecom.md"
-  },
-  {
     "network": "178.132.112.0/20",
     "asn": "8926",
     "country_code": "MD",
@@ -2104,14 +2096,6 @@
     "domain": "moldtelecom.md"
   },
   {
-    "network": "188.237.128.0/18",
-    "asn": "8926",
-    "country_code": "MD",
-    "name": "MOLDTELECOM-AS",
-    "org": "Moldtelecom SA",
-    "domain": "moldtelecom.md"
-  },
-  {
     "network": "188.237.168.0/24",
     "asn": "8926",
     "country_code": "MD",
@@ -2121,14 +2105,6 @@
   },
   {
     "network": "188.237.174.0/23",
-    "asn": "8926",
-    "country_code": "MD",
-    "name": "MOLDTELECOM-AS",
-    "org": "Moldtelecom SA",
-    "domain": "moldtelecom.md"
-  },
-  {
-    "network": "188.237.192.0/18",
     "asn": "8926",
     "country_code": "MD",
     "name": "MOLDTELECOM-AS",
@@ -4280,14 +4256,6 @@
     "domain": "mangohost.net"
   },
   {
-    "network": "45.83.177.0/24",
-    "asn": "56380",
-    "country_code": "MD",
-    "name": "AS-ITFRUIT",
-    "org": "''IT FRUIT'' S.R.L.",
-    "domain": "mangohost.net"
-  },
-  {
     "network": "45.83.178.0/24",
     "asn": "56380",
     "country_code": "MD",
@@ -5704,22 +5672,6 @@
     "domain": "innovahosting.net"
   },
   {
-    "network": "79.182.243.0/24",
-    "asn": "217994",
-    "country_code": "MD",
-    "name": "raix-AS",
-    "org": "Ion Russu",
-    "domain": "raix.group"
-  },
-  {
-    "network": "2a12:dec0:414::/48",
-    "asn": "217994",
-    "country_code": "MD",
-    "name": "raix-AS",
-    "org": "Ion Russu",
-    "domain": "raix.group"
-  },
-  {
     "network": "80.96.73.0/24",
     "asn": "203693",
     "country_code": "MD",
@@ -5990,14 +5942,6 @@
     "name": "TOPHOST-MD-AS",
     "org": "IT CONCEPT SRL",
     "domain": "tophost.md"
-  },
-  {
-    "network": "85.133.237.0/24",
-    "asn": "213705",
-    "country_code": "MD",
-    "name": "DIGITAL-NETWORK-SRL",
-    "org": "DIGITAL NETWORK S.R.L.",
-    "domain": ""
   },
   {
     "network": "85.204.176.0/24",
@@ -6545,6 +6489,14 @@
   },
   {
     "network": "143.203.108.0/22",
+    "asn": "41171",
+    "country_code": "MD",
+    "name": "Digital-Network",
+    "org": "DIGITAL NETWORK S.R.L.",
+    "domain": ""
+  },
+  {
+    "network": "150.40.99.0/24",
     "asn": "41171",
     "country_code": "MD",
     "name": "Digital-Network",
@@ -9646,5 +9598,13 @@
     "name": "FL8-TO",
     "org": "Serghei Samoilov",
     "domain": "xyecoc.com"
+  },
+  {
+    "network": "2a12:dec0:414::/48",
+    "asn": "217994",
+    "country_code": "MD",
+    "name": "raix-AS",
+    "org": "Ion Russu",
+    "domain": "raix.group"
   }
 ]
