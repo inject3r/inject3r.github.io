@@ -2632,14 +2632,6 @@
     "domain": "dataspace.pl"
   },
   {
-    "network": "213.239.128.0/23",
-    "asn": "50599",
-    "country_code": "PL",
-    "name": "DATASPACE",
-    "org": "DATASPACE P.S.A.",
-    "domain": "dataspace.pl"
-  },
-  {
     "network": "2a02:e7c0::/29",
     "asn": "50599",
     "country_code": "PL",
@@ -3537,14 +3529,6 @@
   },
   {
     "network": "94.254.128.0/20",
-    "asn": "39603",
-    "country_code": "PL",
-    "name": "P4NET",
-    "org": "P4 Sp. z o.o.",
-    "domain": "play.pl"
-  },
-  {
-    "network": "94.254.144.0/20",
     "asn": "39603",
     "country_code": "PL",
     "name": "P4NET",
@@ -21480,6 +21464,22 @@
     "domain": "lcs.net.pl"
   },
   {
+    "network": "46.174.236.0/24",
+    "asn": "218300",
+    "country_code": "PL",
+    "name": "pk-as",
+    "org": "Prokuratura Krajowa",
+    "domain": "prokuratura.gov.pl"
+  },
+  {
+    "network": "46.174.237.0/24",
+    "asn": "218300",
+    "country_code": "PL",
+    "name": "pk-as",
+    "org": "Prokuratura Krajowa",
+    "domain": "prokuratura.gov.pl"
+  },
+  {
     "network": "46.174.239.0/24",
     "asn": "197863",
     "country_code": "PL",
@@ -23456,14 +23456,6 @@
     "domain": "proton.me"
   },
   {
-    "network": "77.216.4.0/24",
-    "asn": "215133",
-    "country_code": "PL",
-    "name": "JAKUB-WITKOWSKI",
-    "org": "Jakub Witkowski",
-    "domain": "proton.me"
-  },
-  {
     "network": "130.78.11.0/24",
     "asn": "215133",
     "country_code": "PL",
@@ -23473,14 +23465,6 @@
   },
   {
     "network": "191.44.90.0/24",
-    "asn": "215133",
-    "country_code": "PL",
-    "name": "JAKUB-WITKOWSKI",
-    "org": "Jakub Witkowski",
-    "domain": "proton.me"
-  },
-  {
-    "network": "201.4.72.0/24",
     "asn": "215133",
     "country_code": "PL",
     "name": "JAKUB-WITKOWSKI",
@@ -26273,6 +26257,14 @@
   },
   {
     "network": "83.168.122.0/23",
+    "asn": "35179",
+    "country_code": "PL",
+    "name": "KORBANK-AS",
+    "org": "Korbank S. A.",
+    "domain": "korbank.pl"
+  },
+  {
+    "network": "83.168.124.0/23",
     "asn": "35179",
     "country_code": "PL",
     "name": "KORBANK-AS",
@@ -30296,6 +30288,14 @@
     "domain": "exatel.pl"
   },
   {
+    "network": "81.15.218.0/24",
+    "asn": "207764",
+    "country_code": "PL",
+    "name": "EWB2-AS",
+    "org": "Elektrownia Wiatrowa Baltica-2 sp. z o. o.",
+    "domain": "exatel.pl"
+  },
+  {
     "network": "81.15.237.0/24",
     "asn": "203279",
     "country_code": "PL",
@@ -32481,6 +32481,22 @@
   },
   {
     "network": "83.168.110.0/24",
+    "asn": "202520",
+    "country_code": "PL",
+    "name": "SKYPASS-AS",
+    "org": "SkyPass Solutions Sp. z o.o.",
+    "domain": "skypass.tech"
+  },
+  {
+    "network": "95.133.172.0/24",
+    "asn": "202520",
+    "country_code": "PL",
+    "name": "SKYPASS-AS",
+    "org": "SkyPass Solutions Sp. z o.o.",
+    "domain": "skypass.tech"
+  },
+  {
+    "network": "95.133.173.0/24",
     "asn": "202520",
     "country_code": "PL",
     "name": "SKYPASS-AS",
@@ -47024,6 +47040,62 @@
     "domain": "tsm.tarnobrzeg.pl"
   },
   {
+    "network": "91.231.205.0/24",
+    "asn": "198611",
+    "country_code": "PL",
+    "name": "M-NETWORKS-AS",
+    "org": "M-Networks Sp. z o.o.",
+    "domain": "m-networks.pl"
+  },
+  {
+    "network": "91.237.68.0/24",
+    "asn": "198611",
+    "country_code": "PL",
+    "name": "M-NETWORKS-AS",
+    "org": "M-Networks Sp. z o.o.",
+    "domain": "m-networks.pl"
+  },
+  {
+    "network": "91.237.69.0/24",
+    "asn": "198611",
+    "country_code": "PL",
+    "name": "M-NETWORKS-AS",
+    "org": "M-Networks Sp. z o.o.",
+    "domain": "m-networks.pl"
+  },
+  {
+    "network": "91.237.70.0/24",
+    "asn": "198611",
+    "country_code": "PL",
+    "name": "M-NETWORKS-AS",
+    "org": "M-Networks Sp. z o.o.",
+    "domain": "m-networks.pl"
+  },
+  {
+    "network": "91.237.71.0/24",
+    "asn": "198611",
+    "country_code": "PL",
+    "name": "M-NETWORKS-AS",
+    "org": "M-Networks Sp. z o.o.",
+    "domain": "m-networks.pl"
+  },
+  {
+    "network": "185.212.67.0/24",
+    "asn": "198611",
+    "country_code": "PL",
+    "name": "M-NETWORKS-AS",
+    "org": "M-Networks Sp. z o.o.",
+    "domain": "m-networks.pl"
+  },
+  {
+    "network": "193.239.204.0/24",
+    "asn": "198611",
+    "country_code": "PL",
+    "name": "M-NETWORKS-AS",
+    "org": "M-Networks Sp. z o.o.",
+    "domain": "m-networks.pl"
+  },
+  {
     "network": "91.231.230.0/23",
     "asn": "57360",
     "country_code": "PL",
@@ -50536,6 +50608,14 @@
     "domain": "telesim.com.pl"
   },
   {
+    "network": "149.170.224.0/23",
+    "asn": "49761",
+    "country_code": "PL",
+    "name": "PL-TELESIM-AS",
+    "org": "Telesim sp. z o.o.",
+    "domain": "telesim.com.pl"
+  },
+  {
     "network": "193.28.226.0/24",
     "asn": "49761",
     "country_code": "PL",
@@ -51569,6 +51649,14 @@
   },
   {
     "network": "131.143.31.0/24",
+    "asn": "210645",
+    "country_code": "PL",
+    "name": "Dominik_Dobrowolski",
+    "org": "DOMINIK DOBROWOLSKI",
+    "domain": "bgptransit.eu"
+  },
+  {
+    "network": "2602:2c9::/40",
     "asn": "210645",
     "country_code": "PL",
     "name": "Dominik_Dobrowolski",
@@ -57992,14 +58080,6 @@
     "domain": "ckpartnet.pl"
   },
   {
-    "network": "185.212.67.0/24",
-    "asn": "198611",
-    "country_code": "PL",
-    "name": "M-NETWORKS-AS",
-    "org": "M-Networks Sp. z o.o.",
-    "domain": "m-networks.pl"
-  },
-  {
     "network": "185.216.173.0/24",
     "asn": "214487",
     "country_code": "PL",
@@ -59969,14 +60049,6 @@
   },
   {
     "network": "195.164.128.0/17",
-    "asn": "204679",
-    "country_code": "PL",
-    "name": "OSE",
-    "org": "NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY",
-    "domain": "nask.pl"
-  },
-  {
-    "network": "195.164.232.0/24",
     "asn": "204679",
     "country_code": "PL",
     "name": "OSE",
@@ -65737,14 +65809,6 @@
   },
   {
     "network": "2a0a:6040:4602::/48",
-    "asn": "200201",
-    "country_code": "PL",
-    "name": "JOT23-VPS",
-    "org": "Tomasz Kepczynski",
-    "domain": "jot23.org"
-  },
-  {
-    "network": "2a0a:6040:4603::/48",
     "asn": "200201",
     "country_code": "PL",
     "name": "JOT23-VPS",

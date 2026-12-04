@@ -8,14 +8,6 @@
     "domain": "onehostplanet.com"
   },
   {
-    "network": "45.156.158.0/24",
-    "asn": "209155",
-    "country_code": "CZ",
-    "name": "onehostplanet",
-    "org": "Onehostplanet s.r.o.",
-    "domain": "onehostplanet.com"
-  },
-  {
     "network": "91.211.89.0/24",
     "asn": "209155",
     "country_code": "CZ",
@@ -8312,6 +8304,14 @@
     "domain": "wedos.com"
   },
   {
+    "network": "2a0e:acc0:a0d0::/48",
+    "asn": "208414",
+    "country_code": "CZ",
+    "name": "WEDOS-GLOBAL",
+    "org": "WEDOS Internet, a.s.",
+    "domain": "wedos.com"
+  },
+  {
     "network": "2a0e:acc0:ac01::/48",
     "asn": "208414",
     "country_code": "CZ",
@@ -12608,30 +12608,6 @@
     "domain": "kubeone.cloud"
   },
   {
-    "network": "87.252.234.0/24",
-    "asn": "214032",
-    "country_code": "CZ",
-    "name": "KUBE1-CLOUD-AS",
-    "org": "BUDOVIT s.r.o",
-    "domain": "kubeone.cloud"
-  },
-  {
-    "network": "87.252.238.0/24",
-    "asn": "214032",
-    "country_code": "CZ",
-    "name": "KUBE1-CLOUD-AS",
-    "org": "BUDOVIT s.r.o",
-    "domain": "kubeone.cloud"
-  },
-  {
-    "network": "91.149.155.0/24",
-    "asn": "214032",
-    "country_code": "CZ",
-    "name": "KUBE1-CLOUD-AS",
-    "org": "BUDOVIT s.r.o",
-    "domain": "kubeone.cloud"
-  },
-  {
     "network": "93.125.60.0/23",
     "asn": "214032",
     "country_code": "CZ",
@@ -12673,14 +12649,6 @@
   },
   {
     "network": "213.184.240.0/24",
-    "asn": "214032",
-    "country_code": "CZ",
-    "name": "KUBE1-CLOUD-AS",
-    "org": "BUDOVIT s.r.o",
-    "domain": "kubeone.cloud"
-  },
-  {
-    "network": "217.21.44.0/24",
     "asn": "214032",
     "country_code": "CZ",
     "name": "KUBE1-CLOUD-AS",
@@ -13952,6 +13920,14 @@
     "domain": "forpsi.com"
   },
   {
+    "network": "185.28.100.0/24",
+    "asn": "24806",
+    "country_code": "CZ",
+    "name": "INTERNET-CZ",
+    "org": "INTERNET CZ, a.s.",
+    "domain": "forpsi.com"
+  },
+  {
     "network": "185.33.144.0/22",
     "asn": "24806",
     "country_code": "CZ",
@@ -15025,14 +15001,6 @@
   },
   {
     "network": "86.54.11.0/24",
-    "asn": "198121",
-    "country_code": "CZ",
-    "name": "DNS4EU",
-    "org": "Whalebone, s.r.o.",
-    "domain": "whalebone.io"
-  },
-  {
-    "network": "2a13:1000:fff1::/48",
     "asn": "198121",
     "country_code": "CZ",
     "name": "DNS4EU",
@@ -17304,46 +17272,6 @@
     "domain": "omegaplus.cz"
   },
   {
-    "network": "94.183.169.0/24",
-    "asn": "197256",
-    "country_code": "CZ",
-    "name": "RENEWINKLER-AS",
-    "org": "Rene Winkler",
-    "domain": "xyecoc.com"
-  },
-  {
-    "network": "151.242.238.0/24",
-    "asn": "197256",
-    "country_code": "CZ",
-    "name": "RENEWINKLER-AS",
-    "org": "Rene Winkler",
-    "domain": "xyecoc.com"
-  },
-  {
-    "network": "151.247.170.0/24",
-    "asn": "197256",
-    "country_code": "CZ",
-    "name": "RENEWINKLER-AS",
-    "org": "Rene Winkler",
-    "domain": "xyecoc.com"
-  },
-  {
-    "network": "177.3.199.0/24",
-    "asn": "197256",
-    "country_code": "CZ",
-    "name": "RENEWINKLER-AS",
-    "org": "Rene Winkler",
-    "domain": "xyecoc.com"
-  },
-  {
-    "network": "201.8.83.0/24",
-    "asn": "197256",
-    "country_code": "CZ",
-    "name": "RENEWINKLER-AS",
-    "org": "Rene Winkler",
-    "domain": "xyecoc.com"
-  },
-  {
     "network": "94.199.40.0/21",
     "asn": "48298",
     "country_code": "CZ",
@@ -19470,6 +19398,38 @@
     "name": "DOMINIKPASTOREK",
     "org": "Dominik Pastorek",
     "domain": "swehosting.se"
+  },
+  {
+    "network": "151.242.238.0/24",
+    "asn": "197256",
+    "country_code": "CZ",
+    "name": "RENEWINKLER-AS",
+    "org": "Rene Winkler",
+    "domain": "xyecoc.com"
+  },
+  {
+    "network": "151.247.170.0/24",
+    "asn": "197256",
+    "country_code": "CZ",
+    "name": "RENEWINKLER-AS",
+    "org": "Rene Winkler",
+    "domain": "xyecoc.com"
+  },
+  {
+    "network": "177.3.199.0/24",
+    "asn": "197256",
+    "country_code": "CZ",
+    "name": "RENEWINKLER-AS",
+    "org": "Rene Winkler",
+    "domain": "xyecoc.com"
+  },
+  {
+    "network": "201.8.83.0/24",
+    "asn": "197256",
+    "country_code": "CZ",
+    "name": "RENEWINKLER-AS",
+    "org": "Rene Winkler",
+    "domain": "xyecoc.com"
   },
   {
     "network": "151.249.104.0/21",
@@ -25288,14 +25248,6 @@
     "domain": "g4s.com"
   },
   {
-    "network": "193.203.104.0/24",
-    "asn": "49244",
-    "country_code": "CZ",
-    "name": "SCANCOM",
-    "org": "Scancom s.r.o.",
-    "domain": "scancom.eu"
-  },
-  {
     "network": "193.239.0.0/22",
     "asn": "35096",
     "country_code": "CZ",
@@ -26198,6 +26150,22 @@
     "name": "Vojtech-Linhart-Department-of-Telecom",
     "org": "Vojtech Linhart",
     "domain": "vojtechlinhart.cz"
+  },
+  {
+    "network": "2a14:6f44:7f00::/48",
+    "asn": "219015",
+    "country_code": "CZ",
+    "name": "as-mae",
+    "org": "Mae Vielle",
+    "domain": "maevi.net"
+  },
+  {
+    "network": "2a14:6f44:7fff::/48",
+    "asn": "219015",
+    "country_code": "CZ",
+    "name": "as-mae",
+    "org": "Mae Vielle",
+    "domain": "maevi.net"
   },
   {
     "network": "2a14:7580:fff0::/48",

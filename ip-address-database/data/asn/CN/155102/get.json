@@ -8,7 +8,7 @@
     "domain": "argsment.com"
   },
   {
-    "network": "2402:8260:800::/40",
+    "network": "141.229.15.0/24",
     "asn": "155102",
     "country_code": "CN",
     "name": "ARGSMENTLIMITED-AS-AP",
@@ -16,7 +16,7 @@
     "domain": "argsment.com"
   },
   {
-    "network": "2402:8260:a00::/40",
+    "network": "2402:8260::/34",
     "asn": "155102",
     "country_code": "CN",
     "name": "ARGSMENTLIMITED-AS-AP",
@@ -33,6 +33,14 @@
   },
   {
     "network": "2402:8260:4c08::/48",
+    "asn": "155102",
+    "country_code": "CN",
+    "name": "ARGSMENTLIMITED-AS-AP",
+    "org": "Argsment Limited",
+    "domain": "argsment.com"
+  },
+  {
+    "network": "2402:8260:8000::/34",
     "asn": "155102",
     "country_code": "CN",
     "name": "ARGSMENTLIMITED-AS-AP",

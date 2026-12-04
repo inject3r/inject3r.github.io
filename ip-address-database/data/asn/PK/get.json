@@ -9040,6 +9040,22 @@
     "domain": "skytelecom.com.pk"
   },
   {
+    "network": "103.20.3.0/24",
+    "asn": "55453",
+    "country_code": "PK",
+    "name": "SKYTELECOM-AS-PK",
+    "org": "Sky Telecom",
+    "domain": "skytelecom.com.pk"
+  },
+  {
+    "network": "103.151.26.0/24",
+    "asn": "55453",
+    "country_code": "PK",
+    "name": "SKYTELECOM-AS-PK",
+    "org": "Sky Telecom",
+    "domain": "skytelecom.com.pk"
+  },
+  {
     "network": "113.203.242.0/24",
     "asn": "55453",
     "country_code": "PK",
@@ -27416,14 +27432,6 @@
     "domain": "wancom.net.pk"
   },
   {
-    "network": "203.212.29.0/24",
-    "asn": "136525",
-    "country_code": "PK",
-    "name": "WANCOMPVTLTD-AS-AP",
-    "org": "Wancom (Pvt) Ltd.",
-    "domain": "wancom.net.pk"
-  },
-  {
     "network": "203.212.30.0/24",
     "asn": "136525",
     "country_code": "PK",
@@ -27464,7 +27472,7 @@
     "domain": "wancom.net.pk"
   },
   {
-    "network": "2400:9fc0:99::/48",
+    "network": "2400:9fc0:3::/48",
     "asn": "136525",
     "country_code": "PK",
     "name": "WANCOMPVTLTD-AS-AP",
@@ -27472,7 +27480,7 @@
     "domain": "wancom.net.pk"
   },
   {
-    "network": "2400:9fc0:4000::/48",
+    "network": "2400:9fc0:99::/48",
     "asn": "136525",
     "country_code": "PK",
     "name": "WANCOMPVTLTD-AS-AP",
@@ -28017,6 +28025,14 @@
   },
   {
     "network": "144.79.56.0/24",
+    "asn": "139820",
+    "country_code": "PK",
+    "name": "HG1-AS-AP",
+    "org": "HG TELECOMMUNICATION PRIVATE LIMITED",
+    "domain": "hg.com.pk"
+  },
+  {
+    "network": "160.22.141.0/24",
     "asn": "139820",
     "country_code": "PK",
     "name": "HG1-AS-AP",
@@ -35008,6 +35024,14 @@
     "domain": "zong.com.pk"
   },
   {
+    "network": "117.134.238.0/24",
+    "asn": "59257",
+    "country_code": "PK",
+    "name": "CMPAKLIMITED-AS-AP",
+    "org": "CMPak Limited",
+    "domain": "zong.com.pk"
+  },
+  {
     "network": "121.91.32.0/23",
     "asn": "59257",
     "country_code": "PK",
@@ -40224,14 +40248,6 @@
     "domain": "ntc.net.pk"
   },
   {
-    "network": "175.107.49.0/24",
-    "asn": "23888",
-    "country_code": "PK",
-    "name": "NTC-AS-AP",
-    "org": "National Telecommunication Corporation",
-    "domain": "ntc.net.pk"
-  },
-  {
     "network": "175.107.50.0/24",
     "asn": "23888",
     "country_code": "PK",
@@ -42801,6 +42817,14 @@
   },
   {
     "network": "165.101.118.0/24",
+    "asn": "142647",
+    "country_code": "PK",
+    "name": "NAN-AS-AP",
+    "org": "Nasstec Airnet Networks Private Limited",
+    "domain": "nasstecairnet.net.pk"
+  },
+  {
+    "network": "165.101.119.0/24",
     "asn": "142647",
     "country_code": "PK",
     "name": "NAN-AS-AP",
@@ -50312,14 +50336,6 @@
     "domain": "nbp.com.pk"
   },
   {
-    "network": "103.28.151.0/24",
-    "asn": "58506",
-    "country_code": "PK",
-    "name": "NBP-PK",
-    "org": "National Bank of Pakistan",
-    "domain": "nbp.com.pk"
-  },
-  {
     "network": "103.29.182.0/24",
     "asn": "150393",
     "country_code": "PK",
@@ -50545,22 +50561,6 @@
   },
   {
     "network": "103.54.149.0/24",
-    "asn": "133551",
-    "country_code": "PK",
-    "name": "ORIGINNET-AS-AP",
-    "org": "OriginNet",
-    "domain": "originnet.com.pk"
-  },
-  {
-    "network": "103.54.150.0/24",
-    "asn": "133551",
-    "country_code": "PK",
-    "name": "ORIGINNET-AS-AP",
-    "org": "OriginNet",
-    "domain": "originnet.com.pk"
-  },
-  {
-    "network": "103.54.151.0/24",
     "asn": "133551",
     "country_code": "PK",
     "name": "ORIGINNET-AS-AP",
@@ -51680,14 +51680,6 @@
     "domain": "tw1.com"
   },
   {
-    "network": "154.194.2.0/24",
-    "asn": "38193",
-    "country_code": "PK",
-    "name": "TWA-AS-AP",
-    "org": "TRANS WORLD ASSOCIATES (PVT) LIMITED",
-    "domain": "tw1.com"
-  },
-  {
     "network": "156.238.72.0/24",
     "asn": "38193",
     "country_code": "PK",
@@ -52128,22 +52120,6 @@
     "domain": "jazz.com.pk"
   },
   {
-    "network": "119.30.83.0/24",
-    "asn": "23966",
-    "country_code": "PK",
-    "name": "LDN-AS-PK",
-    "org": "Linkdotnet Telecom Limited",
-    "domain": "jazz.com.pk"
-  },
-  {
-    "network": "119.30.84.0/24",
-    "asn": "23966",
-    "country_code": "PK",
-    "name": "LDN-AS-PK",
-    "org": "Linkdotnet Telecom Limited",
-    "domain": "jazz.com.pk"
-  },
-  {
     "network": "119.30.86.0/24",
     "asn": "23966",
     "country_code": "PK",
@@ -52153,46 +52129,6 @@
   },
   {
     "network": "119.30.88.0/24",
-    "asn": "23966",
-    "country_code": "PK",
-    "name": "LDN-AS-PK",
-    "org": "Linkdotnet Telecom Limited",
-    "domain": "jazz.com.pk"
-  },
-  {
-    "network": "119.30.91.0/24",
-    "asn": "23966",
-    "country_code": "PK",
-    "name": "LDN-AS-PK",
-    "org": "Linkdotnet Telecom Limited",
-    "domain": "jazz.com.pk"
-  },
-  {
-    "network": "119.30.92.0/24",
-    "asn": "23966",
-    "country_code": "PK",
-    "name": "LDN-AS-PK",
-    "org": "Linkdotnet Telecom Limited",
-    "domain": "jazz.com.pk"
-  },
-  {
-    "network": "119.30.93.0/24",
-    "asn": "23966",
-    "country_code": "PK",
-    "name": "LDN-AS-PK",
-    "org": "Linkdotnet Telecom Limited",
-    "domain": "jazz.com.pk"
-  },
-  {
-    "network": "119.30.94.0/24",
-    "asn": "23966",
-    "country_code": "PK",
-    "name": "LDN-AS-PK",
-    "org": "Linkdotnet Telecom Limited",
-    "domain": "jazz.com.pk"
-  },
-  {
-    "network": "119.30.95.0/24",
     "asn": "23966",
     "country_code": "PK",
     "name": "LDN-AS-PK",
@@ -54432,6 +54368,14 @@
     "domain": "lbi.net.pk"
   },
   {
+    "network": "103.79.18.0/24",
+    "asn": "131275",
+    "country_code": "PK",
+    "name": "LBPL-AS-AP",
+    "org": "Logon Broadband Pvt. Limited",
+    "domain": "lbi.net.pk"
+  },
+  {
     "network": "103.121.120.0/24",
     "asn": "131275",
     "country_code": "PK",
@@ -54745,6 +54689,14 @@
   },
   {
     "network": "2400:bf40::/32",
+    "asn": "135003",
+    "country_code": "PK",
+    "name": "MULTAN-AS-AP",
+    "org": "Multan Cable & Internet Services (Pvt) Ltd",
+    "domain": "mispl.pk"
+  },
+  {
+    "network": "2400:bf40:4::/48",
     "asn": "135003",
     "country_code": "PK",
     "name": "MULTAN-AS-AP",
@@ -56113,14 +56065,6 @@
   },
   {
     "network": "2402:41a0:4::/48",
-    "asn": "138926",
-    "country_code": "PK",
-    "name": "NICPL-AS-AP",
-    "org": "Netpoint IT & Communications Pvt. Ltd",
-    "domain": "npisp.pk"
-  },
-  {
-    "network": "2402:41a0:5::/48",
     "asn": "138926",
     "country_code": "PK",
     "name": "NICPL-AS-AP",
@@ -58313,6 +58257,14 @@
   },
   {
     "network": "103.141.229.0/24",
+    "asn": "139577",
+    "country_code": "PK",
+    "name": "HNPL-AS-AP",
+    "org": "Hispar Networks Pvt Ltd",
+    "domain": "hispar.net"
+  },
+  {
+    "network": "103.149.216.0/24",
     "asn": "139577",
     "country_code": "PK",
     "name": "HNPL-AS-AP",
@@ -61848,22 +61800,6 @@
     "domain": "zong.com.pk"
   },
   {
-    "network": "119.63.142.0/24",
-    "asn": "138423",
-    "country_code": "PK",
-    "name": "CMPAKLIMITED-AS-ENTCORP",
-    "org": "CMPak Limited",
-    "domain": "zong.com.pk"
-  },
-  {
-    "network": "119.63.143.0/24",
-    "asn": "138423",
-    "country_code": "PK",
-    "name": "CMPAKLIMITED-AS-ENTCORP",
-    "org": "CMPak Limited",
-    "domain": "zong.com.pk"
-  },
-  {
     "network": "121.91.56.0/23",
     "asn": "138423",
     "country_code": "PK",
@@ -62401,14 +62337,6 @@
   },
   {
     "network": "202.92.28.0/24",
-    "asn": "38547",
-    "country_code": "PK",
-    "name": "WITRIBE-AS-AP",
-    "org": "Wi-Tribe Pakistan Limited",
-    "domain": "wi-tribe.com"
-  },
-  {
-    "network": "202.92.29.0/24",
     "asn": "38547",
     "country_code": "PK",
     "name": "WITRIBE-AS-AP",
@@ -64377,22 +64305,6 @@
   },
   {
     "network": "154.80.0.0/24",
-    "asn": "45669",
-    "country_code": "PK",
-    "name": "JPL-PK-AS-PK",
-    "org": "JAZZWORLD PAKISTAN LIMITED",
-    "domain": "jazz.com.pk"
-  },
-  {
-    "network": "154.81.248.0/21",
-    "asn": "45669",
-    "country_code": "PK",
-    "name": "JPL-PK-AS-PK",
-    "org": "JAZZWORLD PAKISTAN LIMITED",
-    "domain": "jazz.com.pk"
-  },
-  {
-    "network": "154.81.252.0/24",
     "asn": "45669",
     "country_code": "PK",
     "name": "JPL-PK-AS-PK",
@@ -67510,6 +67422,22 @@
     "name": "ITPL-AS-AP",
     "org": "iVolve Technologies Pvt. Ltd.",
     "domain": "ivolve.io"
+  },
+  {
+    "network": "163.52.146.0/24",
+    "asn": "154891",
+    "country_code": "PK",
+    "name": "CENTURYHUBPVTLTD-AS-AP",
+    "org": "CENTURY HUB PVT LTD",
+    "domain": "centuryhub.net"
+  },
+  {
+    "network": "163.52.147.0/24",
+    "asn": "154891",
+    "country_code": "PK",
+    "name": "CENTURYHUBPVTLTD-AS-AP",
+    "org": "CENTURY HUB PVT LTD",
+    "domain": "centuryhub.net"
   },
   {
     "network": "163.52.185.0/24",

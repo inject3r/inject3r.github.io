@@ -104,14 +104,6 @@
     "domain": "ascl.sh"
   },
   {
-    "network": "177.1.194.0/24",
-    "asn": "219443",
-    "country_code": "LV",
-    "name": "Daneberg-AS",
-    "org": "Ints Danebergs",
-    "domain": "ascl.sh"
-  },
-  {
     "network": "177.1.197.0/24",
     "asn": "219443",
     "country_code": "LV",
@@ -129,14 +121,6 @@
   },
   {
     "network": "191.217.242.0/24",
-    "asn": "219443",
-    "country_code": "LV",
-    "name": "Daneberg-AS",
-    "org": "Ints Danebergs",
-    "domain": "ascl.sh"
-  },
-  {
-    "network": "2a09:3f00:3600::/48",
     "asn": "219443",
     "country_code": "LV",
     "name": "Daneberg-AS",
@@ -169,14 +153,6 @@
   },
   {
     "network": "2a09:3f00:3605::/48",
-    "asn": "219443",
-    "country_code": "LV",
-    "name": "Daneberg-AS",
-    "org": "Ints Danebergs",
-    "domain": "ascl.sh"
-  },
-  {
-    "network": "2a0d:d940:180::/48",
     "asn": "219443",
     "country_code": "LV",
     "name": "Daneberg-AS",
@@ -5920,6 +5896,14 @@
     "domain": ""
   },
   {
+    "network": "94.183.245.0/24",
+    "asn": "201269",
+    "country_code": "LV",
+    "name": "IVANS-AS",
+    "org": "Ivans Lavrentjevs",
+    "domain": ""
+  },
+  {
     "network": "201.58.137.0/24",
     "asn": "201269",
     "country_code": "LV",
@@ -5929,6 +5913,14 @@
   },
   {
     "network": "31.58.94.0/24",
+    "asn": "218517",
+    "country_code": "LV",
+    "name": "Dr-Nefarios-Lab",
+    "org": "Dmitrijs Bolasnikovs",
+    "domain": "gru1.cloud"
+  },
+  {
+    "network": "31.76.203.0/24",
     "asn": "218517",
     "country_code": "LV",
     "name": "Dr-Nefarios-Lab",
@@ -10488,30 +10480,6 @@
     "domain": "avelacom.com"
   },
   {
-    "network": "48.103.141.0/24",
-    "asn": "218147",
-    "country_code": "LV",
-    "name": "Martins-AS",
-    "org": "Martins Kramins",
-    "domain": "microversemail.com"
-  },
-  {
-    "network": "195.226.89.0/24",
-    "asn": "218147",
-    "country_code": "LV",
-    "name": "Martins-AS",
-    "org": "Martins Kramins",
-    "domain": "microversemail.com"
-  },
-  {
-    "network": "209.161.107.0/24",
-    "asn": "218147",
-    "country_code": "LV",
-    "name": "Martins-AS",
-    "org": "Martins Kramins",
-    "domain": "microversemail.com"
-  },
-  {
     "network": "62.63.128.0/21",
     "asn": "5518",
     "country_code": "LV",
@@ -10710,38 +10678,6 @@
     "name": "KDC-AS",
     "org": "Telenet SIA",
     "domain": "telenet.lv"
-  },
-  {
-    "network": "68.164.56.0/24",
-    "asn": "198924",
-    "country_code": "LV",
-    "name": "SUGAILO-AS",
-    "org": "Sugailo Raitis",
-    "domain": "proton.me"
-  },
-  {
-    "network": "68.164.143.0/24",
-    "asn": "198924",
-    "country_code": "LV",
-    "name": "SUGAILO-AS",
-    "org": "Sugailo Raitis",
-    "domain": "proton.me"
-  },
-  {
-    "network": "217.60.193.0/24",
-    "asn": "198924",
-    "country_code": "LV",
-    "name": "SUGAILO-AS",
-    "org": "Sugailo Raitis",
-    "domain": "proton.me"
-  },
-  {
-    "network": "2a10:ab80:3fe::/48",
-    "asn": "198924",
-    "country_code": "LV",
-    "name": "SUGAILO-AS",
-    "org": "Sugailo Raitis",
-    "domain": "proton.me"
   },
   {
     "network": "72.56.55.0/24",
@@ -11065,6 +11001,14 @@
   },
   {
     "network": "78.17.252.0/24",
+    "asn": "217996",
+    "country_code": "LV",
+    "name": "mareks-as",
+    "org": "Mareks Bokans",
+    "domain": "xyecoc.com"
+  },
+  {
+    "network": "193.169.194.0/24",
     "asn": "217996",
     "country_code": "LV",
     "name": "mareks-as",
@@ -11566,6 +11510,22 @@
     "name": "ILVA-LV",
     "org": "SIA ILVA Ltd.",
     "domain": "telia.lv"
+  },
+  {
+    "network": "80.233.165.0/24",
+    "asn": "44441",
+    "country_code": "LV",
+    "name": "POSTMT-AS",
+    "org": "SIA PostMet",
+    "domain": "postmet.com"
+  },
+  {
+    "network": "80.233.248.0/24",
+    "asn": "44441",
+    "country_code": "LV",
+    "name": "POSTMT-AS",
+    "org": "SIA PostMet",
+    "domain": "postmet.com"
   },
   {
     "network": "80.233.167.0/24",
@@ -13736,6 +13696,14 @@
     "domain": "standart.lv"
   },
   {
+    "network": "179.253.190.0/24",
+    "asn": "218491",
+    "country_code": "LV",
+    "name": "Dr-Nefarios-Lab",
+    "org": "Evija Lakotka",
+    "domain": "gru1.cloud"
+  },
+  {
     "network": "185.37.100.0/24",
     "asn": "215329",
     "country_code": "LV",
@@ -14558,30 +14526,6 @@
     "name": "CTCO",
     "org": "C.T.CO. Ltd.",
     "domain": "ctco.lv"
-  },
-  {
-    "network": "217.60.188.0/24",
-    "asn": "219434",
-    "country_code": "LV",
-    "name": "AIGARS-AS",
-    "org": "Aigars Praskevics",
-    "domain": "xyecoc.com"
-  },
-  {
-    "network": "217.60.189.0/24",
-    "asn": "219434",
-    "country_code": "LV",
-    "name": "AIGARS-AS",
-    "org": "Aigars Praskevics",
-    "domain": "xyecoc.com"
-  },
-  {
-    "network": "217.60.191.0/24",
-    "asn": "219434",
-    "country_code": "LV",
-    "name": "AIGARS-AS",
-    "org": "Aigars Praskevics",
-    "domain": "xyecoc.com"
   },
   {
     "network": "217.69.113.0/24",

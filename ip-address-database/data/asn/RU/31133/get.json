@@ -4200,7 +4200,15 @@
     "domain": "megafon.ru"
   },
   {
-    "network": "2a03:d000:8000::/40",
+    "network": "2a03:d000:8000::/42",
+    "asn": "31133",
+    "country_code": "RU",
+    "name": "MF-MGSM-AS",
+    "org": "PJSC MegaFon",
+    "domain": "megafon.ru"
+  },
+  {
+    "network": "2a03:d000:8040::/42",
     "asn": "31133",
     "country_code": "RU",
     "name": "MF-MGSM-AS",
