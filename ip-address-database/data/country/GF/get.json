@@ -84,7 +84,13 @@
     "country_name": "French Guiana"
   },
   {
-    "network": "82.123.128.0/19",
+    "network": "82.123.128.0/21",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "82.123.144.0/20",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
@@ -325,6 +331,12 @@
   },
   {
     "network": "90.82.56.172/32",
+    "continent_code": "SA",
+    "country_code": "GF",
+    "country_name": "French Guiana"
+  },
+  {
+    "network": "90.82.56.179/32",
     "continent_code": "SA",
     "country_code": "GF",
     "country_name": "French Guiana"
