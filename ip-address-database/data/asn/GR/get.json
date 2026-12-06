@@ -15496,6 +15496,14 @@
     "domain": "nova.gr"
   },
   {
+    "network": "91.236.74.0/24",
+    "asn": "212442",
+    "country_code": "GR",
+    "name": "SPEEDNET-AS",
+    "org": "Mechmet CHATIP MEMET trading as SpeedNet",
+    "domain": ""
+  },
+  {
     "network": "92.249.27.0/24",
     "asn": "202112",
     "country_code": "GR",
@@ -15969,14 +15977,6 @@
   },
   {
     "network": "192.103.20.0/24",
-    "asn": "6867",
-    "country_code": "GR",
-    "name": "UCnet",
-    "org": "University of Crete",
-    "domain": "uoc.gr"
-  },
-  {
-    "network": "2001:648:2c00::/48",
     "asn": "6867",
     "country_code": "GR",
     "name": "UCnet",
@@ -19240,7 +19240,7 @@
     "domain": "spanagiot.gr"
   },
   {
-    "network": "2a0d:3dc1:bdfc::/48",
+    "network": "2a0d:3dc1:be8c::/48",
     "asn": "210312",
     "country_code": "GR",
     "name": "BGP-CLOCK",

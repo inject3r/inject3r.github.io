@@ -1416,14 +1416,6 @@
     "domain": "cht.com.tw"
   },
   {
-    "network": "211.72.215.0/24",
-    "asn": "3462",
-    "country_code": "TW",
-    "name": "HINET",
-    "org": "Chunghwa Telecom Co., Ltd.",
-    "domain": "cht.com.tw"
-  },
-  {
     "network": "211.72.233.0/24",
     "asn": "3462",
     "country_code": "TW",
@@ -1641,14 +1633,6 @@
   },
   {
     "network": "220.130.0.0/16",
-    "asn": "3462",
-    "country_code": "TW",
-    "name": "HINET",
-    "org": "Chunghwa Telecom Co., Ltd.",
-    "domain": "cht.com.tw"
-  },
-  {
-    "network": "220.130.51.0/24",
     "asn": "3462",
     "country_code": "TW",
     "name": "HINET",
@@ -72144,14 +72128,6 @@
     "domain": "pumo.com.tw"
   },
   {
-    "network": "124.150.128.0/24",
-    "asn": "38843",
-    "country_code": "TW",
-    "name": "PUMO-NET",
-    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
-    "domain": "pumo.com.tw"
-  },
-  {
     "network": "124.150.132.0/22",
     "asn": "38843",
     "country_code": "TW",
@@ -72456,6 +72432,14 @@
     "domain": "pni.com.tw"
   },
   {
+    "network": "103.148.73.0/24",
+    "asn": "131642",
+    "country_code": "TW",
+    "name": "PNI-AS-TW",
+    "org": "Pittqiao Network Information Co.,Ltd.",
+    "domain": "pni.com.tw"
+  },
+  {
     "network": "103.157.42.0/23",
     "asn": "131642",
     "country_code": "TW",
@@ -72481,6 +72465,14 @@
   },
   {
     "network": "103.180.20.0/23",
+    "asn": "131642",
+    "country_code": "TW",
+    "name": "PNI-AS-TW",
+    "org": "Pittqiao Network Information Co.,Ltd.",
+    "domain": "pni.com.tw"
+  },
+  {
+    "network": "103.180.20.0/24",
     "asn": "131642",
     "country_code": "TW",
     "name": "PNI-AS-TW",
@@ -73894,14 +73886,6 @@
     "name": "CKMATES-AS-TW",
     "org": "CKMATES INTERNATIONAL CO., LTD",
     "domain": "ckmates.com"
-  },
-  {
-    "network": "103.122.118.0/24",
-    "asn": "212358",
-    "country_code": "TW",
-    "name": "TW-DANNY-AS",
-    "org": "WeiXuan Chang",
-    "domain": ""
   },
   {
     "network": "103.122.188.0/24",
@@ -78336,6 +78320,38 @@
     "domain": "moe.gov.tw"
   },
   {
+    "network": "192.192.90.0/24",
+    "asn": "1659",
+    "country_code": "TW",
+    "name": "ERX-TANET-ASN1",
+    "org": "Taiwan Academic Network (TANet) Information Center",
+    "domain": "moe.gov.tw"
+  },
+  {
+    "network": "192.192.91.0/24",
+    "asn": "1659",
+    "country_code": "TW",
+    "name": "ERX-TANET-ASN1",
+    "org": "Taiwan Academic Network (TANet) Information Center",
+    "domain": "moe.gov.tw"
+  },
+  {
+    "network": "192.192.92.0/23",
+    "asn": "1659",
+    "country_code": "TW",
+    "name": "ERX-TANET-ASN1",
+    "org": "Taiwan Academic Network (TANet) Information Center",
+    "domain": "moe.gov.tw"
+  },
+  {
+    "network": "192.192.94.0/24",
+    "asn": "1659",
+    "country_code": "TW",
+    "name": "ERX-TANET-ASN1",
+    "org": "Taiwan Academic Network (TANet) Information Center",
+    "domain": "moe.gov.tw"
+  },
+  {
     "network": "192.192.114.0/23",
     "asn": "1659",
     "country_code": "TW",
@@ -78545,6 +78561,38 @@
   },
   {
     "network": "210.60.92.0/24",
+    "asn": "1659",
+    "country_code": "TW",
+    "name": "ERX-TANET-ASN1",
+    "org": "Taiwan Academic Network (TANet) Information Center",
+    "domain": "moe.gov.tw"
+  },
+  {
+    "network": "210.60.119.0/24",
+    "asn": "1659",
+    "country_code": "TW",
+    "name": "ERX-TANET-ASN1",
+    "org": "Taiwan Academic Network (TANet) Information Center",
+    "domain": "moe.gov.tw"
+  },
+  {
+    "network": "210.60.122.0/23",
+    "asn": "1659",
+    "country_code": "TW",
+    "name": "ERX-TANET-ASN1",
+    "org": "Taiwan Academic Network (TANet) Information Center",
+    "domain": "moe.gov.tw"
+  },
+  {
+    "network": "210.60.124.0/23",
+    "asn": "1659",
+    "country_code": "TW",
+    "name": "ERX-TANET-ASN1",
+    "org": "Taiwan Academic Network (TANet) Information Center",
+    "domain": "moe.gov.tw"
+  },
+  {
+    "network": "210.60.126.0/24",
     "asn": "1659",
     "country_code": "TW",
     "name": "ERX-TANET-ASN1",
@@ -80664,38 +80712,6 @@
     "domain": "my-sdwan.com"
   },
   {
-    "network": "163.52.140.0/23",
-    "asn": "154902",
-    "country_code": "TW",
-    "name": "SIGNALPRO",
-    "org": "SignalPro Technology Co., Ltd.",
-    "domain": "signalpro.com.tw"
-  },
-  {
-    "network": "163.52.140.0/24",
-    "asn": "154902",
-    "country_code": "TW",
-    "name": "SIGNALPRO",
-    "org": "SignalPro Technology Co., Ltd.",
-    "domain": "signalpro.com.tw"
-  },
-  {
-    "network": "163.52.141.0/24",
-    "asn": "154902",
-    "country_code": "TW",
-    "name": "SIGNALPRO",
-    "org": "SignalPro Technology Co., Ltd.",
-    "domain": "signalpro.com.tw"
-  },
-  {
-    "network": "2402:74e0::/32",
-    "asn": "154902",
-    "country_code": "TW",
-    "name": "SIGNALPRO",
-    "org": "SignalPro Technology Co., Ltd.",
-    "domain": "signalpro.com.tw"
-  },
-  {
     "network": "163.61.60.0/23",
     "asn": "152622",
     "country_code": "TW",
@@ -81608,6 +81624,14 @@
     "domain": "symphox.net"
   },
   {
+    "network": "2402:4900::/32",
+    "asn": "9216",
+    "country_code": "TW",
+    "name": "PUNET-AP",
+    "org": "Symphox Information Co., LTd.",
+    "domain": "symphox.net"
+  },
+  {
     "network": "202.160.77.0/24",
     "asn": "131613",
     "country_code": "TW",
@@ -81881,14 +81905,6 @@
   },
   {
     "network": "203.99.146.0/23",
-    "asn": "150756",
-    "country_code": "TW",
-    "name": "FLOPPY-AS-TW",
-    "org": "Taiwan Network Information Center",
-    "domain": "floppy.tw"
-  },
-  {
-    "network": "203.99.146.0/24",
     "asn": "150756",
     "country_code": "TW",
     "name": "FLOPPY-AS-TW",
@@ -82337,14 +82353,6 @@
   },
   {
     "network": "221.128.248.0/21",
-    "asn": "18180",
-    "country_code": "TW",
-    "name": "TWNIC-AS",
-    "org": "Taiwan Network Information Center",
-    "domain": ""
-  },
-  {
-    "network": "221.128.252.0/22",
     "asn": "18180",
     "country_code": "TW",
     "name": "TWNIC-AS",

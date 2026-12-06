@@ -468,12 +468,6 @@
     "country_name": "Hungary"
   },
   {
-    "network": "31.56.156.0/24",
-    "continent_code": "EU",
-    "country_code": "HU",
-    "country_name": "Hungary"
-  },
-  {
     "network": "31.59.195.0/24",
     "continent_code": "EU",
     "country_code": "HU",
@@ -1141,6 +1135,12 @@
   },
   {
     "network": "45.195.97.0/24",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "45.195.98.0/23",
     "continent_code": "EU",
     "country_code": "HU",
     "country_name": "Hungary"
@@ -1836,7 +1836,13 @@
     "country_name": "Hungary"
   },
   {
-    "network": "77.110.156.0/23",
+    "network": "77.110.152.0/23",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "77.110.156.0/22",
     "continent_code": "EU",
     "country_code": "HU",
     "country_name": "Hungary"
@@ -3804,7 +3810,7 @@
     "country_name": "Hungary"
   },
   {
-    "network": "87.229.93.0/24",
+    "network": "87.229.92.0/23",
     "continent_code": "EU",
     "country_code": "HU",
     "country_name": "Hungary"
@@ -3816,31 +3822,7 @@
     "country_name": "Hungary"
   },
   {
-    "network": "87.229.96.0/24",
-    "continent_code": "EU",
-    "country_code": "HU",
-    "country_name": "Hungary"
-  },
-  {
-    "network": "87.229.98.0/23",
-    "continent_code": "EU",
-    "country_code": "HU",
-    "country_name": "Hungary"
-  },
-  {
-    "network": "87.229.100.0/22",
-    "continent_code": "EU",
-    "country_code": "HU",
-    "country_name": "Hungary"
-  },
-  {
-    "network": "87.229.104.0/21",
-    "continent_code": "EU",
-    "country_code": "HU",
-    "country_name": "Hungary"
-  },
-  {
-    "network": "87.229.112.0/20",
+    "network": "87.229.96.0/19",
     "continent_code": "EU",
     "country_code": "HU",
     "country_name": "Hungary"
@@ -4663,6 +4645,12 @@
   },
   {
     "network": "92.52.216.192/29",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "92.52.216.216/31",
     "continent_code": "EU",
     "country_code": "HU",
     "country_name": "Hungary"
@@ -6421,6 +6409,12 @@
   },
   {
     "network": "143.20.67.0/24",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "143.20.119.0/24",
     "continent_code": "EU",
     "country_code": "HU",
     "country_name": "Hungary"
@@ -11646,12 +11640,6 @@
     "country_name": "Hungary"
   },
   {
-    "network": "195.219.220.100/31",
-    "continent_code": "EU",
-    "country_code": "HU",
-    "country_name": "Hungary"
-  },
-  {
     "network": "195.228.0.0/19",
     "continent_code": "EU",
     "country_code": "HU",
@@ -14605,6 +14593,12 @@
   },
   {
     "network": "2a14:1440::/29",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a14:2280::/29",
     "continent_code": "EU",
     "country_code": "HU",
     "country_name": "Hungary"
@@ -25902,12 +25896,6 @@
     "country_name": "Hungary"
   },
   {
-    "network": "2a01:3e2:3400::/64",
-    "continent_code": "EU",
-    "country_code": "HU",
-    "country_name": "Hungary"
-  },
-  {
     "network": "2a01:3e4:3400::/64",
     "continent_code": "EU",
     "country_code": "HU",
@@ -26214,6 +26202,282 @@
     "country_name": "Hungary"
   },
   {
+    "network": "2a01:3e2:3400:0:8000::/65",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400:0:4000::/66",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400:0:2000::/67",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400:0:1000::/68",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400:0:800::/69",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400:0:400::/70",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400:0:200::/71",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400:0:100::/72",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400:0:80::/73",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400:0:40::/74",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400:0:20::/75",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400:0:10::/76",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400:0:8::/77",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400:0:4::/78",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400:0:2::/79",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400:0:1::/80",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::8000:0:0/81",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::4000:0:0/82",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::2000:0:0/83",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::1000:0:0/84",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::800:0:0/85",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::400:0:0/86",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::200:0:0/87",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::100:0:0/88",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::80:0:0/89",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::40:0:0/90",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::20:0:0/91",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::10:0:0/92",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::8:0:0/93",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::4:0:0/94",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::2:0:0/95",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::1:0:0/96",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::8000:0/97",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::4000:0/98",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::2000:0/99",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::1000:0/100",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::800:0/101",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::400:0/102",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::200:0/103",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::100:0/104",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::80:0/105",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::40:0/106",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::20:0/107",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::10:0/108",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::8:0/109",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::4:0/110",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
     "network": "2001:978:2:26::6:0/111",
     "continent_code": "EU",
     "country_code": "HU",
@@ -26221,6 +26485,12 @@
   },
   {
     "network": "2001:978:2:26::1a:0/111",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::2:0/111",
     "continent_code": "EU",
     "country_code": "HU",
     "country_name": "Hungary"
@@ -26292,7 +26562,91 @@
     "country_name": "Hungary"
   },
   {
+    "network": "2a01:3e2:3400::1:0/112",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::8000/113",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::4000/114",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::2000/115",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::1000/116",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::800/117",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::400/118",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::200/119",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::100/120",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::80/121",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::40/122",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::20/123",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
     "network": "2001:978:2:26::1d:0/124",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::10/124",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::8/125",
     "continent_code": "EU",
     "country_code": "HU",
     "country_name": "Hungary"
@@ -26310,6 +26664,12 @@
     "country_name": "Hungary"
   },
   {
+    "network": "2a01:3e2:3400::4/126",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
     "network": "2001:978:2:26::1d:14/127",
     "continent_code": "EU",
     "country_code": "HU",
@@ -26317,6 +26677,12 @@
   },
   {
     "network": "2001:ad0:cfe:0:212:47:201:234/127",
+    "continent_code": "EU",
+    "country_code": "HU",
+    "country_name": "Hungary"
+  },
+  {
+    "network": "2a01:3e2:3400::2/127",
     "continent_code": "EU",
     "country_code": "HU",
     "country_name": "Hungary"

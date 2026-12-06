@@ -680,14 +680,6 @@
     "domain": "orange.com"
   },
   {
-    "network": "102.223.131.0/24",
-    "asn": "37447",
-    "country_code": "CD",
-    "name": "ORANGE-RDC",
-    "org": "ORANGE RDC",
-    "domain": "orange.com"
-  },
-  {
     "network": "169.239.156.0/24",
     "asn": "37447",
     "country_code": "CD",
@@ -921,14 +913,6 @@
   },
   {
     "network": "206.42.87.0/24",
-    "asn": "37447",
-    "country_code": "CD",
-    "name": "ORANGE-RDC",
-    "org": "ORANGE RDC",
-    "domain": "orange.com"
-  },
-  {
-    "network": "206.42.88.0/24",
     "asn": "37447",
     "country_code": "CD",
     "name": "ORANGE-RDC",
@@ -1288,22 +1272,6 @@
     "domain": "scpt.cd"
   },
   {
-    "network": "41.189.196.0/24",
-    "asn": "37102",
-    "country_code": "CD",
-    "name": "CIELUX-RDC",
-    "org": "CIELUX TELECOM RDC",
-    "domain": "fastnet.cd"
-  },
-  {
-    "network": "41.189.197.0/24",
-    "asn": "37102",
-    "country_code": "CD",
-    "name": "CIELUX-RDC",
-    "org": "CIELUX TELECOM RDC",
-    "domain": "fastnet.cd"
-  },
-  {
     "network": "41.189.206.0/24",
     "asn": "37102",
     "country_code": "CD",
@@ -1313,14 +1281,6 @@
   },
   {
     "network": "41.189.208.0/24",
-    "asn": "37102",
-    "country_code": "CD",
-    "name": "CIELUX-RDC",
-    "org": "CIELUX TELECOM RDC",
-    "domain": "fastnet.cd"
-  },
-  {
-    "network": "41.189.210.0/23",
     "asn": "37102",
     "country_code": "CD",
     "name": "CIELUX-RDC",
@@ -2748,6 +2708,14 @@
     "asn": "328452",
     "country_code": "CD",
     "name": "ISPA-RDC-LUBUX-MGMT",
+    "org": "Internet service provider association - DRC",
+    "domain": "ispa-drc.cd"
+  },
+  {
+    "network": "196.49.76.0/23",
+    "asn": "328796",
+    "country_code": "CD",
+    "name": "GOMIX-MGT",
     "org": "Internet service provider association - DRC",
     "domain": "ispa-drc.cd"
   },
