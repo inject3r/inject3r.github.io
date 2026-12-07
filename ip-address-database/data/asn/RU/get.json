@@ -26296,6 +26296,14 @@
     "domain": "rawi.network"
   },
   {
+    "network": "153.52.120.0/24",
+    "asn": "219147",
+    "country_code": "RU",
+    "name": "RAWI-NETWORK-AS",
+    "org": "Moskalev Georgiy",
+    "domain": "rawi.network"
+  },
+  {
     "network": "179.253.163.0/24",
     "asn": "219147",
     "country_code": "RU",
@@ -26345,6 +26353,14 @@
   },
   {
     "network": "2a0d:d940:a050::/44",
+    "asn": "219147",
+    "country_code": "RU",
+    "name": "RAWI-NETWORK-AS",
+    "org": "Moskalev Georgiy",
+    "domain": "rawi.network"
+  },
+  {
+    "network": "2a0d:d940:a060::/44",
     "asn": "219147",
     "country_code": "RU",
     "name": "RAWI-NETWORK-AS",
@@ -103656,14 +103672,6 @@
     "domain": "is74.ru"
   },
   {
-    "network": "195.114.122.0/24",
-    "asn": "8369",
-    "country_code": "RU",
-    "name": "INTERSVYAZ-AS",
-    "org": "Intersvyaz-2 JSC",
-    "domain": "is74.ru"
-  },
-  {
     "network": "2a02:22a8::/32",
     "asn": "8369",
     "country_code": "RU",
@@ -139792,14 +139800,6 @@
     "domain": "payload.network"
   },
   {
-    "network": "9.247.225.0/24",
-    "asn": "219284",
-    "country_code": "RU",
-    "name": "payload-network",
-    "org": "Evgenii Konstantinov",
-    "domain": "payload.network"
-  },
-  {
     "network": "31.77.61.0/24",
     "asn": "219284",
     "country_code": "RU",
@@ -146649,14 +146649,6 @@
   },
   {
     "network": "176.96.187.0/24",
-    "asn": "206810",
-    "country_code": "RU",
-    "name": "UGLETELECOM",
-    "org": "GUP DNR \"UGLETELECOM\"",
-    "domain": "ugletele.com"
-  },
-  {
-    "network": "176.124.22.0/24",
     "asn": "206810",
     "country_code": "RU",
     "name": "UGLETELECOM",
@@ -178616,6 +178608,14 @@
     "domain": "divo.ru"
   },
   {
+    "network": "2a01:9f60::/32",
+    "asn": "34139",
+    "country_code": "RU",
+    "name": "DIVO-AS",
+    "org": "JSC DIVO",
+    "domain": "divo.ru"
+  },
+  {
     "network": "37.75.200.0/21",
     "asn": "50596",
     "country_code": "RU",
@@ -185401,6 +185401,14 @@
   },
   {
     "network": "91.211.180.0/24",
+    "asn": "197535",
+    "country_code": "RU",
+    "name": "Svyazenergo-AS",
+    "org": "LLC \"Svyazenergo\"",
+    "domain": "se116.ru"
+  },
+  {
+    "network": "91.211.181.0/24",
     "asn": "197535",
     "country_code": "RU",
     "name": "Svyazenergo-AS",
@@ -234848,14 +234856,6 @@
     "domain": "kamchatka.ru"
   },
   {
-    "network": "85.28.192.0/24",
-    "asn": "34974",
-    "country_code": "RU",
-    "name": "KAMCHATKA-AS",
-    "org": "PJSC Rostelecom",
-    "domain": "kamchatka.ru"
-  },
-  {
     "network": "85.28.194.0/23",
     "asn": "34974",
     "country_code": "RU",
@@ -242200,6 +242200,78 @@
     "domain": "sigma-tv.ru"
   },
   {
+    "network": "78.17.25.0/24",
+    "asn": "201097",
+    "country_code": "RU",
+    "name": "kvanta-llc",
+    "org": "KVANTA LLC",
+    "domain": ""
+  },
+  {
+    "network": "78.153.136.0/24",
+    "asn": "201097",
+    "country_code": "RU",
+    "name": "kvanta-llc",
+    "org": "KVANTA LLC",
+    "domain": ""
+  },
+  {
+    "network": "89.19.222.0/24",
+    "asn": "201097",
+    "country_code": "RU",
+    "name": "kvanta-llc",
+    "org": "KVANTA LLC",
+    "domain": ""
+  },
+  {
+    "network": "89.19.223.0/24",
+    "asn": "201097",
+    "country_code": "RU",
+    "name": "kvanta-llc",
+    "org": "KVANTA LLC",
+    "domain": ""
+  },
+  {
+    "network": "132.243.199.0/24",
+    "asn": "201097",
+    "country_code": "RU",
+    "name": "kvanta-llc",
+    "org": "KVANTA LLC",
+    "domain": ""
+  },
+  {
+    "network": "194.87.159.0/24",
+    "asn": "201097",
+    "country_code": "RU",
+    "name": "kvanta-llc",
+    "org": "KVANTA LLC",
+    "domain": ""
+  },
+  {
+    "network": "209.131.69.0/24",
+    "asn": "201097",
+    "country_code": "RU",
+    "name": "kvanta-llc",
+    "org": "KVANTA LLC",
+    "domain": ""
+  },
+  {
+    "network": "212.193.31.0/24",
+    "asn": "201097",
+    "country_code": "RU",
+    "name": "kvanta-llc",
+    "org": "KVANTA LLC",
+    "domain": ""
+  },
+  {
+    "network": "2a10:d740:78::/48",
+    "asn": "201097",
+    "country_code": "RU",
+    "name": "kvanta-llc",
+    "org": "KVANTA LLC",
+    "domain": ""
+  },
+  {
     "network": "78.17.79.0/24",
     "asn": "197363",
     "country_code": "RU",
@@ -243926,70 +243998,6 @@
     "name": "INTERLAN-AS",
     "org": "LLC Company Interlan Communications",
     "domain": "interlan.ru"
-  },
-  {
-    "network": "78.153.136.0/24",
-    "asn": "201097",
-    "country_code": "RU",
-    "name": "kvanta-llc",
-    "org": "KVANTA LLC",
-    "domain": ""
-  },
-  {
-    "network": "89.19.222.0/24",
-    "asn": "201097",
-    "country_code": "RU",
-    "name": "kvanta-llc",
-    "org": "KVANTA LLC",
-    "domain": ""
-  },
-  {
-    "network": "89.19.223.0/24",
-    "asn": "201097",
-    "country_code": "RU",
-    "name": "kvanta-llc",
-    "org": "KVANTA LLC",
-    "domain": ""
-  },
-  {
-    "network": "132.243.199.0/24",
-    "asn": "201097",
-    "country_code": "RU",
-    "name": "kvanta-llc",
-    "org": "KVANTA LLC",
-    "domain": ""
-  },
-  {
-    "network": "194.87.159.0/24",
-    "asn": "201097",
-    "country_code": "RU",
-    "name": "kvanta-llc",
-    "org": "KVANTA LLC",
-    "domain": ""
-  },
-  {
-    "network": "209.131.69.0/24",
-    "asn": "201097",
-    "country_code": "RU",
-    "name": "kvanta-llc",
-    "org": "KVANTA LLC",
-    "domain": ""
-  },
-  {
-    "network": "212.193.31.0/24",
-    "asn": "201097",
-    "country_code": "RU",
-    "name": "kvanta-llc",
-    "org": "KVANTA LLC",
-    "domain": ""
-  },
-  {
-    "network": "2a10:d740:78::/48",
-    "asn": "201097",
-    "country_code": "RU",
-    "name": "kvanta-llc",
-    "org": "KVANTA LLC",
-    "domain": ""
   },
   {
     "network": "78.155.160.0/19",
@@ -251928,6 +251936,14 @@
     "domain": "eesnet.ru"
   },
   {
+    "network": "2a0b:97c0::/29",
+    "asn": "58067",
+    "country_code": "RU",
+    "name": "ASCHITATEH",
+    "org": "JOINT-STOCK COMPANY \"MOSCOW ENERGY COMMUNICATION NODE\"",
+    "domain": "eesnet.ru"
+  },
+  {
     "network": "80.90.65.0/24",
     "asn": "21266",
     "country_code": "RU",
@@ -252241,6 +252257,14 @@
   },
   {
     "network": "80.240.110.0/24",
+    "asn": "199809",
+    "country_code": "RU",
+    "name": "MAX-TEL",
+    "org": "Maxtel LLC",
+    "domain": "max-tel.ru"
+  },
+  {
+    "network": "81.22.194.0/23",
     "asn": "199809",
     "country_code": "RU",
     "name": "MAX-TEL",
@@ -261520,14 +261544,6 @@
     "domain": "wellserver.ru"
   },
   {
-    "network": "91.242.32.0/24",
-    "asn": "56864",
-    "country_code": "RU",
-    "name": "WELLSERVER-AS",
-    "org": "Xeon LLC",
-    "domain": "wellserver.ru"
-  },
-  {
     "network": "91.242.38.0/23",
     "asn": "56864",
     "country_code": "RU",
@@ -267960,23 +267976,7 @@
     "domain": "moex.com"
   },
   {
-    "network": "85.118.177.0/24",
-    "asn": "48009",
-    "country_code": "RU",
-    "name": "MICEX",
-    "org": "MB Information Protection LLC",
-    "domain": "moex.com"
-  },
-  {
     "network": "85.118.182.0/24",
-    "asn": "48009",
-    "country_code": "RU",
-    "name": "MICEX",
-    "org": "MB Information Protection LLC",
-    "domain": "moex.com"
-  },
-  {
-    "network": "85.118.183.0/24",
     "asn": "48009",
     "country_code": "RU",
     "name": "MICEX",
@@ -303888,6 +303888,30 @@
     "domain": "etalon-plus32.ru"
   },
   {
+    "network": "93.171.142.0/24",
+    "asn": "42704",
+    "country_code": "RU",
+    "name": "ETALON-PLUS-AS",
+    "org": "Etalon+ Ltd.",
+    "domain": "etalon-plus32.ru"
+  },
+  {
+    "network": "93.171.177.0/24",
+    "asn": "42704",
+    "country_code": "RU",
+    "name": "ETALON-PLUS-AS",
+    "org": "Etalon+ Ltd.",
+    "domain": "etalon-plus32.ru"
+  },
+  {
+    "network": "93.171.205.0/24",
+    "asn": "42704",
+    "country_code": "RU",
+    "name": "ETALON-PLUS-AS",
+    "org": "Etalon+ Ltd.",
+    "domain": "etalon-plus32.ru"
+  },
+  {
     "network": "93.170.200.0/21",
     "asn": "61308",
     "country_code": "RU",
@@ -309696,14 +309720,6 @@
     "domain": "tomica.ru"
   },
   {
-    "network": "177.166.155.0/24",
-    "asn": "219305",
-    "country_code": "RU",
-    "name": "elenahost",
-    "org": "Center of Hosting Network Elena Hosting LLC",
-    "domain": "tomica.ru"
-  },
-  {
     "network": "95.170.139.0/24",
     "asn": "203599",
     "country_code": "RU",
@@ -315502,14 +315518,6 @@
     "name": "JINR-AS",
     "org": "Joint Institute for Nuclear Research",
     "domain": "jinr.ru"
-  },
-  {
-    "network": "159.200.201.0/24",
-    "asn": "218422",
-    "country_code": "RU",
-    "name": "tundra-tc",
-    "org": "LLC \"TUNDRA TELECOM\"",
-    "domain": "tundra-tc.ru"
   },
   {
     "network": "161.104.94.0/23",
@@ -327824,6 +327832,14 @@
     "domain": "mitino.tv"
   },
   {
+    "network": "2a03:9000:500::/40",
+    "asn": "204908",
+    "country_code": "RU",
+    "name": "RU-SHARK",
+    "org": "Shark Telecom LLC",
+    "domain": "mitino.tv"
+  },
+  {
     "network": "185.124.13.0/24",
     "asn": "213704",
     "country_code": "RU",
@@ -332846,22 +332862,6 @@
     "name": "Rosterminalugol-net",
     "org": "JSC Rosterminalugol",
     "domain": "rtuport.ru"
-  },
-  {
-    "network": "188.234.120.0/21",
-    "asn": "49874",
-    "country_code": "RU",
-    "name": "ERTH-DC",
-    "org": "JSC \"ER-Telecom Holding\"",
-    "domain": "ertelecom.ru"
-  },
-  {
-    "network": "2a02:2698:a004::/46",
-    "asn": "49874",
-    "country_code": "RU",
-    "name": "ERTH-DC",
-    "org": "JSC \"ER-Telecom Holding\"",
-    "domain": "ertelecom.ru"
   },
   {
     "network": "189.74.106.0/24",

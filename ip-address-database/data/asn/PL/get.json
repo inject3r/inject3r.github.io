@@ -4216,6 +4216,30 @@
     "domain": "interarena.pl"
   },
   {
+    "network": "5.183.162.0/24",
+    "asn": "212344",
+    "country_code": "PL",
+    "name": "AS_FORLAN",
+    "org": "SPOLKA 4LAN BOGDANOW, KARKOS, OPARA, SZUMNY, WOJCIECHOWSKI SPOLKA JAWNA",
+    "domain": "4lan.eu"
+  },
+  {
+    "network": "45.85.186.0/24",
+    "asn": "212344",
+    "country_code": "PL",
+    "name": "AS_FORLAN",
+    "org": "SPOLKA 4LAN BOGDANOW, KARKOS, OPARA, SZUMNY, WOJCIECHOWSKI SPOLKA JAWNA",
+    "domain": "4lan.eu"
+  },
+  {
+    "network": "45.85.187.0/24",
+    "asn": "212344",
+    "country_code": "PL",
+    "name": "AS_FORLAN",
+    "org": "SPOLKA 4LAN BOGDANOW, KARKOS, OPARA, SZUMNY, WOJCIECHOWSKI SPOLKA JAWNA",
+    "domain": "4lan.eu"
+  },
+  {
     "network": "5.183.192.0/24",
     "asn": "200438",
     "country_code": "PL",
@@ -17856,14 +17880,6 @@
     "domain": "itcomp.pl"
   },
   {
-    "network": "45.85.186.0/24",
-    "asn": "212344",
-    "country_code": "PL",
-    "name": "AS_FORLAN",
-    "org": "SPOLKA 4LAN BOGDANOW, KARKOS, OPARA, SZUMNY, WOJCIECHOWSKI SPOLKA JAWNA",
-    "domain": "4lan.eu"
-  },
-  {
     "network": "45.85.208.0/22",
     "asn": "199980",
     "country_code": "PL",
@@ -23438,54 +23454,6 @@
     "name": "TVK-HAJNOWKA-AS",
     "org": "Telewizja Kablowa Hajnowka Kiedys Kiryluk Sp.J.",
     "domain": "hajnowka.pl"
-  },
-  {
-    "network": "48.103.142.0/24",
-    "asn": "215133",
-    "country_code": "PL",
-    "name": "JAKUB-WITKOWSKI",
-    "org": "Jakub Witkowski",
-    "domain": "proton.me"
-  },
-  {
-    "network": "130.78.11.0/24",
-    "asn": "215133",
-    "country_code": "PL",
-    "name": "JAKUB-WITKOWSKI",
-    "org": "Jakub Witkowski",
-    "domain": "proton.me"
-  },
-  {
-    "network": "191.44.90.0/24",
-    "asn": "215133",
-    "country_code": "PL",
-    "name": "JAKUB-WITKOWSKI",
-    "org": "Jakub Witkowski",
-    "domain": "proton.me"
-  },
-  {
-    "network": "193.23.212.0/23",
-    "asn": "215133",
-    "country_code": "PL",
-    "name": "JAKUB-WITKOWSKI",
-    "org": "Jakub Witkowski",
-    "domain": "proton.me"
-  },
-  {
-    "network": "201.4.72.0/24",
-    "asn": "215133",
-    "country_code": "PL",
-    "name": "JAKUB-WITKOWSKI",
-    "org": "Jakub Witkowski",
-    "domain": "proton.me"
-  },
-  {
-    "network": "201.4.77.0/24",
-    "asn": "215133",
-    "country_code": "PL",
-    "name": "JAKUB-WITKOWSKI",
-    "org": "Jakub Witkowski",
-    "domain": "proton.me"
   },
   {
     "network": "62.3.17.0/24",
@@ -32601,6 +32569,14 @@
   },
   {
     "network": "2a0e:b9c0:100::/40",
+    "asn": "202520",
+    "country_code": "PL",
+    "name": "SKYPASS-AS",
+    "org": "SkyPass Solutions Sp. z o.o.",
+    "domain": "skypass.tech"
+  },
+  {
+    "network": "2a0e:b9c0:200::/40",
     "asn": "202520",
     "country_code": "PL",
     "name": "SKYPASS-AS",
@@ -51680,6 +51656,46 @@
     "domain": "provector.pl"
   },
   {
+    "network": "130.78.11.0/24",
+    "asn": "215133",
+    "country_code": "PL",
+    "name": "JAKUB-WITKOWSKI",
+    "org": "Jakub Witkowski",
+    "domain": "proton.me"
+  },
+  {
+    "network": "191.44.90.0/24",
+    "asn": "215133",
+    "country_code": "PL",
+    "name": "JAKUB-WITKOWSKI",
+    "org": "Jakub Witkowski",
+    "domain": "proton.me"
+  },
+  {
+    "network": "193.23.212.0/23",
+    "asn": "215133",
+    "country_code": "PL",
+    "name": "JAKUB-WITKOWSKI",
+    "org": "Jakub Witkowski",
+    "domain": "proton.me"
+  },
+  {
+    "network": "201.4.72.0/24",
+    "asn": "215133",
+    "country_code": "PL",
+    "name": "JAKUB-WITKOWSKI",
+    "org": "Jakub Witkowski",
+    "domain": "proton.me"
+  },
+  {
+    "network": "201.4.77.0/24",
+    "asn": "215133",
+    "country_code": "PL",
+    "name": "JAKUB-WITKOWSKI",
+    "org": "Jakub Witkowski",
+    "domain": "proton.me"
+  },
+  {
     "network": "130.78.177.0/24",
     "asn": "218745",
     "country_code": "PL",
@@ -60129,14 +60145,6 @@
   },
   {
     "network": "195.164.128.0/17",
-    "asn": "204679",
-    "country_code": "PL",
-    "name": "OSE",
-    "org": "NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY",
-    "domain": "nask.pl"
-  },
-  {
-    "network": "195.164.160.0/24",
     "asn": "204679",
     "country_code": "PL",
     "name": "OSE",
