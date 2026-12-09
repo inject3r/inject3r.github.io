@@ -7120,22 +7120,6 @@
     "domain": "mcloud.rs"
   },
   {
-    "network": "188.93.124.0/22",
-    "asn": "35779",
-    "country_code": "RS",
-    "name": "MCLOUD-AS",
-    "org": "mCloud doo",
-    "domain": "mcloud.rs"
-  },
-  {
-    "network": "188.93.124.0/23",
-    "asn": "35779",
-    "country_code": "RS",
-    "name": "MCLOUD-AS",
-    "org": "mCloud doo",
-    "domain": "mcloud.rs"
-  },
-  {
     "network": "188.93.124.0/24",
     "asn": "35779",
     "country_code": "RS",
@@ -7145,14 +7129,6 @@
   },
   {
     "network": "188.93.125.0/24",
-    "asn": "35779",
-    "country_code": "RS",
-    "name": "MCLOUD-AS",
-    "org": "mCloud doo",
-    "domain": "mcloud.rs"
-  },
-  {
-    "network": "188.93.126.0/23",
     "asn": "35779",
     "country_code": "RS",
     "name": "MCLOUD-AS",
@@ -7176,7 +7152,7 @@
     "domain": "mcloud.rs"
   },
   {
-    "network": "194.146.56.0/22",
+    "network": "194.146.56.0/24",
     "asn": "35779",
     "country_code": "RS",
     "name": "MCLOUD-AS",
@@ -7184,7 +7160,23 @@
     "domain": "mcloud.rs"
   },
   {
-    "network": "2a07:de80::/29",
+    "network": "194.146.57.0/24",
+    "asn": "35779",
+    "country_code": "RS",
+    "name": "MCLOUD-AS",
+    "org": "mCloud doo",
+    "domain": "mcloud.rs"
+  },
+  {
+    "network": "194.146.58.0/24",
+    "asn": "35779",
+    "country_code": "RS",
+    "name": "MCLOUD-AS",
+    "org": "mCloud doo",
+    "domain": "mcloud.rs"
+  },
+  {
+    "network": "194.146.59.0/24",
     "asn": "35779",
     "country_code": "RS",
     "name": "MCLOUD-AS",
@@ -8880,14 +8872,6 @@
     "domain": "eserver.rs"
   },
   {
-    "network": "178.208.86.0/24",
-    "asn": "205007",
-    "country_code": "RS",
-    "name": "ESERVER-RS",
-    "org": "Maxim Azarov trading as eServer",
-    "domain": "eserver.rs"
-  },
-  {
     "network": "185.48.250.0/24",
     "asn": "205007",
     "country_code": "RS",
@@ -8897,22 +8881,6 @@
   },
   {
     "network": "185.48.251.0/24",
-    "asn": "205007",
-    "country_code": "RS",
-    "name": "ESERVER-RS",
-    "org": "Maxim Azarov trading as eServer",
-    "domain": "eserver.rs"
-  },
-  {
-    "network": "185.72.11.0/24",
-    "asn": "205007",
-    "country_code": "RS",
-    "name": "ESERVER-RS",
-    "org": "Maxim Azarov trading as eServer",
-    "domain": "eserver.rs"
-  },
-  {
-    "network": "185.105.108.0/24",
     "asn": "205007",
     "country_code": "RS",
     "name": "ESERVER-RS",
@@ -10366,6 +10334,14 @@
     "name": "SRB-AS",
     "org": "Srpska banka A.D.",
     "domain": "srpskabanka.rs"
+  },
+  {
+    "network": "91.243.123.0/24",
+    "asn": "59544",
+    "country_code": "RS",
+    "name": "STAMPA",
+    "org": "Moj Kiosk d.o.o.",
+    "domain": "absolutsolutions.rs"
   },
   {
     "network": "93.186.74.0/23",
@@ -12353,6 +12329,14 @@
   },
   {
     "network": "2a14:7583:8b01::/48",
+    "asn": "217900",
+    "country_code": "RS",
+    "name": "NBADNJAR-AS",
+    "org": "Nebojsa Badnjar",
+    "domain": "badnjar.rs"
+  },
+  {
+    "network": "2a14:7583:8b02::/48",
     "asn": "217900",
     "country_code": "RS",
     "name": "NBADNJAR-AS",

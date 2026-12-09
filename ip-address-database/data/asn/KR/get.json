@@ -5088,6 +5088,14 @@
     "domain": "onmicrosoft.com"
   },
   {
+    "network": "59.86.234.0/24",
+    "asn": "17839",
+    "country_code": "KR",
+    "name": "DREAMPLUS-AS-KR",
+    "org": "LG HelloVision Corp.",
+    "domain": "onmicrosoft.com"
+  },
+  {
     "network": "59.86.240.0/20",
     "asn": "17839",
     "country_code": "KR",
@@ -12072,7 +12080,31 @@
     "domain": "kt.com"
   },
   {
-    "network": "165.133.0.0/18",
+    "network": "165.133.0.0/19",
+    "asn": "4766",
+    "country_code": "KR",
+    "name": "KIXS-AS-KR",
+    "org": "Korea Telecom",
+    "domain": "kt.com"
+  },
+  {
+    "network": "165.133.32.0/20",
+    "asn": "4766",
+    "country_code": "KR",
+    "name": "KIXS-AS-KR",
+    "org": "Korea Telecom",
+    "domain": "kt.com"
+  },
+  {
+    "network": "165.133.48.0/22",
+    "asn": "4766",
+    "country_code": "KR",
+    "name": "KIXS-AS-KR",
+    "org": "Korea Telecom",
+    "domain": "kt.com"
+  },
+  {
+    "network": "165.133.52.0/23",
     "asn": "4766",
     "country_code": "KR",
     "name": "KIXS-AS-KR",
@@ -12081,6 +12113,22 @@
   },
   {
     "network": "165.133.54.0/24",
+    "asn": "4766",
+    "country_code": "KR",
+    "name": "KIXS-AS-KR",
+    "org": "Korea Telecom",
+    "domain": "kt.com"
+  },
+  {
+    "network": "165.133.55.0/24",
+    "asn": "4766",
+    "country_code": "KR",
+    "name": "KIXS-AS-KR",
+    "org": "Korea Telecom",
+    "domain": "kt.com"
+  },
+  {
+    "network": "165.133.56.0/21",
     "asn": "4766",
     "country_code": "KR",
     "name": "KIXS-AS-KR",
@@ -20801,6 +20849,14 @@
   },
   {
     "network": "211.252.120.0/22",
+    "asn": "4766",
+    "country_code": "KR",
+    "name": "KIXS-AS-KR",
+    "org": "Korea Telecom",
+    "domain": "kt.com"
+  },
+  {
+    "network": "211.252.141.0/24",
     "asn": "4766",
     "country_code": "KR",
     "name": "KIXS-AS-KR",
@@ -71288,7 +71344,23 @@
     "domain": "dreamline.co.kr"
   },
   {
+    "network": "80.65.210.0/24",
+    "asn": "9457",
+    "country_code": "KR",
+    "name": "DREAMX-AS",
+    "org": "DREAMLINE CO.",
+    "domain": "dreamline.co.kr"
+  },
+  {
     "network": "85.189.10.0/24",
+    "asn": "9457",
+    "country_code": "KR",
+    "name": "DREAMX-AS",
+    "org": "DREAMLINE CO.",
+    "domain": "dreamline.co.kr"
+  },
+  {
+    "network": "85.190.229.0/24",
     "asn": "9457",
     "country_code": "KR",
     "name": "DREAMX-AS",
@@ -76590,6 +76662,14 @@
     "name": "HALLA-AS-KR",
     "org": "CHEJU HALLA UNIVERSITY",
     "domain": "chu.ac.kr"
+  },
+  {
+    "network": "14.50.50.0/24",
+    "asn": "152269",
+    "country_code": "KR",
+    "name": "KCUNPL-AS-KR",
+    "org": "Korea Internet & Security Agency (KISA)",
+    "domain": "cu.co.kr"
   },
   {
     "network": "14.50.70.0/24",
@@ -85425,6 +85505,14 @@
   },
   {
     "network": "103.13.223.0/24",
+    "asn": "138195",
+    "country_code": "KR",
+    "name": "MOACKCOLTD-AS-AP",
+    "org": "MOACK.Co.LTD",
+    "domain": "moack.net"
+  },
+  {
+    "network": "103.31.180.0/24",
     "asn": "138195",
     "country_code": "KR",
     "name": "MOACKCOLTD-AS-AP",
@@ -98440,7 +98528,7 @@
     "domain": "lgcns.com"
   },
   {
-    "network": "165.186.4.0/22",
+    "network": "165.186.5.0/24",
     "asn": "4668",
     "country_code": "KR",
     "name": "LGNET-AS-KR",
@@ -98448,7 +98536,39 @@
     "domain": "lgcns.com"
   },
   {
-    "network": "165.186.8.0/22",
+    "network": "165.186.6.0/24",
+    "asn": "4668",
+    "country_code": "KR",
+    "name": "LGNET-AS-KR",
+    "org": "LG CNS",
+    "domain": "lgcns.com"
+  },
+  {
+    "network": "165.186.7.0/24",
+    "asn": "4668",
+    "country_code": "KR",
+    "name": "LGNET-AS-KR",
+    "org": "LG CNS",
+    "domain": "lgcns.com"
+  },
+  {
+    "network": "165.186.9.0/24",
+    "asn": "4668",
+    "country_code": "KR",
+    "name": "LGNET-AS-KR",
+    "org": "LG CNS",
+    "domain": "lgcns.com"
+  },
+  {
+    "network": "165.186.10.0/24",
+    "asn": "4668",
+    "country_code": "KR",
+    "name": "LGNET-AS-KR",
+    "org": "LG CNS",
+    "domain": "lgcns.com"
+  },
+  {
+    "network": "165.186.11.0/24",
     "asn": "4668",
     "country_code": "KR",
     "name": "LGNET-AS-KR",
@@ -98472,7 +98592,7 @@
     "domain": "lgcns.com"
   },
   {
-    "network": "165.186.20.0/22",
+    "network": "165.186.20.0/24",
     "asn": "4668",
     "country_code": "KR",
     "name": "LGNET-AS-KR",
@@ -98480,7 +98600,7 @@
     "domain": "lgcns.com"
   },
   {
-    "network": "165.186.24.0/22",
+    "network": "165.186.21.0/24",
     "asn": "4668",
     "country_code": "KR",
     "name": "LGNET-AS-KR",
@@ -98488,7 +98608,7 @@
     "domain": "lgcns.com"
   },
   {
-    "network": "165.186.28.0/23",
+    "network": "165.186.22.0/24",
     "asn": "4668",
     "country_code": "KR",
     "name": "LGNET-AS-KR",
@@ -98496,7 +98616,31 @@
     "domain": "lgcns.com"
   },
   {
-    "network": "165.186.30.0/23",
+    "network": "165.186.24.0/24",
+    "asn": "4668",
+    "country_code": "KR",
+    "name": "LGNET-AS-KR",
+    "org": "LG CNS",
+    "domain": "lgcns.com"
+  },
+  {
+    "network": "165.186.26.0/24",
+    "asn": "4668",
+    "country_code": "KR",
+    "name": "LGNET-AS-KR",
+    "org": "LG CNS",
+    "domain": "lgcns.com"
+  },
+  {
+    "network": "165.186.27.0/24",
+    "asn": "4668",
+    "country_code": "KR",
+    "name": "LGNET-AS-KR",
+    "org": "LG CNS",
+    "domain": "lgcns.com"
+  },
+  {
+    "network": "165.186.31.0/24",
     "asn": "4668",
     "country_code": "KR",
     "name": "LGNET-AS-KR",
@@ -98641,14 +98785,6 @@
   },
   {
     "network": "165.186.210.0/23",
-    "asn": "4668",
-    "country_code": "KR",
-    "name": "LGNET-AS-KR",
-    "org": "LG CNS",
-    "domain": "lgcns.com"
-  },
-  {
-    "network": "165.186.212.0/24",
     "asn": "4668",
     "country_code": "KR",
     "name": "LGNET-AS-KR",
@@ -100576,55 +100712,7 @@
     "domain": "eliv.kr"
   },
   {
-    "network": "45.120.64.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "45.120.67.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
     "network": "89.23.91.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "103.31.180.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "103.31.181.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "103.31.182.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "103.31.183.0/24",
     "asn": "135120",
     "country_code": "KR",
     "name": "PROJECTELIV-AS-AP",
@@ -100681,262 +100769,6 @@
   },
   {
     "network": "185.227.146.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "203.210.16.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "203.210.17.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "203.210.18.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "203.210.19.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "203.210.20.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "203.210.21.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "203.210.22.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "203.210.23.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "203.210.26.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "203.210.27.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "203.210.31.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.193.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.195.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.196.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.197.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.198.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.199.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.200.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.201.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.202.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.204.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.205.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.206.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.207.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.208.0/21",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.216.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.217.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.218.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.219.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.220.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.221.0/24",
-    "asn": "135120",
-    "country_code": "KR",
-    "name": "PROJECTELIV-AS-AP",
-    "org": "PROJECT ELIV",
-    "domain": "eliv.kr"
-  },
-  {
-    "network": "210.87.222.0/24",
     "asn": "135120",
     "country_code": "KR",
     "name": "PROJECTELIV-AS-AP",
@@ -149960,6 +149792,14 @@
     "domain": "kamco.or.kr"
   },
   {
+    "network": "211.53.32.0/24",
+    "asn": "18312",
+    "country_code": "KR",
+    "name": "KAMCO-AS-KR",
+    "org": "Korea Asset Management COrporation",
+    "domain": "kamco.or.kr"
+  },
+  {
     "network": "61.108.110.0/24",
     "asn": "55610",
     "country_code": "KR",
@@ -161193,22 +161033,6 @@
   },
   {
     "network": "114.71.96.0/21",
-    "asn": "55616",
-    "country_code": "KR",
-    "name": "DGIST-AS-KR",
-    "org": "DGIST",
-    "domain": "dgist.ac.kr"
-  },
-  {
-    "network": "114.71.100.0/24",
-    "asn": "55616",
-    "country_code": "KR",
-    "name": "DGIST-AS-KR",
-    "org": "DGIST",
-    "domain": "dgist.ac.kr"
-  },
-  {
-    "network": "114.71.101.0/24",
     "asn": "55616",
     "country_code": "KR",
     "name": "DGIST-AS-KR",
@@ -189712,14 +189536,6 @@
     "domain": "xr3azn.com"
   },
   {
-    "network": "2a0f:6284:33fc::/48",
-    "asn": "218623",
-    "country_code": "KR",
-    "name": "TeamWicked-AS",
-    "org": "Lee Wanwoo",
-    "domain": "teamwicked.me"
-  },
-  {
     "network": "2a0f:6284:33fd::/48",
     "asn": "218623",
     "country_code": "KR",
@@ -189734,14 +189550,6 @@
     "name": "NARU-AS",
     "org": "Jaewook Lee",
     "domain": "vasudeva.dev"
-  },
-  {
-    "network": "2a14:7581:9f71::/48",
-    "asn": "218134",
-    "country_code": "KR",
-    "name": "UNILAB-AS",
-    "org": "Junseong Lee trading as UniLAB",
-    "domain": "unilab.kr"
   },
   {
     "network": "2a14:7581:9f72::/48",

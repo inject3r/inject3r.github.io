@@ -1,13 +1,5 @@
 [
   {
-    "network": "103.141.78.0/23",
-    "asn": "139331",
-    "country_code": "IN",
-    "name": "DCORP-AS-AP",
-    "org": "DEVELENTCORP PRIVATE LIMITED",
-    "domain": "develentcorp.com"
-  },
-  {
     "network": "103.141.78.0/24",
     "asn": "139331",
     "country_code": "IN",
@@ -32,7 +24,7 @@
     "domain": "develentcorp.com"
   },
   {
-    "network": "2405:17c0::/32",
+    "network": "2405:17c0::/40",
     "asn": "139331",
     "country_code": "IN",
     "name": "DCORP-AS-AP",
@@ -65,14 +57,6 @@
   },
   {
     "network": "2405:17c0:300::/48",
-    "asn": "139331",
-    "country_code": "IN",
-    "name": "DCORP-AS-AP",
-    "org": "DEVELENTCORP PRIVATE LIMITED",
-    "domain": "develentcorp.com"
-  },
-  {
-    "network": "2a0c:9a40:d600::/40",
     "asn": "139331",
     "country_code": "IN",
     "name": "DCORP-AS-AP",

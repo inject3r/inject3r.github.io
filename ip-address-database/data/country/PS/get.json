@@ -30,7 +30,7 @@
     "country_name": "Palestinian Territory"
   },
   {
-    "network": "1.179.88.0/22",
+    "network": "1.179.88.0/21",
     "continent_code": "AS",
     "country_code": "PS",
     "country_name": "Palestinian Territory"
@@ -78,7 +78,13 @@
     "country_name": "Palestinian Territory"
   },
   {
-    "network": "5.102.116.0/22",
+    "network": "5.102.96.0/21",
+    "continent_code": "AS",
+    "country_code": "PS",
+    "country_name": "Palestinian Territory"
+  },
+  {
+    "network": "5.102.112.0/21",
     "continent_code": "AS",
     "country_code": "PS",
     "country_name": "Palestinian Territory"
@@ -168,12 +174,6 @@
     "country_name": "Palestinian Territory"
   },
   {
-    "network": "37.218.216.0/21",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
     "network": "38.21.160.0/20",
     "continent_code": "AS",
     "country_code": "PS",
@@ -187,6 +187,18 @@
   },
   {
     "network": "38.46.201.0/24",
+    "continent_code": "AS",
+    "country_code": "PS",
+    "country_name": "Palestinian Territory"
+  },
+  {
+    "network": "38.143.8.0/22",
+    "continent_code": "AS",
+    "country_code": "PS",
+    "country_name": "Palestinian Territory"
+  },
+  {
+    "network": "38.247.40.0/22",
     "continent_code": "AS",
     "country_code": "PS",
     "country_name": "Palestinian Territory"
@@ -372,12 +384,6 @@
     "country_name": "Palestinian Territory"
   },
   {
-    "network": "46.229.253.160/28",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
     "network": "46.244.64.0/19",
     "continent_code": "AS",
     "country_code": "PS",
@@ -438,37 +444,7 @@
     "country_name": "Palestinian Territory"
   },
   {
-    "network": "77.91.128.0/21",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "77.91.136.0/22",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "77.91.140.0/23",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "77.91.143.0/24",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "77.91.144.0/20",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "77.91.160.0/19",
+    "network": "77.91.128.0/18",
     "continent_code": "AS",
     "country_code": "PS",
     "country_name": "Palestinian Territory"
@@ -552,6 +528,12 @@
     "country_name": "Palestinian Territory"
   },
   {
+    "network": "82.163.168.0/21",
+    "continent_code": "AS",
+    "country_code": "PS",
+    "country_name": "Palestinian Territory"
+  },
+  {
     "network": "82.163.224.0/22",
     "continent_code": "AS",
     "country_code": "PS",
@@ -565,12 +547,6 @@
   },
   {
     "network": "82.213.0.0/18",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "83.229.61.224/29",
     "continent_code": "AS",
     "country_code": "PS",
     "country_name": "Palestinian Territory"
@@ -1092,12 +1068,6 @@
     "country_name": "Palestinian Territory"
   },
   {
-    "network": "146.185.60.216/29",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
     "network": "147.189.176.0/20",
     "continent_code": "AS",
     "country_code": "PS",
@@ -1572,7 +1542,7 @@
     "country_name": "Palestinian Territory"
   },
   {
-    "network": "188.225.251.0/24",
+    "network": "188.225.248.0/22",
     "continent_code": "AS",
     "country_code": "PS",
     "country_name": "Palestinian Territory"
@@ -1608,7 +1578,7 @@
     "country_name": "Palestinian Territory"
   },
   {
-    "network": "192.116.6.0/23",
+    "network": "192.116.4.0/22",
     "continent_code": "AS",
     "country_code": "PS",
     "country_name": "Palestinian Territory"
@@ -1621,12 +1591,6 @@
   },
   {
     "network": "192.116.12.0/22",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "192.116.16.0/21",
     "continent_code": "AS",
     "country_code": "PS",
     "country_name": "Palestinian Territory"
@@ -2256,67 +2220,13 @@
     "country_name": "Palestinian Territory"
   },
   {
-    "network": "2a12:f004:1000::/36",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
     "network": "2a14:1c5:4000::/37",
     "continent_code": "AS",
     "country_code": "PS",
     "country_name": "Palestinian Territory"
   },
   {
-    "network": "2001:4b28:2700::/40",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "2a04:1d42:2700::/40",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "2a04:1d43:2700::/40",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "2a04:1d44:2700::/40",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "2a04:1d47:2700::/40",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
     "network": "2a07:d887:b500::/40",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "2a09:4c0:be00::/40",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "2a0d:2681:3600::/40",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "2a0d:2681:3900::/40",
     "continent_code": "AS",
     "country_code": "PS",
     "country_name": "Palestinian Territory"
@@ -2329,30 +2239,6 @@
   },
   {
     "network": "2a0f:1cc1:9100::/40",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "2a10:500:e600::/40",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "2a12:f381:2700::/40",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "2a12:f382:2700::/40",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "2a14:2d45:b500::/40",
     "continent_code": "AS",
     "country_code": "PS",
     "country_name": "Palestinian Territory"
@@ -2773,18 +2659,6 @@
   },
   {
     "network": "2a0c:9a46:3b7::/48",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "2a0d:2684:b7::/48",
-    "continent_code": "AS",
-    "country_code": "PS",
-    "country_name": "Palestinian Territory"
-  },
-  {
-    "network": "2a0e:97c0:4bb8::/48",
     "continent_code": "AS",
     "country_code": "PS",
     "country_name": "Palestinian Territory"

@@ -7528,14 +7528,6 @@
     "domain": "fareastone.com.tw"
   },
   {
-    "network": "106.64.3.0/24",
-    "asn": "9674",
-    "country_code": "TW",
-    "name": "FET-TW",
-    "org": "Far EastTone Telecommunication Co., Ltd.",
-    "domain": "fareastone.com.tw"
-  },
-  {
     "network": "106.64.64.0/19",
     "asn": "9674",
     "country_code": "TW",
@@ -17216,6 +17208,14 @@
     "domain": "seed.net.tw"
   },
   {
+    "network": "106.107.0.0/17",
+    "asn": "4780",
+    "country_code": "TW",
+    "name": "SEEDNET",
+    "org": "Digital United Inc.",
+    "domain": "seed.net.tw"
+  },
+  {
     "network": "106.107.170.0/24",
     "asn": "4780",
     "country_code": "TW",
@@ -25656,6 +25656,14 @@
     "domain": "seed.net.tw"
   },
   {
+    "network": "218.211.169.0/24",
+    "asn": "4780",
+    "country_code": "TW",
+    "name": "SEEDNET",
+    "org": "Digital United Inc.",
+    "domain": "seed.net.tw"
+  },
+  {
     "network": "218.211.170.0/24",
     "asn": "4780",
     "country_code": "TW",
@@ -29289,6 +29297,14 @@
   },
   {
     "network": "2001:b400:c200::/43",
+    "asn": "17421",
+    "country_code": "TW",
+    "name": "EMOME-NET",
+    "org": "Mobile Business Group",
+    "domain": "hinet.net"
+  },
+  {
+    "network": "2001:b400:c400::/43",
     "asn": "17421",
     "country_code": "TW",
     "name": "EMOME-NET",
@@ -40952,23 +40968,7 @@
     "domain": "serverfield.com.tw"
   },
   {
-    "network": "2401:f540:1::/48",
-    "asn": "134094",
-    "country_code": "TW",
-    "name": "SERVERFIELD-AS",
-    "org": "SERVERFIELD CO., LTD.",
-    "domain": "serverfield.com.tw"
-  },
-  {
     "network": "2401:f540:3::/48",
-    "asn": "134094",
-    "country_code": "TW",
-    "name": "SERVERFIELD-AS",
-    "org": "SERVERFIELD CO., LTD.",
-    "domain": "serverfield.com.tw"
-  },
-  {
-    "network": "2401:f540:7::/48",
     "asn": "134094",
     "country_code": "TW",
     "name": "SERVERFIELD-AS",
@@ -55120,14 +55120,6 @@
     "domain": "tbc.net.tw"
   },
   {
-    "network": "2405:9200:2100::/44",
-    "asn": "131596",
-    "country_code": "TW",
-    "name": "TBCOM-NET",
-    "org": "TBC",
-    "domain": "tbc.net.tw"
-  },
-  {
     "network": "2405:9200:2100::/48",
     "asn": "131596",
     "country_code": "TW",
@@ -58057,6 +58049,14 @@
   },
   {
     "network": "122.147.6.0/24",
+    "asn": "9919",
+    "country_code": "TW",
+    "name": "NCIC-TW",
+    "org": "New Century InfoComm Tech Co., Ltd.",
+    "domain": "seed.net.tw"
+  },
+  {
+    "network": "122.147.7.0/24",
     "asn": "9919",
     "country_code": "TW",
     "name": "NCIC-TW",
@@ -61033,14 +61033,6 @@
   },
   {
     "network": "218.211.168.0/24",
-    "asn": "9919",
-    "country_code": "TW",
-    "name": "NCIC-TW",
-    "org": "New Century InfoComm Tech Co., Ltd.",
-    "domain": "seed.net.tw"
-  },
-  {
-    "network": "218.211.169.0/24",
     "asn": "9919",
     "country_code": "TW",
     "name": "NCIC-TW",
@@ -72400,22 +72392,6 @@
     "domain": "pni.com.tw"
   },
   {
-    "network": "103.127.216.0/24",
-    "asn": "131642",
-    "country_code": "TW",
-    "name": "PNI-AS-TW",
-    "org": "Pittqiao Network Information Co.,Ltd.",
-    "domain": "pni.com.tw"
-  },
-  {
-    "network": "103.127.217.0/24",
-    "asn": "131642",
-    "country_code": "TW",
-    "name": "PNI-AS-TW",
-    "org": "Pittqiao Network Information Co.,Ltd.",
-    "domain": "pni.com.tw"
-  },
-  {
     "network": "103.127.218.0/23",
     "asn": "131642",
     "country_code": "TW",
@@ -72480,14 +72456,6 @@
     "domain": "pni.com.tw"
   },
   {
-    "network": "103.148.73.0/24",
-    "asn": "131642",
-    "country_code": "TW",
-    "name": "PNI-AS-TW",
-    "org": "Pittqiao Network Information Co.,Ltd.",
-    "domain": "pni.com.tw"
-  },
-  {
     "network": "103.157.42.0/23",
     "asn": "131642",
     "country_code": "TW",
@@ -72513,14 +72481,6 @@
   },
   {
     "network": "103.180.20.0/23",
-    "asn": "131642",
-    "country_code": "TW",
-    "name": "PNI-AS-TW",
-    "org": "Pittqiao Network Information Co.,Ltd.",
-    "domain": "pni.com.tw"
-  },
-  {
-    "network": "103.180.20.0/24",
     "asn": "131642",
     "country_code": "TW",
     "name": "PNI-AS-TW",
@@ -74822,6 +74782,30 @@
     "name": "ChinaTrust-AS-TW",
     "org": "Chinatrust Commercial Bank",
     "domain": "ctbcbank.com"
+  },
+  {
+    "network": "103.127.216.0/24",
+    "asn": "18178",
+    "country_code": "TW",
+    "name": "PITTQIAO-AS-TW",
+    "org": "Pittqiao Network Information Co.,Ltd.",
+    "domain": "pni.com.tw"
+  },
+  {
+    "network": "187.79.246.0/24",
+    "asn": "18178",
+    "country_code": "TW",
+    "name": "PITTQIAO-AS-TW",
+    "org": "Pittqiao Network Information Co.,Ltd.",
+    "domain": "pni.com.tw"
+  },
+  {
+    "network": "202.148.223.0/24",
+    "asn": "18178",
+    "country_code": "TW",
+    "name": "PITTQIAO-AS-TW",
+    "org": "Pittqiao Network Information Co.,Ltd.",
+    "domain": "pni.com.tw"
   },
   {
     "network": "103.127.232.0/22",
@@ -79144,23 +79128,7 @@
     "domain": "cnlink.net"
   },
   {
-    "network": "125.62.227.0/24",
-    "asn": "38797",
-    "country_code": "TW",
-    "name": "CNLINK-TW-AS-AP",
-    "org": "CNLink",
-    "domain": "cnlink.net"
-  },
-  {
     "network": "125.62.228.0/24",
-    "asn": "38797",
-    "country_code": "TW",
-    "name": "CNLINK-TW-AS-AP",
-    "org": "CNLink",
-    "domain": "cnlink.net"
-  },
-  {
-    "network": "125.62.229.0/24",
     "asn": "38797",
     "country_code": "TW",
     "name": "CNLINK-TW-AS-AP",
@@ -81528,22 +81496,6 @@
     "domain": "pni.com.tw"
   },
   {
-    "network": "187.79.246.0/24",
-    "asn": "18178",
-    "country_code": "TW",
-    "name": "PITTQIAO-AS-TW",
-    "org": "Pittqiao Network Information Co.,Ltd.",
-    "domain": "pni.com.tw"
-  },
-  {
-    "network": "202.148.223.0/24",
-    "asn": "18178",
-    "country_code": "TW",
-    "name": "PITTQIAO-AS-TW",
-    "org": "Pittqiao Network Information Co.,Ltd.",
-    "domain": "pni.com.tw"
-  },
-  {
     "network": "187.79.248.0/24",
     "asn": "131678",
     "country_code": "TW",
@@ -82408,6 +82360,14 @@
     "domain": ""
   },
   {
+    "network": "221.128.194.0/24",
+    "asn": "18180",
+    "country_code": "TW",
+    "name": "TWNIC-AS",
+    "org": "Taiwan Network Information Center",
+    "domain": ""
+  },
+  {
     "network": "221.128.195.0/24",
     "asn": "18180",
     "country_code": "TW",
@@ -82510,6 +82470,14 @@
     "name": "AS-SFIREW",
     "org": "Kai-Wen Zheng",
     "domain": "sfirew.com"
+  },
+  {
+    "network": "2001:67c:2be8::/48",
+    "asn": "202881",
+    "country_code": "TW",
+    "name": "MTS-Network",
+    "org": "Wen-Lung Chen",
+    "domain": "mtsn.xyz"
   },
   {
     "network": "2400:3e20:4000::/36",
@@ -83625,46 +83593,6 @@
   },
   {
     "network": "2a12:3fc5::/32",
-    "asn": "215256",
-    "country_code": "TW",
-    "name": "MING-LIN",
-    "org": "Ming-Lin Yu",
-    "domain": "r20.tw"
-  },
-  {
-    "network": "2a12:3fc5::/33",
-    "asn": "215256",
-    "country_code": "TW",
-    "name": "MING-LIN",
-    "org": "Ming-Lin Yu",
-    "domain": "r20.tw"
-  },
-  {
-    "network": "2a12:3fc5::/36",
-    "asn": "215256",
-    "country_code": "TW",
-    "name": "MING-LIN",
-    "org": "Ming-Lin Yu",
-    "domain": "r20.tw"
-  },
-  {
-    "network": "2a12:3fc5:1000::/36",
-    "asn": "215256",
-    "country_code": "TW",
-    "name": "MING-LIN",
-    "org": "Ming-Lin Yu",
-    "domain": "r20.tw"
-  },
-  {
-    "network": "2a12:3fc5:2000::/36",
-    "asn": "215256",
-    "country_code": "TW",
-    "name": "MING-LIN",
-    "org": "Ming-Lin Yu",
-    "domain": "r20.tw"
-  },
-  {
-    "network": "2a12:3fc5:8000::/33",
     "asn": "215256",
     "country_code": "TW",
     "name": "MING-LIN",

@@ -1168,6 +1168,14 @@
     "domain": "vodacom.cd"
   },
   {
+    "network": "169.159.218.0/24",
+    "asn": "37453",
+    "country_code": "CD",
+    "name": "VODACOM-CONGO",
+    "org": "Vodacom Congo",
+    "domain": "vodacom.cd"
+  },
+  {
     "network": "169.159.220.0/24",
     "asn": "37453",
     "country_code": "CD",
@@ -1256,38 +1264,6 @@
     "domain": "scpt.cd"
   },
   {
-    "network": "102.223.176.0/24",
-    "asn": "37677",
-    "country_code": "CD",
-    "name": "SCPT",
-    "org": "Societe Congolaise des Postes et Telecommunications (SCPT)",
-    "domain": "scpt.cd"
-  },
-  {
-    "network": "102.223.177.0/24",
-    "asn": "37677",
-    "country_code": "CD",
-    "name": "SCPT",
-    "org": "Societe Congolaise des Postes et Telecommunications (SCPT)",
-    "domain": "scpt.cd"
-  },
-  {
-    "network": "102.223.178.0/24",
-    "asn": "37677",
-    "country_code": "CD",
-    "name": "SCPT",
-    "org": "Societe Congolaise des Postes et Telecommunications (SCPT)",
-    "domain": "scpt.cd"
-  },
-  {
-    "network": "102.223.179.0/24",
-    "asn": "37677",
-    "country_code": "CD",
-    "name": "SCPT",
-    "org": "Societe Congolaise des Postes et Telecommunications (SCPT)",
-    "domain": "scpt.cd"
-  },
-  {
     "network": "41.189.196.0/24",
     "asn": "37102",
     "country_code": "CD",
@@ -1304,7 +1280,23 @@
     "domain": "fastnet.cd"
   },
   {
+    "network": "41.189.206.0/23",
+    "asn": "37102",
+    "country_code": "CD",
+    "name": "CIELUX-RDC",
+    "org": "CIELUX TELECOM RDC",
+    "domain": "fastnet.cd"
+  },
+  {
     "network": "41.189.206.0/24",
+    "asn": "37102",
+    "country_code": "CD",
+    "name": "CIELUX-RDC",
+    "org": "CIELUX TELECOM RDC",
+    "domain": "fastnet.cd"
+  },
+  {
+    "network": "41.189.208.0/23",
     "asn": "37102",
     "country_code": "CD",
     "name": "CIELUX-RDC",
@@ -1457,6 +1449,14 @@
   },
   {
     "network": "41.222.196.0/24",
+    "asn": "37020",
+    "country_code": "CD",
+    "name": "CELTEL-DRC",
+    "org": "CELTEL DRC",
+    "domain": "zain.com"
+  },
+  {
+    "network": "41.222.197.0/24",
     "asn": "37020",
     "country_code": "CD",
     "name": "CELTEL-DRC",
@@ -2272,22 +2272,6 @@
     "domain": "mitc.cd"
   },
   {
-    "network": "102.64.76.0/24",
-    "asn": "328551",
-    "country_code": "CD",
-    "name": "Baraka-Broadband-AS",
-    "org": "Baraka Broadband Solutions Sarl",
-    "domain": "barakabroadband.org"
-  },
-  {
-    "network": "102.64.77.0/24",
-    "asn": "328551",
-    "country_code": "CD",
-    "name": "Baraka-Broadband-AS",
-    "org": "Baraka Broadband Solutions Sarl",
-    "domain": "barakabroadband.org"
-  },
-  {
     "network": "102.68.152.0/22",
     "asn": "328443",
     "country_code": "CD",
@@ -2734,6 +2718,14 @@
     "name": "Compagnie-Financiere-du-Congo-AS",
     "org": "Compagnie Financiere du Congo S.a.r.l.",
     "domain": "cfc-rdc.com"
+  },
+  {
+    "network": "196.1.137.0/24",
+    "asn": "328928",
+    "country_code": "CD",
+    "name": "CEDESURK",
+    "org": "CEDESURK ASBL",
+    "domain": "cedesurk.org"
   },
   {
     "network": "196.49.68.0/23",

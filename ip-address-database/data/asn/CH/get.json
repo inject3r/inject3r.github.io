@@ -3416,6 +3416,70 @@
     "domain": "cortex-it.ch"
   },
   {
+    "network": "5.226.144.0/21",
+    "asn": "42032",
+    "country_code": "CH",
+    "name": "ASCOMMUNITY",
+    "org": "Sandro Bolliger trading as Bolliger Network Solutions",
+    "domain": "ravana.me"
+  },
+  {
+    "network": "45.14.60.0/22",
+    "asn": "42032",
+    "country_code": "CH",
+    "name": "ASCOMMUNITY",
+    "org": "Sandro Bolliger trading as Bolliger Network Solutions",
+    "domain": "ravana.me"
+  },
+  {
+    "network": "185.86.226.0/23",
+    "asn": "42032",
+    "country_code": "CH",
+    "name": "ASCOMMUNITY",
+    "org": "Sandro Bolliger trading as Bolliger Network Solutions",
+    "domain": "ravana.me"
+  },
+  {
+    "network": "185.86.228.0/23",
+    "asn": "42032",
+    "country_code": "CH",
+    "name": "ASCOMMUNITY",
+    "org": "Sandro Bolliger trading as Bolliger Network Solutions",
+    "domain": "ravana.me"
+  },
+  {
+    "network": "185.119.105.0/24",
+    "asn": "42032",
+    "country_code": "CH",
+    "name": "ASCOMMUNITY",
+    "org": "Sandro Bolliger trading as Bolliger Network Solutions",
+    "domain": "ravana.me"
+  },
+  {
+    "network": "185.119.106.0/24",
+    "asn": "42032",
+    "country_code": "CH",
+    "name": "ASCOMMUNITY",
+    "org": "Sandro Bolliger trading as Bolliger Network Solutions",
+    "domain": "ravana.me"
+  },
+  {
+    "network": "2a0e:b580::/29",
+    "asn": "42032",
+    "country_code": "CH",
+    "name": "ASCOMMUNITY",
+    "org": "Sandro Bolliger trading as Bolliger Network Solutions",
+    "domain": "ravana.me"
+  },
+  {
+    "network": "2a11:f400::/29",
+    "asn": "42032",
+    "country_code": "CH",
+    "name": "ASCOMMUNITY",
+    "org": "Sandro Bolliger trading as Bolliger Network Solutions",
+    "domain": "ravana.me"
+  },
+  {
     "network": "5.253.208.0/22",
     "asn": "211472",
     "country_code": "CH",
@@ -4264,6 +4328,14 @@
     "domain": "as213929.ch"
   },
   {
+    "network": "84.75.77.0/24",
+    "asn": "213929",
+    "country_code": "CH",
+    "name": "UP-NETWORK",
+    "org": "UP-NETWORK Sarl",
+    "domain": "as213929.ch"
+  },
+  {
     "network": "84.75.255.0/24",
     "asn": "213929",
     "country_code": "CH",
@@ -4513,6 +4585,14 @@
   },
   {
     "network": "2a0e:7d43:3000::/36",
+    "asn": "213929",
+    "country_code": "CH",
+    "name": "UP-NETWORK",
+    "org": "UP-NETWORK Sarl",
+    "domain": "as213929.ch"
+  },
+  {
+    "network": "2a0e:7d43:f000::/36",
     "asn": "213929",
     "country_code": "CH",
     "name": "UP-NETWORK",
@@ -7000,30 +7080,6 @@
     "domain": "swiss-iat-institute.org"
   },
   {
-    "network": "31.130.224.0/20",
-    "asn": "56554",
-    "country_code": "CH",
-    "name": "IETF-MEETING",
-    "org": "Internet Society",
-    "domain": "ietf.org"
-  },
-  {
-    "network": "2001:67c:370::/48",
-    "asn": "56554",
-    "country_code": "CH",
-    "name": "IETF-MEETING",
-    "org": "Internet Society",
-    "domain": "ietf.org"
-  },
-  {
-    "network": "2001:67c:1230::/46",
-    "asn": "56554",
-    "country_code": "CH",
-    "name": "IETF-MEETING",
-    "org": "Internet Society",
-    "domain": "ietf.org"
-  },
-  {
     "network": "31.171.144.0/21",
     "asn": "197742",
     "country_code": "CH",
@@ -9270,46 +9326,6 @@
     "name": "OPENFACTORY-AS",
     "org": "Default Gateway GmbH",
     "domain": "defaultgw.ch"
-  },
-  {
-    "network": "45.14.60.0/22",
-    "asn": "42032",
-    "country_code": "CH",
-    "name": "ASCOMMUNITY",
-    "org": "Sandro Bolliger trading as Bolliger Network Solutions",
-    "domain": "ravana.me"
-  },
-  {
-    "network": "185.119.105.0/24",
-    "asn": "42032",
-    "country_code": "CH",
-    "name": "ASCOMMUNITY",
-    "org": "Sandro Bolliger trading as Bolliger Network Solutions",
-    "domain": "ravana.me"
-  },
-  {
-    "network": "185.119.106.0/24",
-    "asn": "42032",
-    "country_code": "CH",
-    "name": "ASCOMMUNITY",
-    "org": "Sandro Bolliger trading as Bolliger Network Solutions",
-    "domain": "ravana.me"
-  },
-  {
-    "network": "2a0e:b580::/29",
-    "asn": "42032",
-    "country_code": "CH",
-    "name": "ASCOMMUNITY",
-    "org": "Sandro Bolliger trading as Bolliger Network Solutions",
-    "domain": "ravana.me"
-  },
-  {
-    "network": "2a11:f400::/29",
-    "asn": "42032",
-    "country_code": "CH",
-    "name": "ASCOMMUNITY",
-    "org": "Sandro Bolliger trading as Bolliger Network Solutions",
-    "domain": "ravana.me"
   },
   {
     "network": "45.14.128.0/24",
@@ -17224,14 +17240,6 @@
     "domain": "proinity.com"
   },
   {
-    "network": "68.70.203.0/24",
-    "asn": "44239",
-    "country_code": "CH",
-    "name": "PROINITY",
-    "org": "proinity GmbH",
-    "domain": "proinity.com"
-  },
-  {
     "network": "68.70.204.0/24",
     "asn": "44239",
     "country_code": "CH",
@@ -17433,14 +17441,6 @@
   },
   {
     "network": "2a0b:4d07:c01::/48",
-    "asn": "44239",
-    "country_code": "CH",
-    "name": "PROINITY",
-    "org": "proinity GmbH",
-    "domain": "proinity.com"
-  },
-  {
-    "network": "2a0b:4d07:d01::/48",
     "asn": "44239",
     "country_code": "CH",
     "name": "PROINITY",
@@ -20001,6 +20001,14 @@
   },
   {
     "network": "79.132.141.0/24",
+    "asn": "51395",
+    "country_code": "CH",
+    "name": "AS-SOFTPLUS",
+    "org": "Datasource AG",
+    "domain": "datasource.ch"
+  },
+  {
+    "network": "84.243.181.0/24",
     "asn": "51395",
     "country_code": "CH",
     "name": "AS-SOFTPLUS",
@@ -22801,6 +22809,14 @@
   },
   {
     "network": "82.206.22.0/23",
+    "asn": "216106",
+    "country_code": "CH",
+    "name": "JUSTFIBERNET",
+    "org": "JustFiberNet GmbH",
+    "domain": "justfibernet.ch"
+  },
+  {
+    "network": "91.202.2.0/24",
     "asn": "216106",
     "country_code": "CH",
     "name": "JUSTFIBERNET",
@@ -30981,7 +30997,7 @@
     "country_code": "CH",
     "name": "ALOPEX",
     "org": "Jonas Meier",
-    "domain": ""
+    "domain": "as57757.net"
   },
   {
     "network": "2001:67c:fe8::/48",
@@ -30989,7 +31005,7 @@
     "country_code": "CH",
     "name": "ALOPEX",
     "org": "Jonas Meier",
-    "domain": ""
+    "domain": "as57757.net"
   },
   {
     "network": "91.213.32.0/24",
@@ -31617,6 +31633,14 @@
   },
   {
     "network": "91.239.52.0/24",
+    "asn": "198808",
+    "country_code": "CH",
+    "name": "SPIDA-AS",
+    "org": "Spital Davos AG",
+    "domain": "spitaldavos.ch"
+  },
+  {
+    "network": "2001:67c:2984::/48",
     "asn": "198808",
     "country_code": "CH",
     "name": "SPIDA-AS",
@@ -38872,6 +38896,22 @@
     "domain": "econis.ch"
   },
   {
+    "network": "185.86.224.0/23",
+    "asn": "218072",
+    "country_code": "CH",
+    "name": "OPENBIT",
+    "org": "OpenBit GmbH",
+    "domain": "openbit.swiss"
+  },
+  {
+    "network": "2a13:5580::/29",
+    "asn": "218072",
+    "country_code": "CH",
+    "name": "OPENBIT",
+    "org": "OpenBit GmbH",
+    "domain": "openbit.swiss"
+  },
+  {
     "network": "185.88.76.0/22",
     "asn": "202691",
     "country_code": "CH",
@@ -44892,7 +44932,7 @@
     "asn": "4410",
     "country_code": "CH",
     "name": "CreditSuisseGroup-AS",
-    "org": "Credit Suisse Group",
+    "org": "UBS Group AG",
     "domain": "credit-suisse.com"
   },
   {
@@ -44900,7 +44940,7 @@
     "asn": "4410",
     "country_code": "CH",
     "name": "CreditSuisseGroup-AS",
-    "org": "Credit Suisse Group",
+    "org": "UBS Group AG",
     "domain": "credit-suisse.com"
   },
   {
@@ -44908,7 +44948,7 @@
     "asn": "4410",
     "country_code": "CH",
     "name": "CreditSuisseGroup-AS",
-    "org": "Credit Suisse Group",
+    "org": "UBS Group AG",
     "domain": "credit-suisse.com"
   },
   {
@@ -44916,7 +44956,7 @@
     "asn": "4410",
     "country_code": "CH",
     "name": "CreditSuisseGroup-AS",
-    "org": "Credit Suisse Group",
+    "org": "UBS Group AG",
     "domain": "credit-suisse.com"
   },
   {
@@ -44924,7 +44964,7 @@
     "asn": "4410",
     "country_code": "CH",
     "name": "CreditSuisseGroup-AS",
-    "org": "Credit Suisse Group",
+    "org": "UBS Group AG",
     "domain": "credit-suisse.com"
   },
   {
@@ -44932,7 +44972,7 @@
     "asn": "4410",
     "country_code": "CH",
     "name": "CreditSuisseGroup-AS",
-    "org": "Credit Suisse Group",
+    "org": "UBS Group AG",
     "domain": "credit-suisse.com"
   },
   {
@@ -45045,22 +45085,6 @@
     "country_code": "CH",
     "name": "UNSPECIFIED",
     "org": "UBS Group AG",
-    "domain": "credit-suisse.com"
-  },
-  {
-    "network": "199.53.185.0/24",
-    "asn": "3087",
-    "country_code": "CH",
-    "name": "CreditSuisseGroup-AS",
-    "org": "Credit Suisse Group",
-    "domain": "credit-suisse.com"
-  },
-  {
-    "network": "199.53.195.0/24",
-    "asn": "3087",
-    "country_code": "CH",
-    "name": "CreditSuisseGroup-AS",
-    "org": "Credit Suisse Group",
     "domain": "credit-suisse.com"
   },
   {
@@ -45976,14 +46000,6 @@
     "domain": "ungleich.ch"
   },
   {
-    "network": "2a0a:e5c1:700::/40",
-    "asn": "207996",
-    "country_code": "CH",
-    "name": "ungleich-place6",
-    "org": "ungleich glarus ag",
-    "domain": "ungleich.ch"
-  },
-  {
     "network": "2a0a:e5c0:74::/48",
     "asn": "209898",
     "country_code": "CH",
@@ -46190,14 +46206,6 @@
     "name": "STOEGE",
     "org": "Daniel Stocker",
     "domain": "stoege.ch"
-  },
-  {
-    "network": "2a0e:97c0:de0::/44",
-    "asn": "217909",
-    "country_code": "CH",
-    "name": "MEDV",
-    "org": "Marco Hajek trading as Managed EDV Hajek",
-    "domain": "managededv.ch"
   },
   {
     "network": "2a0e:b107:980::/48",

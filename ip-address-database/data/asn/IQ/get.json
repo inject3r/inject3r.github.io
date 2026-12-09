@@ -2136,14 +2136,6 @@
     "domain": "supercellnetwork.com"
   },
   {
-    "network": "2a06:a540::/31",
-    "asn": "201749",
-    "country_code": "IQ",
-    "name": "iq-supercell",
-    "org": "SUPER CELL NETWORK FOR INTERNET SERVICES LTD",
-    "domain": "supercellnetwork.com"
-  },
-  {
     "network": "5.181.196.0/24",
     "asn": "215597",
     "country_code": "IQ",
@@ -5048,6 +5040,14 @@
     "domain": "zain.com"
   },
   {
+    "network": "5.252.133.0/24",
+    "asn": "59588",
+    "country_code": "IQ",
+    "name": "ZAINAS-IQ",
+    "org": "Al Atheer Telecommunication-Iraq Co. Ltd. Incorporated in Cayman Islands",
+    "domain": "zain.com"
+  },
+  {
     "network": "5.252.134.0/24",
     "asn": "59588",
     "country_code": "IQ",
@@ -5721,14 +5721,6 @@
   },
   {
     "network": "2a0b:1880:1c::/48",
-    "asn": "59588",
-    "country_code": "IQ",
-    "name": "ZAINAS-IQ",
-    "org": "Al Atheer Telecommunication-Iraq Co. Ltd. Incorporated in Cayman Islands",
-    "domain": "zain.com"
-  },
-  {
-    "network": "2a0b:1880:1d::/48",
     "asn": "59588",
     "country_code": "IQ",
     "name": "ZAINAS-IQ",
@@ -6721,6 +6713,14 @@
   },
   {
     "network": "86.111.150.0/24",
+    "asn": "212330",
+    "country_code": "IQ",
+    "name": "IRAQIXP",
+    "org": "Civilisation Information Technology, communication and internet services Co., LTD",
+    "domain": "civitelecom.com"
+  },
+  {
+    "network": "86.111.151.0/24",
     "asn": "212330",
     "country_code": "IQ",
     "name": "IRAQIXP",
@@ -8257,14 +8257,6 @@
   },
   {
     "network": "37.236.81.0/24",
-    "asn": "203214",
-    "country_code": "IQ",
-    "name": "HulumTele",
-    "org": "Hulum Almustakbal Company for Communication Engineering and Services Ltd",
-    "domain": "hulum.iq"
-  },
-  {
-    "network": "37.236.83.0/24",
     "asn": "203214",
     "country_code": "IQ",
     "name": "HulumTele",
@@ -14120,6 +14112,14 @@
     "domain": "horizonscope.com"
   },
   {
+    "network": "2a0b:1880:1d::/48",
+    "asn": "203217",
+    "country_code": "IQ",
+    "name": "HORIZON-SCOPE-IQ",
+    "org": "Horizon Scope Mobile Telecom WLL",
+    "domain": "horizonscope.com"
+  },
+  {
     "network": "38.3.228.0/23",
     "asn": "211908",
     "country_code": "IQ",
@@ -17040,6 +17040,38 @@
     "domain": "iq.email"
   },
   {
+    "network": "78.41.60.0/24",
+    "asn": "216346",
+    "country_code": "IQ",
+    "name": "INDC",
+    "org": "General Secretariat of the council of Ministers",
+    "domain": "ndtc.gov.iq"
+  },
+  {
+    "network": "109.230.113.0/24",
+    "asn": "216346",
+    "country_code": "IQ",
+    "name": "INDC",
+    "org": "General Secretariat of the council of Ministers",
+    "domain": "ndtc.gov.iq"
+  },
+  {
+    "network": "194.117.63.0/24",
+    "asn": "216346",
+    "country_code": "IQ",
+    "name": "INDC",
+    "org": "General Secretariat of the council of Ministers",
+    "domain": "ndtc.gov.iq"
+  },
+  {
+    "network": "2a13:4e00::/29",
+    "asn": "216346",
+    "country_code": "IQ",
+    "name": "INDC",
+    "org": "General Secretariat of the council of Ministers",
+    "domain": "ndtc.gov.iq"
+  },
+  {
     "network": "78.109.224.0/24",
     "asn": "212525",
     "country_code": "IQ",
@@ -18640,38 +18672,6 @@
     "domain": "sevennet.net"
   },
   {
-    "network": "2a01:58a0:200::/40",
-    "asn": "51018",
-    "country_code": "IQ",
-    "name": "SSAH_AS",
-    "org": "Shabaka Sfn Al-Haditha for General Trading & Information Technology LTD.",
-    "domain": "sevennet.net"
-  },
-  {
-    "network": "109.230.113.0/24",
-    "asn": "216346",
-    "country_code": "IQ",
-    "name": "INDC",
-    "org": "General Secretariat of the council of Ministers",
-    "domain": "ndtc.gov.iq"
-  },
-  {
-    "network": "194.117.63.0/24",
-    "asn": "216346",
-    "country_code": "IQ",
-    "name": "INDC",
-    "org": "General Secretariat of the council of Ministers",
-    "domain": "ndtc.gov.iq"
-  },
-  {
-    "network": "2a13:4e00::/29",
-    "asn": "216346",
-    "country_code": "IQ",
-    "name": "INDC",
-    "org": "General Secretariat of the council of Ministers",
-    "domain": "ndtc.gov.iq"
-  },
-  {
     "network": "131.117.230.0/24",
     "asn": "211970",
     "country_code": "IQ",
@@ -20120,14 +20120,6 @@
     "domain": "know-path.com"
   },
   {
-    "network": "185.120.140.0/24",
-    "asn": "212850",
-    "country_code": "IQ",
-    "name": "omnya",
-    "org": "Omnia Alkher for internet services Limited Liability/Private Company",
-    "domain": "omnya.co"
-  },
-  {
     "network": "185.124.148.0/24",
     "asn": "201089",
     "country_code": "IQ",
@@ -20809,14 +20801,6 @@
   },
   {
     "network": "2a0b:1880::/48",
-    "asn": "212250",
-    "country_code": "IQ",
-    "name": "HORIZON-SCOPE",
-    "org": "Horizon Scope Mobile Telecom WLL",
-    "domain": "horizonscope.com"
-  },
-  {
-    "network": "2a0b:1880:ffff::/48",
     "asn": "212250",
     "country_code": "IQ",
     "name": "HORIZON-SCOPE",

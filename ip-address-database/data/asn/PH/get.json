@@ -6400,6 +6400,14 @@
     "domain": "globe.com.ph"
   },
   {
+    "network": "2001:fd8:4f07::/48",
+    "asn": "4775",
+    "country_code": "PH",
+    "name": "GLOBE-TELECOM-AS",
+    "org": "Globe Telecom (GMCR,INC)",
+    "domain": "globe.com.ph"
+  },
+  {
     "network": "2001:fd8:6000::/48",
     "asn": "4775",
     "country_code": "PH",
@@ -7657,6 +7665,14 @@
   },
   {
     "network": "2001:fd8:f7f0::/44",
+    "asn": "4775",
+    "country_code": "PH",
+    "name": "GLOBE-TELECOM-AS",
+    "org": "Globe Telecom (GMCR,INC)",
+    "domain": "globe.com.ph"
+  },
+  {
+    "network": "2001:fd8:fe00::/40",
     "asn": "4775",
     "country_code": "PH",
     "name": "GLOBE-TELECOM-AS",
@@ -23656,6 +23672,14 @@
     "domain": ""
   },
   {
+    "network": "58.97.156.0/24",
+    "asn": "55547",
+    "country_code": "PH",
+    "name": "WOODSNET-PH",
+    "org": "WoodsDale Ventures INC",
+    "domain": ""
+  },
+  {
     "network": "103.16.120.0/22",
     "asn": "55547",
     "country_code": "PH",
@@ -28408,62 +28432,6 @@
     "domain": "radius.ph"
   },
   {
-    "network": "110.235.128.0/20",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "110.235.128.0/21",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "110.235.128.0/22",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "110.235.132.0/22",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "110.235.136.0/21",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "110.235.136.0/22",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "110.235.140.0/22",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
     "network": "110.235.144.0/20",
     "asn": "55821",
     "country_code": "PH",
@@ -28513,54 +28481,6 @@
   },
   {
     "network": "110.235.156.0/22",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "110.235.160.0/22",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "110.235.164.0/22",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "110.235.168.0/22",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "110.235.176.0/22",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "110.235.180.0/22",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "110.235.188.0/22",
     "asn": "55821",
     "country_code": "PH",
     "name": "RADIUSTELECOMS-AS-AP",
@@ -28664,54 +28584,6 @@
     "domain": "radius.ph"
   },
   {
-    "network": "155.137.96.0/20",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "155.137.96.0/21",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "155.137.96.0/22",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "155.137.100.0/22",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "155.137.104.0/21",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "155.137.104.0/22",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
     "network": "155.137.115.0/24",
     "asn": "55821",
     "country_code": "PH",
@@ -28793,206 +28665,6 @@
   },
   {
     "network": "2400:6a80::/32",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:8000::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:8100::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:8200::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:8300::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:8400::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:8500::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:8600::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:8700::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:8800::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:8900::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:9100::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:9500::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:9800::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:b000::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:c100::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:c200::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:c300::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:c500::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:c600::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:c700::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:c800::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:c900::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:d100::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:d500::/40",
-    "asn": "55821",
-    "country_code": "PH",
-    "name": "RADIUSTELECOMS-AS-AP",
-    "org": "RADIUS TELECOMS, INC.",
-    "domain": "radius.ph"
-  },
-  {
-    "network": "2400:6a80:f000::/40",
     "asn": "55821",
     "country_code": "PH",
     "name": "RADIUSTELECOMS-AS-AP",
@@ -30873,14 +30545,6 @@
   },
   {
     "network": "38.94.199.0/24",
-    "asn": "151354",
-    "country_code": "PH",
-    "name": "MIS-AS-AP",
-    "org": "MCBROAD IT SOLUTIONS",
-    "domain": "mcbroad.com"
-  },
-  {
-    "network": "45.204.155.0/24",
     "asn": "151354",
     "country_code": "PH",
     "name": "MIS-AS-AP",
@@ -39936,6 +39600,30 @@
     "domain": "keithnetinc.com"
   },
   {
+    "network": "64.205.96.0/24",
+    "asn": "153793",
+    "country_code": "PH",
+    "name": "KINGREDNETWORK-AS-AP",
+    "org": "Kingred Network",
+    "domain": "kingrednetworks.com"
+  },
+  {
+    "network": "163.227.101.0/24",
+    "asn": "153793",
+    "country_code": "PH",
+    "name": "KINGREDNETWORK-AS-AP",
+    "org": "Kingred Network",
+    "domain": "kingrednetworks.com"
+  },
+  {
+    "network": "2001:df5:6440::/48",
+    "asn": "153793",
+    "country_code": "PH",
+    "name": "KINGREDNETWORK-AS-AP",
+    "org": "Kingred Network",
+    "domain": "kingrednetworks.com"
+  },
+  {
     "network": "66.198.139.0/24",
     "asn": "24494",
     "country_code": "PH",
@@ -44192,14 +43880,6 @@
     "domain": "atssfiber.ph"
   },
   {
-    "network": "103.121.65.0/24",
-    "asn": "151049",
-    "country_code": "PH",
-    "name": "ATSSFIBER-AS-AP",
-    "org": "ATSS NETWORK AND DATA SOLUTION",
-    "domain": "atssfiber.ph"
-  },
-  {
     "network": "103.122.180.0/24",
     "asn": "138218",
     "country_code": "PH",
@@ -45305,6 +44985,22 @@
   },
   {
     "network": "131.226.116.0/22",
+    "asn": "139831",
+    "country_code": "PH",
+    "name": "DTC-AS-AP",
+    "org": "DITO TELECOMMUNITY CORPORATION",
+    "domain": "dito.ph"
+  },
+  {
+    "network": "131.226.116.0/23",
+    "asn": "139831",
+    "country_code": "PH",
+    "name": "DTC-AS-AP",
+    "org": "DITO TELECOMMUNITY CORPORATION",
+    "domain": "dito.ph"
+  },
+  {
+    "network": "131.226.118.0/23",
     "asn": "139831",
     "country_code": "PH",
     "name": "DTC-AS-AP",
@@ -46486,6 +46182,14 @@
     "name": "UCNI-AS-AP",
     "org": "Unique Cable Network, Inc.",
     "domain": "uniquecable.ph"
+  },
+  {
+    "network": "103.168.152.0/24",
+    "asn": "138989",
+    "country_code": "PH",
+    "name": "PISOPAYCOMINC-AS-AP",
+    "org": "Pisopay.com Inc.",
+    "domain": "pisopay.com.ph"
   },
   {
     "network": "103.169.68.0/23",
@@ -53237,7 +52941,7 @@
     "country_code": "PH",
     "name": "AIRTEKNETWORK-AS-AP",
     "org": "Airtek Network Solutions Corp",
-    "domain": ""
+    "domain": "airteknetwork.com"
   },
   {
     "network": "160.236.241.0/24",
@@ -53245,7 +52949,7 @@
     "country_code": "PH",
     "name": "AIRTEKNETWORK-AS-AP",
     "org": "Airtek Network Solutions Corp",
-    "domain": ""
+    "domain": "airteknetwork.com"
   },
   {
     "network": "2402:6ca0::/32",
@@ -53253,7 +52957,7 @@
     "country_code": "PH",
     "name": "AIRTEKNETWORK-AS-AP",
     "org": "Airtek Network Solutions Corp",
-    "domain": ""
+    "domain": "airteknetwork.com"
   },
   {
     "network": "160.250.6.0/23",
