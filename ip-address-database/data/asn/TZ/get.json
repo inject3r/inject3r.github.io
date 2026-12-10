@@ -3312,6 +3312,14 @@
     "domain": "airtel.com"
   },
   {
+    "network": "102.212.82.0/24",
+    "asn": "37133",
+    "country_code": "TZ",
+    "name": "airtel-tz-as",
+    "org": "Airtel Tanzania",
+    "domain": "airtel.com"
+  },
+  {
     "network": "102.212.83.0/24",
     "asn": "37133",
     "country_code": "TZ",
@@ -4248,6 +4256,14 @@
     "domain": "udsm.ac.tz"
   },
   {
+    "network": "2c0f:f538::/32",
+    "asn": "22354",
+    "country_code": "TZ",
+    "name": "UNIV-DAR",
+    "org": "University of Dar es Salaam",
+    "domain": "udsm.ac.tz"
+  },
+  {
     "network": "41.93.0.0/17",
     "asn": "37182",
     "country_code": "TZ",
@@ -4273,6 +4289,22 @@
   },
   {
     "network": "41.93.28.0/24",
+    "asn": "37182",
+    "country_code": "TZ",
+    "name": "TERNET",
+    "org": "Tanzania Education And Research Network",
+    "domain": "ternet.or.tz"
+  },
+  {
+    "network": "41.93.30.0/24",
+    "asn": "37182",
+    "country_code": "TZ",
+    "name": "TERNET",
+    "org": "Tanzania Education And Research Network",
+    "domain": "ternet.or.tz"
+  },
+  {
+    "network": "41.93.31.0/24",
     "asn": "37182",
     "country_code": "TZ",
     "name": "TERNET",
@@ -4448,14 +4480,6 @@
     "domain": "ternet.or.tz"
   },
   {
-    "network": "41.93.64.0/24",
-    "asn": "37182",
-    "country_code": "TZ",
-    "name": "TERNET",
-    "org": "Tanzania Education And Research Network",
-    "domain": "ternet.or.tz"
-  },
-  {
     "network": "41.93.65.0/24",
     "asn": "37182",
     "country_code": "TZ",
@@ -4585,6 +4609,14 @@
   },
   {
     "network": "41.93.81.0/24",
+    "asn": "37182",
+    "country_code": "TZ",
+    "name": "TERNET",
+    "org": "Tanzania Education And Research Network",
+    "domain": "ternet.or.tz"
+  },
+  {
+    "network": "41.93.85.0/24",
     "asn": "37182",
     "country_code": "TZ",
     "name": "TERNET",
@@ -7432,70 +7464,6 @@
     "domain": "skttanzania.co.tz"
   },
   {
-    "network": "102.205.42.0/24",
-    "asn": "328805",
-    "country_code": "TZ",
-    "name": "ZAPTECH-AS",
-    "org": "ZAPTECH LIMITED",
-    "domain": "zaptech.co.tz"
-  },
-  {
-    "network": "102.220.184.0/22",
-    "asn": "328805",
-    "country_code": "TZ",
-    "name": "ZAPTECH-AS",
-    "org": "ZAPTECH LIMITED",
-    "domain": "zaptech.co.tz"
-  },
-  {
-    "network": "102.220.184.0/23",
-    "asn": "328805",
-    "country_code": "TZ",
-    "name": "ZAPTECH-AS",
-    "org": "ZAPTECH LIMITED",
-    "domain": "zaptech.co.tz"
-  },
-  {
-    "network": "102.220.184.0/24",
-    "asn": "328805",
-    "country_code": "TZ",
-    "name": "ZAPTECH-AS",
-    "org": "ZAPTECH LIMITED",
-    "domain": "zaptech.co.tz"
-  },
-  {
-    "network": "102.220.185.0/24",
-    "asn": "328805",
-    "country_code": "TZ",
-    "name": "ZAPTECH-AS",
-    "org": "ZAPTECH LIMITED",
-    "domain": "zaptech.co.tz"
-  },
-  {
-    "network": "102.220.186.0/23",
-    "asn": "328805",
-    "country_code": "TZ",
-    "name": "ZAPTECH-AS",
-    "org": "ZAPTECH LIMITED",
-    "domain": "zaptech.co.tz"
-  },
-  {
-    "network": "102.220.186.0/24",
-    "asn": "328805",
-    "country_code": "TZ",
-    "name": "ZAPTECH-AS",
-    "org": "ZAPTECH LIMITED",
-    "domain": "zaptech.co.tz"
-  },
-  {
-    "network": "102.220.187.0/24",
-    "asn": "328805",
-    "country_code": "TZ",
-    "name": "ZAPTECH-AS",
-    "org": "ZAPTECH LIMITED",
-    "domain": "zaptech.co.tz"
-  },
-  {
     "network": "102.205.62.0/24",
     "asn": "329595",
     "country_code": "TZ",
@@ -7822,14 +7790,6 @@
     "name": "GEEZNET-TECHNOLOGIES",
     "org": "GEEZNET TECHNOLOGIES LIMITED",
     "domain": "geeznet.co.tz"
-  },
-  {
-    "network": "102.212.82.0/24",
-    "asn": "329251",
-    "country_code": "TZ",
-    "name": "NATIONAL-BANK-OF-COMMERCE-LIMITED",
-    "org": "NATIONAL BANK OF COMMERCE LIMITED",
-    "domain": "nbc.co.tz"
   },
   {
     "network": "102.213.16.0/23",
@@ -8190,6 +8150,62 @@
     "name": "KCBL-AS",
     "org": "Kenya Commercial Bank (Tanzania) Limited",
     "domain": "kcbbankgroup.com"
+  },
+  {
+    "network": "102.220.184.0/22",
+    "asn": "328805",
+    "country_code": "TZ",
+    "name": "ZAPTECH-AS",
+    "org": "ZAPTECH LIMITED",
+    "domain": "zaptech.co.tz"
+  },
+  {
+    "network": "102.220.184.0/23",
+    "asn": "328805",
+    "country_code": "TZ",
+    "name": "ZAPTECH-AS",
+    "org": "ZAPTECH LIMITED",
+    "domain": "zaptech.co.tz"
+  },
+  {
+    "network": "102.220.184.0/24",
+    "asn": "328805",
+    "country_code": "TZ",
+    "name": "ZAPTECH-AS",
+    "org": "ZAPTECH LIMITED",
+    "domain": "zaptech.co.tz"
+  },
+  {
+    "network": "102.220.185.0/24",
+    "asn": "328805",
+    "country_code": "TZ",
+    "name": "ZAPTECH-AS",
+    "org": "ZAPTECH LIMITED",
+    "domain": "zaptech.co.tz"
+  },
+  {
+    "network": "102.220.186.0/23",
+    "asn": "328805",
+    "country_code": "TZ",
+    "name": "ZAPTECH-AS",
+    "org": "ZAPTECH LIMITED",
+    "domain": "zaptech.co.tz"
+  },
+  {
+    "network": "102.220.186.0/24",
+    "asn": "328805",
+    "country_code": "TZ",
+    "name": "ZAPTECH-AS",
+    "org": "ZAPTECH LIMITED",
+    "domain": "zaptech.co.tz"
+  },
+  {
+    "network": "102.220.187.0/24",
+    "asn": "328805",
+    "country_code": "TZ",
+    "name": "ZAPTECH-AS",
+    "org": "ZAPTECH LIMITED",
+    "domain": "zaptech.co.tz"
   },
   {
     "network": "102.221.117.0/24",

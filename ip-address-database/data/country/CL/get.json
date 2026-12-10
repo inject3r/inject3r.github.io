@@ -1242,7 +1242,25 @@
     "country_name": "Chile"
   },
   {
-    "network": "38.250.124.0/22",
+    "network": "38.250.124.0/24",
+    "continent_code": "SA",
+    "country_code": "CL",
+    "country_name": "Chile"
+  },
+  {
+    "network": "38.250.125.0/25",
+    "continent_code": "SA",
+    "country_code": "CL",
+    "country_name": "Chile"
+  },
+  {
+    "network": "38.250.125.128/26",
+    "continent_code": "SA",
+    "country_code": "CL",
+    "country_name": "Chile"
+  },
+  {
+    "network": "38.250.126.0/23",
     "continent_code": "SA",
     "country_code": "CL",
     "country_name": "Chile"
@@ -4153,18 +4171,6 @@
   },
   {
     "network": "104.28.63.206/32",
-    "continent_code": "SA",
-    "country_code": "CL",
-    "country_name": "Chile"
-  },
-  {
-    "network": "104.28.63.238/31",
-    "continent_code": "SA",
-    "country_code": "CL",
-    "country_name": "Chile"
-  },
-  {
-    "network": "104.28.63.240/28",
     "continent_code": "SA",
     "country_code": "CL",
     "country_name": "Chile"
@@ -7092,6 +7098,12 @@
     "country_name": "Chile"
   },
   {
+    "network": "159.234.210.128/25",
+    "continent_code": "SA",
+    "country_code": "CL",
+    "country_name": "Chile"
+  },
+  {
     "network": "159.254.221.0/24",
     "continent_code": "SA",
     "country_code": "CL",
@@ -8388,7 +8400,7 @@
     "country_name": "Chile"
   },
   {
-    "network": "172.226.126.0/26",
+    "network": "172.226.126.0/24",
     "continent_code": "SA",
     "country_code": "CL",
     "country_name": "Chile"
