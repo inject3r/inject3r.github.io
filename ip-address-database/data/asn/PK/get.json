@@ -4128,6 +4128,14 @@
     "domain": "cyber.net.pk"
   },
   {
+    "network": "153.117.96.0/24",
+    "asn": "9541",
+    "country_code": "PK",
+    "name": "CYBERNET-AP",
+    "org": "Cyber Internet Services (Private) Limited",
+    "domain": "cyber.net.pk"
+  },
+  {
     "network": "153.117.99.0/24",
     "asn": "9541",
     "country_code": "PK",
@@ -7673,6 +7681,22 @@
   },
   {
     "network": "14.192.135.0/24",
+    "asn": "150671",
+    "country_code": "PK",
+    "name": "MTCL-AS-AP",
+    "org": "MANSOORAH TELECOMMUNICATIONS",
+    "domain": "mtcl.com.pk"
+  },
+  {
+    "network": "43.247.121.0/24",
+    "asn": "150671",
+    "country_code": "PK",
+    "name": "MTCL-AS-AP",
+    "org": "MANSOORAH TELECOMMUNICATIONS",
+    "domain": "mtcl.com.pk"
+  },
+  {
+    "network": "43.247.122.0/24",
     "asn": "150671",
     "country_code": "PK",
     "name": "MTCL-AS-AP",
@@ -26320,22 +26344,6 @@
     "domain": "ptcl.net"
   },
   {
-    "network": "203.135.62.0/24",
-    "asn": "17557",
-    "country_code": "PK",
-    "name": "PKTELECOM-AS-PK",
-    "org": "Pakistan Telecommuication company limited",
-    "domain": "ptcl.net"
-  },
-  {
-    "network": "203.135.63.0/24",
-    "asn": "17557",
-    "country_code": "PK",
-    "name": "PKTELECOM-AS-PK",
-    "org": "Pakistan Telecommuication company limited",
-    "domain": "ptcl.net"
-  },
-  {
     "network": "221.120.193.0/24",
     "asn": "17557",
     "country_code": "PK",
@@ -27753,6 +27761,14 @@
   },
   {
     "network": "203.212.28.0/24",
+    "asn": "136525",
+    "country_code": "PK",
+    "name": "WANCOMPVTLTD-AS-AP",
+    "org": "Wancom (Pvt) Ltd.",
+    "domain": "wancom.net.pk"
+  },
+  {
+    "network": "203.212.29.0/24",
     "asn": "136525",
     "country_code": "PK",
     "name": "WANCOMPVTLTD-AS-AP",
@@ -42728,15 +42744,7 @@
     "domain": "hec.gov.pk"
   },
   {
-    "network": "2400:fc00:8c20::/44",
-    "asn": "45773",
-    "country_code": "PK",
-    "name": "HECPERN-AS-PK",
-    "org": "HEC",
-    "domain": "hec.gov.pk"
-  },
-  {
-    "network": "2400:fc00:8c30::/44",
+    "network": "2400:fc00:8ce0::/44",
     "asn": "45773",
     "country_code": "PK",
     "name": "HECPERN-AS-PK",
@@ -51224,7 +51232,143 @@
     "domain": "nova.net.pk"
   },
   {
-    "network": "2404:c040::/32",
+    "network": "2404:c040::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:15::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:61::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:62::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:69::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:1000::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:3000::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:3100::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:3200::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:3300::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:3400::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:4000::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:5000::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:5001::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:5002::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:5010::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:5011::/48",
+    "asn": "136174",
+    "country_code": "PK",
+    "name": "TPCPL-AS-AP",
+    "org": "The Professional Communications Pvt Ltd",
+    "domain": "nova.net.pk"
+  },
+  {
+    "network": "2404:c040:5012::/48",
     "asn": "136174",
     "country_code": "PK",
     "name": "TPCPL-AS-AP",
@@ -56824,14 +56968,6 @@
     "domain": "npisp.pk"
   },
   {
-    "network": "2402:3b60:2380::/48",
-    "asn": "138926",
-    "country_code": "PK",
-    "name": "NICPL-AS-AP",
-    "org": "Netpoint IT & Communications Pvt. Ltd",
-    "domain": "npisp.pk"
-  },
-  {
     "network": "2402:41a0::/48",
     "asn": "138926",
     "country_code": "PK",
@@ -57257,6 +57393,14 @@
   },
   {
     "network": "103.121.25.0/24",
+    "asn": "141395",
+    "country_code": "PK",
+    "name": "NETELASTIC-AS-AP",
+    "org": "NETELASTIC TECHNOLOGIES PRIVATE LIMITED",
+    "domain": "netelastic.com.pk"
+  },
+  {
+    "network": "103.232.143.0/24",
     "asn": "141395",
     "country_code": "PK",
     "name": "NETELASTIC-AS-AP",
@@ -58969,14 +59113,6 @@
   },
   {
     "network": "103.140.216.0/24",
-    "asn": "139292",
-    "country_code": "PK",
-    "name": "JUBILEE-AS-AP",
-    "org": "Jubilee Life Insurance",
-    "domain": "jubileelife.com"
-  },
-  {
-    "network": "103.140.217.0/24",
     "asn": "139292",
     "country_code": "PK",
     "name": "JUBILEE-AS-AP",
@@ -61064,14 +61200,6 @@
     "domain": "xtreme.net.pk"
   },
   {
-    "network": "103.199.140.0/24",
-    "asn": "151333",
-    "country_code": "PK",
-    "name": "ASCONTEL-AS-AP",
-    "org": "ASCON TEL (PRIVATE) LIMITED",
-    "domain": "ascontel.net"
-  },
-  {
     "network": "103.199.141.0/24",
     "asn": "151333",
     "country_code": "PK",
@@ -61088,23 +61216,7 @@
     "domain": "ascontel.net"
   },
   {
-    "network": "163.52.245.0/24",
-    "asn": "151333",
-    "country_code": "PK",
-    "name": "ASCONTEL-AS-AP",
-    "org": "ASCON TEL (PRIVATE) LIMITED",
-    "domain": "ascontel.net"
-  },
-  {
     "network": "2001:df2:70c0::/48",
-    "asn": "151333",
-    "country_code": "PK",
-    "name": "ASCONTEL-AS-AP",
-    "org": "ASCON TEL (PRIVATE) LIMITED",
-    "domain": "ascontel.net"
-  },
-  {
-    "network": "2001:df2:70c1::/48",
     "asn": "151333",
     "country_code": "PK",
     "name": "ASCONTEL-AS-AP",

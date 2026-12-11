@@ -1980,6 +1980,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "13.141.60.176/29",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "13.144.32.0/19",
     "continent_code": "AS",
     "country_code": "SG",
@@ -6156,12 +6162,6 @@
     "country_name": "Singapore"
   },
   {
-    "network": "38.74.16.0/22",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
     "network": "38.75.225.120/29",
     "continent_code": "AS",
     "country_code": "SG",
@@ -6421,6 +6421,12 @@
   },
   {
     "network": "38.240.32.0/19",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "38.244.229.0/24",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -10698,7 +10704,7 @@
     "country_name": "Singapore"
   },
   {
-    "network": "45.127.135.0/24",
+    "network": "45.127.135.64/26",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -11023,18 +11029,6 @@
   },
   {
     "network": "45.192.128.0/24",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "45.194.16.0/22",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "45.194.22.0/24",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -14298,6 +14292,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "63.220.207.200/31",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "63.220.207.208/30",
     "continent_code": "AS",
     "country_code": "SG",
@@ -14491,6 +14491,12 @@
   },
   {
     "network": "63.243.180.0/24",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "63.243.216.220/31",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -17245,6 +17251,12 @@
   },
   {
     "network": "68.166.191.0/24",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "68.178.162.0/24",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -21714,43 +21726,7 @@
     "country_name": "Singapore"
   },
   {
-    "network": "96.45.38.128/27",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "96.45.38.160/28",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "96.45.38.176/30",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "96.45.38.180/32",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "96.45.38.182/31",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "96.45.38.184/29",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "96.45.38.192/26",
+    "network": "96.45.38.128/25",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -23491,6 +23467,12 @@
   },
   {
     "network": "103.54.152.0/22",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "103.55.4.0/24",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -29964,6 +29946,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "104.30.184.33/32",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "104.36.48.0/24",
     "continent_code": "AS",
     "country_code": "SG",
@@ -32058,7 +32046,19 @@
     "country_name": "Singapore"
   },
   {
-    "network": "116.0.74.2/31",
+    "network": "116.0.74.6/31",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "116.0.74.8/30",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "116.0.74.12/31",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -37554,7 +37554,49 @@
     "country_name": "Singapore"
   },
   {
-    "network": "146.19.14.0/24",
+    "network": "146.19.14.0/29",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "146.19.14.8/31",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "146.19.14.11/32",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "146.19.14.12/30",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "146.19.14.16/28",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "146.19.14.32/27",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "146.19.14.64/26",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "146.19.14.128/25",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -41148,12 +41190,6 @@
     "country_name": "Singapore"
   },
   {
-    "network": "154.86.157.0/24",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
     "network": "154.90.56.0/22",
     "continent_code": "AS",
     "country_code": "SG",
@@ -41256,13 +41292,7 @@
     "country_name": "Singapore"
   },
   {
-    "network": "154.196.132.0/24",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "154.196.134.0/23",
+    "network": "154.196.132.0/22",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -41286,19 +41316,7 @@
     "country_name": "Singapore"
   },
   {
-    "network": "154.196.160.0/24",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "154.196.162.0/24",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "154.196.164.0/22",
+    "network": "154.196.160.0/21",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -41316,25 +41334,7 @@
     "country_name": "Singapore"
   },
   {
-    "network": "154.196.177.0/24",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "154.196.178.0/23",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "154.196.180.0/23",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "154.196.183.0/24",
+    "network": "154.196.176.0/21",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -41364,55 +41364,19 @@
     "country_name": "Singapore"
   },
   {
-    "network": "154.196.224.0/21",
+    "network": "154.196.224.0/20",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
   },
   {
-    "network": "154.196.232.0/22",
+    "network": "154.196.240.0/21",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
   },
   {
-    "network": "154.196.236.0/23",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "154.196.238.0/24",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "154.196.240.0/22",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "154.196.245.0/24",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "154.196.246.0/23",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "154.196.252.0/23",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "154.196.255.0/24",
+    "network": "154.196.252.0/22",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -49074,7 +49038,19 @@
     "country_name": "Singapore"
   },
   {
-    "network": "180.87.4.32/31",
+    "network": "180.87.4.32/29",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "180.87.4.40/30",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "180.87.4.44/31",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -49176,7 +49152,25 @@
     "country_name": "Singapore"
   },
   {
-    "network": "180.87.33.32/27",
+    "network": "180.87.33.32/28",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "180.87.33.48/30",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "180.87.33.54/31",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "180.87.33.56/29",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -49314,12 +49308,6 @@
     "country_name": "Singapore"
   },
   {
-    "network": "180.87.61.24/31",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
     "network": "180.87.61.34/31",
     "continent_code": "AS",
     "country_code": "SG",
@@ -49440,55 +49428,7 @@
     "country_name": "Singapore"
   },
   {
-    "network": "180.87.84.0/24",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "180.87.85.0/27",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "180.87.85.34/31",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "180.87.85.36/30",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "180.87.85.40/29",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "180.87.85.48/28",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "180.87.85.64/26",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "180.87.85.128/25",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "180.87.86.0/23",
+    "network": "180.87.84.0/22",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -49590,13 +49530,31 @@
     "country_name": "Singapore"
   },
   {
-    "network": "180.87.103.192/28",
+    "network": "180.87.103.192/29",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
   },
   {
-    "network": "180.87.103.208/29",
+    "network": "180.87.103.200/30",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "180.87.103.204/31",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "180.87.103.210/31",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "180.87.103.212/30",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -49620,43 +49578,7 @@
     "country_name": "Singapore"
   },
   {
-    "network": "180.87.104.0/25",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "180.87.104.128/28",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "180.87.104.144/30",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "180.87.104.150/31",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "180.87.104.152/29",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "180.87.104.160/27",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "180.87.104.192/26",
+    "network": "180.87.104.0/24",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -49914,6 +49836,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "180.87.146.206/31",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "180.87.147.0/27",
     "continent_code": "AS",
     "country_code": "SG",
@@ -49944,7 +49872,7 @@
     "country_name": "Singapore"
   },
   {
-    "network": "180.87.151.48/29",
+    "network": "180.87.151.52/31",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -49980,19 +49908,7 @@
     "country_name": "Singapore"
   },
   {
-    "network": "180.87.154.28/31",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
     "network": "180.87.156.92/31",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "180.87.156.134/31",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -50514,12 +50430,6 @@
     "country_name": "Singapore"
   },
   {
-    "network": "182.255.34.0/24",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
     "network": "182.255.36.0/22",
     "continent_code": "AS",
     "country_code": "SG",
@@ -51012,6 +50922,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "185.127.95.0/24",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "185.128.24.0/24",
     "continent_code": "AS",
     "country_code": "SG",
@@ -51288,7 +51204,7 @@
     "country_name": "Singapore"
   },
   {
-    "network": "185.207.166.124/30",
+    "network": "185.207.166.112/28",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -53118,7 +53034,7 @@
     "country_name": "Singapore"
   },
   {
-    "network": "194.76.113.0/24",
+    "network": "194.76.113.64/26",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -67303,6 +67219,12 @@
   },
   {
     "network": "2406:17c0:1000::/36",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2406:4fc0:4000::/36",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -351534,6 +351456,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2600:70ff:a81b::/48",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2600:70ff:a95f::/48",
     "continent_code": "AS",
     "country_code": "SG",
@@ -351817,6 +351745,12 @@
   },
   {
     "network": "2602:803:c006::/48",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2602:803:c00e::/48",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -353970,6 +353904,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2a0c:9a40:e0e8::/48",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2a0c:9a46:3c6::/48",
     "continent_code": "AS",
     "country_code": "SG",
@@ -354343,6 +354283,12 @@
   },
   {
     "network": "2a10:2f00:161::/48",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2a10:9007:118::/48",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -361386,6 +361332,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2001:470:19:76c::/64",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2001:470:19:7f0::/64",
     "continent_code": "AS",
     "country_code": "SG",
@@ -364296,12 +364248,6 @@
     "country_name": "Singapore"
   },
   {
-    "network": "2405:2000:2a00:10::/64",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
     "network": "2405:2000:2a00:20::/64",
     "continent_code": "AS",
     "country_code": "SG",
@@ -366450,6 +366396,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2a09:bac0:1000:1d2b::/64",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2a09:bac0:1000:200d::/64",
     "continent_code": "AS",
     "country_code": "SG",
@@ -367116,6 +367068,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:8000::/65",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:8000::/65",
     "continent_code": "AS",
     "country_code": "SG",
@@ -367141,6 +367099,12 @@
   },
   {
     "network": "2403:300:0:8210:4000::/66",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10:4000::/66",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -367176,6 +367140,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:2000::/67",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:2000::/67",
     "continent_code": "AS",
     "country_code": "SG",
@@ -367201,6 +367171,12 @@
   },
   {
     "network": "2403:300:0:8210:1000::/68",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10:1000::/68",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -367236,6 +367212,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:800::/69",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:800::/69",
     "continent_code": "AS",
     "country_code": "SG",
@@ -367261,6 +367243,12 @@
   },
   {
     "network": "2403:300:0:8210:400::/70",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10:400::/70",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -367296,6 +367284,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:200::/71",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:200::/71",
     "continent_code": "AS",
     "country_code": "SG",
@@ -367321,6 +367315,12 @@
   },
   {
     "network": "2403:300:0:8210:100::/72",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10:100::/72",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -367356,6 +367356,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:80::/73",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:80::/73",
     "continent_code": "AS",
     "country_code": "SG",
@@ -367381,6 +367387,12 @@
   },
   {
     "network": "2403:300:0:8210:40::/74",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10:40::/74",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -367416,6 +367428,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:20::/75",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:20::/75",
     "continent_code": "AS",
     "country_code": "SG",
@@ -367441,6 +367459,12 @@
   },
   {
     "network": "2403:300:0:8210:10::/76",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10:10::/76",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -367476,6 +367500,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:8::/77",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:8::/77",
     "continent_code": "AS",
     "country_code": "SG",
@@ -367506,6 +367536,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:4::/78",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:4::/78",
     "continent_code": "AS",
     "country_code": "SG",
@@ -367531,6 +367567,12 @@
   },
   {
     "network": "2403:300:0:8210:2::/79",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10:2::/79",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -367572,6 +367614,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:1::/80",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:1::/80",
     "continent_code": "AS",
     "country_code": "SG",
@@ -367597,6 +367645,12 @@
   },
   {
     "network": "2403:300:0:8210:0:8000::/81",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10:0:8000::/81",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -367632,6 +367686,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:0:4000::/82",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:0:4000::/82",
     "continent_code": "AS",
     "country_code": "SG",
@@ -367657,6 +367717,12 @@
   },
   {
     "network": "2403:300:0:8210:0:2000::/83",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10:0:2000::/83",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -367692,6 +367758,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:0:1000::/84",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:0:1000::/84",
     "continent_code": "AS",
     "country_code": "SG",
@@ -367717,6 +367789,12 @@
   },
   {
     "network": "2403:300:0:8210:0:800::/85",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10:0:800::/85",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -367752,6 +367830,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:0:400::/86",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:0:400::/86",
     "continent_code": "AS",
     "country_code": "SG",
@@ -367777,6 +367861,12 @@
   },
   {
     "network": "2403:300:0:8210:0:200::/87",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10:0:200::/87",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -367812,6 +367902,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:0:100::/88",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:0:100::/88",
     "continent_code": "AS",
     "country_code": "SG",
@@ -367837,6 +367933,12 @@
   },
   {
     "network": "2403:300:0:8210:0:80::/89",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10:0:80::/89",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -367872,6 +367974,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:0:40::/90",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:0:40::/90",
     "continent_code": "AS",
     "country_code": "SG",
@@ -367897,6 +368005,12 @@
   },
   {
     "network": "2403:300:0:8210:0:20::/91",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10:0:20::/91",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -367932,6 +368046,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:0:10::/92",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:0:10::/92",
     "continent_code": "AS",
     "country_code": "SG",
@@ -367957,6 +368077,12 @@
   },
   {
     "network": "2403:300:0:8210:0:8::/93",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10:0:8::/93",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -367992,6 +368118,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:0:4::/94",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:0:4::/94",
     "continent_code": "AS",
     "country_code": "SG",
@@ -368017,6 +368149,12 @@
   },
   {
     "network": "2403:300:0:8210:0:2::/95",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10:0:2::/95",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -368052,6 +368190,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10:0:1::/96",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400:0:1::/96",
     "continent_code": "AS",
     "country_code": "SG",
@@ -368077,6 +368221,12 @@
   },
   {
     "network": "2403:300:0:8210::8000:0/97",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10::8000:0/97",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -368112,6 +368262,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10::4000:0/98",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400::4000:0/98",
     "continent_code": "AS",
     "country_code": "SG",
@@ -368137,6 +368293,12 @@
   },
   {
     "network": "2403:300:0:8210::2000:0/99",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10::2000:0/99",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -368172,6 +368334,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10::1000:0/100",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400::1000:0/100",
     "continent_code": "AS",
     "country_code": "SG",
@@ -368197,6 +368365,12 @@
   },
   {
     "network": "2403:300:0:8210::800:0/101",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10::800:0/101",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -368232,6 +368406,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10::400:0/102",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400::400:0/102",
     "continent_code": "AS",
     "country_code": "SG",
@@ -368257,6 +368437,12 @@
   },
   {
     "network": "2403:300:0:8210::200:0/103",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10::200:0/103",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -368292,6 +368478,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10::100:0/104",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400::100:0/104",
     "continent_code": "AS",
     "country_code": "SG",
@@ -368317,6 +368509,12 @@
   },
   {
     "network": "2403:300:0:8210::80:0/105",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10::80:0/105",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -368352,6 +368550,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10::40:0/106",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400::40:0/106",
     "continent_code": "AS",
     "country_code": "SG",
@@ -368377,6 +368581,12 @@
   },
   {
     "network": "2403:300:0:8210::20:0/107",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10::20:0/107",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -368412,6 +368622,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10::10:0/108",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400::10:0/108",
     "continent_code": "AS",
     "country_code": "SG",
@@ -368437,6 +368653,12 @@
   },
   {
     "network": "2403:300:0:8210::8:0/109",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10::8:0/109",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -368503,6 +368725,12 @@
   },
   {
     "network": "2403:300:0:8210::4:0/110",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10::4:0/110",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -368689,6 +368917,12 @@
   },
   {
     "network": "2403:300:0:8210::2:0/111",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10::2:0/111",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -369294,6 +369528,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10::1:0/112",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400::5:0/112",
     "continent_code": "AS",
     "country_code": "SG",
@@ -369396,6 +369636,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10::8000/113",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400::4:8000/113",
     "continent_code": "AS",
     "country_code": "SG",
@@ -369421,6 +369667,12 @@
   },
   {
     "network": "2403:300:0:8210::4000/114",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10::4000/114",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -369456,6 +369708,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10::2000/115",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400::4:2000/115",
     "continent_code": "AS",
     "country_code": "SG",
@@ -369481,6 +369739,12 @@
   },
   {
     "network": "2403:300:0:8210::1000/116",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10::1000/116",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -369516,6 +369780,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10::800/117",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400::4:800/117",
     "continent_code": "AS",
     "country_code": "SG",
@@ -369546,6 +369816,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10::400/118",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400::4:400/118",
     "continent_code": "AS",
     "country_code": "SG",
@@ -369571,6 +369847,12 @@
   },
   {
     "network": "2403:300:0:8210::200/119",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2405:2000:2a00:10::200/119",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -369612,6 +369894,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2405:2000:2a00:10::100/120",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2405:2000:fff0:400::4:100/120",
     "continent_code": "AS",
     "country_code": "SG",
@@ -369625,6 +369913,12 @@
   },
   {
     "network": "2409:2000:900::100/120",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
+    "network": "2a01:3e0:3900::/120",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -369792,6 +370086,12 @@
     "country_name": "Singapore"
   },
   {
+    "network": "2400:8800:f100::630/125",
+    "continent_code": "AS",
+    "country_code": "SG",
+    "country_name": "Singapore"
+  },
+  {
     "network": "2402:4480:2:2::140:38/125",
     "continent_code": "AS",
     "country_code": "SG",
@@ -369871,12 +370171,6 @@
   },
   {
     "network": "2402:4480:3::40/125",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "2405:2000:2d00::8/125",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -370080,12 +370374,6 @@
     "country_name": "Singapore"
   },
   {
-    "network": "2400:8800:f100::630/126",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
     "network": "2402:4480:2:2::140:14/126",
     "continent_code": "AS",
     "country_code": "SG",
@@ -370218,7 +370506,7 @@
     "country_name": "Singapore"
   },
   {
-    "network": "2405:2000:2d00::10/126",
+    "network": "2405:2000:2d00::8/126",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -370290,24 +370578,6 @@
     "country_name": "Singapore"
   },
   {
-    "network": "2604:6600::228/126",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "2604:6600::408/126",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
-    "network": "2604:6600::43c/126",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
     "network": "2a01:3e0:3900::16c/126",
     "continent_code": "AS",
     "country_code": "SG",
@@ -370326,13 +370596,13 @@
     "country_name": "Singapore"
   },
   {
-    "network": "2001:5a0:1d00::4/127",
+    "network": "2001:5a0:3c01:10::50/127",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
   },
   {
-    "network": "2001:5a0:3c01:10::50/127",
+    "network": "2001:5a0:5702::122/127",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -370860,12 +371130,6 @@
     "country_name": "Singapore"
   },
   {
-    "network": "2400:8800:f100::634/127",
-    "continent_code": "AS",
-    "country_code": "SG",
-    "country_name": "Singapore"
-  },
-  {
     "network": "2402:4480:2:2::140:12/127",
     "continent_code": "AS",
     "country_code": "SG",
@@ -371004,7 +371268,7 @@
     "country_name": "Singapore"
   },
   {
-    "network": "2405:2000:a01:1::1a/127",
+    "network": "2405:2000:a01:1::4/127",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
@@ -371016,13 +371280,13 @@
     "country_name": "Singapore"
   },
   {
-    "network": "2405:2000:2300::e/127",
+    "network": "2405:2000:2d00::/127",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"
   },
   {
-    "network": "2405:2000:2d00::/127",
+    "network": "2405:2000:2d00::10/127",
     "continent_code": "AS",
     "country_code": "SG",
     "country_name": "Singapore"

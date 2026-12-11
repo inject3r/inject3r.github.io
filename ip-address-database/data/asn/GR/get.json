@@ -13800,6 +13800,14 @@
     "domain": "oteglobe.gr"
   },
   {
+    "network": "62.75.52.0/24",
+    "asn": "12713",
+    "country_code": "GR",
+    "name": "OTEGlobe",
+    "org": "Ote SA (Hellenic Telecommunications Organisation)",
+    "domain": "oteglobe.gr"
+  },
+  {
     "network": "62.75.54.0/24",
     "asn": "12713",
     "country_code": "GR",
@@ -19256,7 +19264,15 @@
     "domain": "spanagiot.gr"
   },
   {
-    "network": "2a0d:3dc1:c0cc::/48",
+    "network": "2a0d:3dc1:c15b::/48",
+    "asn": "210312",
+    "country_code": "GR",
+    "name": "BGP-CLOCK",
+    "org": "Antonios A. Chariton",
+    "domain": "daknob.net"
+  },
+  {
+    "network": "2a0d:3dc1:c15c::/48",
     "asn": "210312",
     "country_code": "GR",
     "name": "BGP-CLOCK",
