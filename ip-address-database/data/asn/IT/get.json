@@ -18328,14 +18328,6 @@
     "domain": "skylogic.it"
   },
   {
-    "network": "95.210.4.0/24",
-    "asn": "29286",
-    "country_code": "IT",
-    "name": "SKYLOGIC-AS",
-    "org": "SKYLOGIC S.P.A.",
-    "domain": "skylogic.it"
-  },
-  {
     "network": "95.210.5.0/24",
     "asn": "29286",
     "country_code": "IT",
@@ -18521,6 +18513,14 @@
   },
   {
     "network": "95.210.61.0/24",
+    "asn": "29286",
+    "country_code": "IT",
+    "name": "SKYLOGIC-AS",
+    "org": "SKYLOGIC S.P.A.",
+    "domain": "skylogic.it"
+  },
+  {
+    "network": "95.210.63.0/24",
     "asn": "29286",
     "country_code": "IT",
     "name": "SKYLOGIC-AS",
@@ -21249,14 +21249,6 @@
   },
   {
     "network": "151.1.16.0/20",
-    "asn": "3242",
-    "country_code": "IT",
-    "name": "ASN-ITNET",
-    "org": "REEVO S.P.A.",
-    "domain": "reevo.cloud"
-  },
-  {
-    "network": "151.1.24.0/21",
     "asn": "3242",
     "country_code": "IT",
     "name": "ASN-ITNET",
@@ -25784,14 +25776,6 @@
     "domain": "deluxhost.net"
   },
   {
-    "network": "141.11.100.0/24",
-    "asn": "214677",
-    "country_code": "IT",
-    "name": "DeluxHost",
-    "org": "Matteo Martelloni trading as DELUXHOST",
-    "domain": "deluxhost.net"
-  },
-  {
     "network": "141.11.167.0/24",
     "asn": "214677",
     "country_code": "IT",
@@ -25856,6 +25840,14 @@
     "domain": "deluxhost.net"
   },
   {
+    "network": "2602:f2dc:a7::/48",
+    "asn": "214677",
+    "country_code": "IT",
+    "name": "DeluxHost",
+    "org": "Matteo Martelloni trading as DELUXHOST",
+    "domain": "deluxhost.net"
+  },
+  {
     "network": "2a12:bec4:1820::/44",
     "asn": "214677",
     "country_code": "IT",
@@ -25873,6 +25865,14 @@
   },
   {
     "network": "2a12:bec4:1df0::/44",
+    "asn": "214677",
+    "country_code": "IT",
+    "name": "DeluxHost",
+    "org": "Matteo Martelloni trading as DELUXHOST",
+    "domain": "deluxhost.net"
+  },
+  {
+    "network": "2a14:c380:24::/48",
     "asn": "214677",
     "country_code": "IT",
     "name": "DeluxHost",
@@ -52448,6 +52448,14 @@
     "domain": "fibercop.it"
   },
   {
+    "network": "80.117.32.0/19",
+    "asn": "213677",
+    "country_code": "IT",
+    "name": "FIBERCOP",
+    "org": "Fibercop S.p.A.",
+    "domain": "fibercop.it"
+  },
+  {
     "network": "80.117.64.0/19",
     "asn": "213677",
     "country_code": "IT",
@@ -54129,14 +54137,6 @@
   },
   {
     "network": "81.200.233.0/24",
-    "asn": "25350",
-    "country_code": "IT",
-    "name": "ASN-NUOVOPIGNONE",
-    "org": "Nuovo Pignone International S.r.l",
-    "domain": "bakerhughes.com"
-  },
-  {
-    "network": "81.200.237.0/24",
     "asn": "25350",
     "country_code": "IT",
     "name": "ASN-NUOVOPIGNONE",
@@ -56344,14 +56344,6 @@
     "domain": ""
   },
   {
-    "network": "85.159.200.0/21",
-    "asn": "28977",
-    "country_code": "IT",
-    "name": "UN-UNLB",
-    "org": "United Nations Logistics Base",
-    "domain": "un.org"
-  },
-  {
     "network": "85.159.200.0/22",
     "asn": "28977",
     "country_code": "IT",
@@ -56361,14 +56353,6 @@
   },
   {
     "network": "85.159.204.0/22",
-    "asn": "28977",
-    "country_code": "IT",
-    "name": "UN-UNLB",
-    "org": "United Nations Logistics Base",
-    "domain": "un.org"
-  },
-  {
-    "network": "193.247.136.0/21",
     "asn": "28977",
     "country_code": "IT",
     "name": "UN-UNLB",
@@ -66377,6 +66361,14 @@
   },
   {
     "network": "217.28.136.0/24",
+    "asn": "56488",
+    "country_code": "IT",
+    "name": "EISIT",
+    "org": "Eis S.r.l.",
+    "domain": "eis.it"
+  },
+  {
+    "network": "217.172.208.0/22",
     "asn": "56488",
     "country_code": "IT",
     "name": "EISIT",
@@ -78312,7 +78304,7 @@
     "domain": "dispaisy.systems"
   },
   {
-    "network": "2a06:9801:3590::/44",
+    "network": "2a06:a002:140::/44",
     "asn": "215760",
     "country_code": "IT",
     "name": "DISPAISY-AS",
@@ -78568,6 +78560,14 @@
     "domain": "dispaisy.systems"
   },
   {
+    "network": "2a06:9801:3590::/44",
+    "asn": "204085",
+    "country_code": "IT",
+    "name": "DISPAISY-AS2",
+    "org": "Adam Grazioli",
+    "domain": "dispaisy.systems"
+  },
+  {
     "network": "2a06:a002:4085::/48",
     "asn": "204085",
     "country_code": "IT",
@@ -78632,7 +78632,7 @@
     "domain": "mbauce.com"
   },
   {
-    "network": "2a0f:85c1:c4d::/48",
+    "network": "2a10:fa81:2d00::/48",
     "asn": "207972",
     "country_code": "IT",
     "name": "ASparago",
@@ -78782,14 +78782,6 @@
     "name": "DanieleFerrara",
     "org": "Daniele Ferrara",
     "domain": "gbclionishop.com"
-  },
-  {
-    "network": "2a0d:d940:2019::/48",
-    "asn": "219336",
-    "country_code": "IT",
-    "name": "popsuiko-AS",
-    "org": "Olha Popsuiko",
-    "domain": "asn219336.xyz"
   },
   {
     "network": "2a0e:8f02:21d0::/44",

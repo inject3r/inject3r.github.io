@@ -4696,14 +4696,6 @@
     "domain": "optusnet.com.au"
   },
   {
-    "network": "203.16.108.0/24",
-    "asn": "7474",
-    "country_code": "AU",
-    "name": "OPTUSCOM-AS01-AU",
-    "org": "SingTel Optus Pty Ltd",
-    "domain": "optusnet.com.au"
-  },
-  {
     "network": "203.16.109.0/24",
     "asn": "7474",
     "country_code": "AU",
@@ -108381,7 +108373,7 @@
     "country_code": "AU",
     "name": "CERNER-AS-AP",
     "org": "CERNER CORPORATION PTY LIMITED",
-    "domain": "oracleemaildelivery.com"
+    "domain": "cerner.com"
   },
   {
     "network": "45.124.212.0/22",
@@ -113608,6 +113600,14 @@
     "domain": "protonmail.com"
   },
   {
+    "network": "2a06:a004:102::/48",
+    "asn": "214344",
+    "country_code": "AU",
+    "name": "Hanxun-Xu",
+    "org": "Hanxun Xu",
+    "domain": "protonmail.com"
+  },
+  {
     "network": "2a06:a004:1000::/40",
     "asn": "214344",
     "country_code": "AU",
@@ -113657,6 +113657,14 @@
   },
   {
     "network": "2a06:a004:f300::/44",
+    "asn": "214344",
+    "country_code": "AU",
+    "name": "Hanxun-Xu",
+    "org": "Hanxun Xu",
+    "domain": "protonmail.com"
+  },
+  {
+    "network": "2a06:a004:f400::/44",
     "asn": "214344",
     "country_code": "AU",
     "name": "Hanxun-Xu",
@@ -116464,7 +116472,63 @@
     "domain": "vodafone.com.au"
   },
   {
+    "network": "120.16.96.0/21",
+    "asn": "133612",
+    "country_code": "AU",
+    "name": "VODAFONE-AS-AP",
+    "org": "Vodafone Australia Pty Ltd",
+    "domain": "vodafone.com.au"
+  },
+  {
     "network": "120.16.104.0/21",
+    "asn": "133612",
+    "country_code": "AU",
+    "name": "VODAFONE-AS-AP",
+    "org": "Vodafone Australia Pty Ltd",
+    "domain": "vodafone.com.au"
+  },
+  {
+    "network": "120.16.128.0/20",
+    "asn": "133612",
+    "country_code": "AU",
+    "name": "VODAFONE-AS-AP",
+    "org": "Vodafone Australia Pty Ltd",
+    "domain": "vodafone.com.au"
+  },
+  {
+    "network": "120.16.128.0/21",
+    "asn": "133612",
+    "country_code": "AU",
+    "name": "VODAFONE-AS-AP",
+    "org": "Vodafone Australia Pty Ltd",
+    "domain": "vodafone.com.au"
+  },
+  {
+    "network": "120.16.144.0/20",
+    "asn": "133612",
+    "country_code": "AU",
+    "name": "VODAFONE-AS-AP",
+    "org": "Vodafone Australia Pty Ltd",
+    "domain": "vodafone.com.au"
+  },
+  {
+    "network": "120.16.144.0/21",
+    "asn": "133612",
+    "country_code": "AU",
+    "name": "VODAFONE-AS-AP",
+    "org": "Vodafone Australia Pty Ltd",
+    "domain": "vodafone.com.au"
+  },
+  {
+    "network": "120.16.176.0/20",
+    "asn": "133612",
+    "country_code": "AU",
+    "name": "VODAFONE-AS-AP",
+    "org": "Vodafone Australia Pty Ltd",
+    "domain": "vodafone.com.au"
+  },
+  {
+    "network": "120.16.176.0/21",
     "asn": "133612",
     "country_code": "AU",
     "name": "VODAFONE-AS-AP",
@@ -116481,6 +116545,22 @@
   },
   {
     "network": "120.16.192.0/21",
+    "asn": "133612",
+    "country_code": "AU",
+    "name": "VODAFONE-AS-AP",
+    "org": "Vodafone Australia Pty Ltd",
+    "domain": "vodafone.com.au"
+  },
+  {
+    "network": "120.16.208.0/20",
+    "asn": "133612",
+    "country_code": "AU",
+    "name": "VODAFONE-AS-AP",
+    "org": "Vodafone Australia Pty Ltd",
+    "domain": "vodafone.com.au"
+  },
+  {
+    "network": "120.16.208.0/21",
     "asn": "133612",
     "country_code": "AU",
     "name": "VODAFONE-AS-AP",
@@ -122376,7 +122456,7 @@
     "domain": ""
   },
   {
-    "network": "103.0.77.0/24",
+    "network": "103.0.80.0/24",
     "asn": "131074",
     "country_code": "AU",
     "name": "APNIC-JP-RD",
@@ -126784,7 +126864,23 @@
     "domain": "harveynorman.com"
   },
   {
+    "network": "103.20.252.0/24",
+    "asn": "58710",
+    "country_code": "AU",
+    "name": "HVN-NET-AU",
+    "org": "Yoogalu Pty Limited",
+    "domain": "harveynorman.com"
+  },
+  {
     "network": "103.20.253.0/24",
+    "asn": "58710",
+    "country_code": "AU",
+    "name": "HVN-NET-AU",
+    "org": "Yoogalu Pty Limited",
+    "domain": "harveynorman.com"
+  },
+  {
+    "network": "103.20.254.0/24",
     "asn": "58710",
     "country_code": "AU",
     "name": "HVN-NET-AU",
@@ -140712,14 +140808,6 @@
     "domain": "charlessturt.sa.gov.au"
   },
   {
-    "network": "103.143.94.0/24",
-    "asn": "139665",
-    "country_code": "AU",
-    "name": "CCIL-AS-AP",
-    "org": "Catholic Church Insurance Limited",
-    "domain": "ccinsurance.org.au"
-  },
-  {
     "network": "103.143.112.0/23",
     "asn": "139671",
     "country_code": "AU",
@@ -141329,14 +141417,6 @@
   },
   {
     "network": "103.149.237.0/24",
-    "asn": "140503",
-    "country_code": "AU",
-    "name": "PEGASYSTEMS-AS-AP",
-    "org": "Pegasystems Pty Ltd.",
-    "domain": "pega.com"
-  },
-  {
-    "network": "207.189.167.0/24",
     "asn": "140503",
     "country_code": "AU",
     "name": "PEGASYSTEMS-AS-AP",
@@ -154065,6 +154145,14 @@
   },
   {
     "network": "147.10.246.0/23",
+    "asn": "135887",
+    "country_code": "AU",
+    "name": "TELSTRA-BELONG-AP",
+    "org": "Telstra Limited",
+    "domain": "telstra.net"
+  },
+  {
+    "network": "147.10.248.0/24",
     "asn": "135887",
     "country_code": "AU",
     "name": "TELSTRA-BELONG-AP",
@@ -167616,46 +167704,6 @@
     "domain": "apana.org.au"
   },
   {
-    "network": "192.189.148.0/24",
-    "asn": "23727",
-    "country_code": "AU",
-    "name": "MANSOL-AS-AU",
-    "org": "Managed Solutions Pty Ltd",
-    "domain": "msi.net.au"
-  },
-  {
-    "network": "202.94.32.0/20",
-    "asn": "23727",
-    "country_code": "AU",
-    "name": "MANSOL-AS-AU",
-    "org": "Managed Solutions Pty Ltd",
-    "domain": "msi.net.au"
-  },
-  {
-    "network": "203.24.63.0/24",
-    "asn": "23727",
-    "country_code": "AU",
-    "name": "MANSOL-AS-AU",
-    "org": "Managed Solutions Pty Ltd",
-    "domain": "msi.net.au"
-  },
-  {
-    "network": "203.27.44.0/24",
-    "asn": "23727",
-    "country_code": "AU",
-    "name": "MANSOL-AS-AU",
-    "org": "Managed Solutions Pty Ltd",
-    "domain": "msi.net.au"
-  },
-  {
-    "network": "203.55.134.0/23",
-    "asn": "23727",
-    "country_code": "AU",
-    "name": "MANSOL-AS-AU",
-    "org": "Managed Solutions Pty Ltd",
-    "domain": "msi.net.au"
-  },
-  {
     "network": "192.190.180.0/24",
     "asn": "7637",
     "country_code": "AU",
@@ -170110,6 +170158,38 @@
     "name": "UIP-SYD1-AS-AP",
     "org": "United IP",
     "domain": "unitedip.net.au"
+  },
+  {
+    "network": "202.94.32.0/20",
+    "asn": "23727",
+    "country_code": "AU",
+    "name": "MANSOL-AS-AU",
+    "org": "Managed Solutions Pty Ltd",
+    "domain": "msi.net.au"
+  },
+  {
+    "network": "203.24.63.0/24",
+    "asn": "23727",
+    "country_code": "AU",
+    "name": "MANSOL-AS-AU",
+    "org": "Managed Solutions Pty Ltd",
+    "domain": "msi.net.au"
+  },
+  {
+    "network": "203.27.44.0/24",
+    "asn": "23727",
+    "country_code": "AU",
+    "name": "MANSOL-AS-AU",
+    "org": "Managed Solutions Pty Ltd",
+    "domain": "msi.net.au"
+  },
+  {
+    "network": "203.55.134.0/23",
+    "asn": "23727",
+    "country_code": "AU",
+    "name": "MANSOL-AS-AU",
+    "org": "Managed Solutions Pty Ltd",
+    "domain": "msi.net.au"
   },
   {
     "network": "202.94.64.0/24",
@@ -175240,6 +175320,14 @@
     "domain": "lotterywest.wa.gov.au"
   },
   {
+    "network": "203.147.108.0/23",
+    "asn": "24021",
+    "country_code": "AU",
+    "name": "APNICRANDNET-TUI-AU",
+    "org": "APNIC Research and Development",
+    "domain": ""
+  },
+  {
     "network": "203.160.2.0/23",
     "asn": "24517",
     "country_code": "AU",
@@ -176134,6 +176222,14 @@
     "name": "COGESTISAS-AS-AP",
     "org": "CO.GESTI SAS DI PIETRAVALLE MICHELE",
     "domain": "cogesti.net"
+  },
+  {
+    "network": "2a14:67c3:6880::/48",
+    "asn": "202464",
+    "country_code": "AU",
+    "name": "RongchangAS",
+    "org": "Rongchang Qu",
+    "domain": "ctydev.com"
   },
   {
     "network": "2a14:6f44:4400::/40",

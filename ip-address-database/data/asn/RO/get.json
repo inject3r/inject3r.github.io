@@ -3000,6 +3000,22 @@
     "domain": ""
   },
   {
+    "network": "2a03:5840:3a6::/48",
+    "asn": "218721",
+    "country_code": "RO",
+    "name": "HSTX",
+    "org": "HOSTOX GROUP S.R.L.",
+    "domain": ""
+  },
+  {
+    "network": "2a03:5840:3aa::/48",
+    "asn": "218721",
+    "country_code": "RO",
+    "name": "HSTX",
+    "org": "HOSTOX GROUP S.R.L.",
+    "domain": ""
+  },
+  {
     "network": "2.56.16.0/22",
     "asn": "9009",
     "country_code": "RO",
@@ -8624,6 +8640,14 @@
     "domain": "m247.ro"
   },
   {
+    "network": "51.146.28.0/22",
+    "asn": "9009",
+    "country_code": "RO",
+    "name": "M247",
+    "org": "M247 Europe SRL",
+    "domain": "m247.ro"
+  },
+  {
     "network": "51.146.220.0/22",
     "asn": "9009",
     "country_code": "RO",
@@ -8657,6 +8681,14 @@
   },
   {
     "network": "51.241.65.0/24",
+    "asn": "9009",
+    "country_code": "RO",
+    "name": "M247",
+    "org": "M247 Europe SRL",
+    "domain": "m247.ro"
+  },
+  {
+    "network": "51.241.224.0/22",
     "asn": "9009",
     "country_code": "RO",
     "name": "M247",
@@ -12008,14 +12040,6 @@
     "domain": "m247.ro"
   },
   {
-    "network": "84.39.115.0/24",
-    "asn": "9009",
-    "country_code": "RO",
-    "name": "M247",
-    "org": "M247 Europe SRL",
-    "domain": "m247.ro"
-  },
-  {
     "network": "84.39.116.0/24",
     "asn": "9009",
     "country_code": "RO",
@@ -13945,14 +13969,6 @@
   },
   {
     "network": "89.238.186.0/24",
-    "asn": "9009",
-    "country_code": "RO",
-    "name": "M247",
-    "org": "M247 Europe SRL",
-    "domain": "m247.ro"
-  },
-  {
-    "network": "89.238.188.0/23",
     "asn": "9009",
     "country_code": "RO",
     "name": "M247",
@@ -16969,22 +16985,6 @@
   },
   {
     "network": "102.135.4.0/24",
-    "asn": "9009",
-    "country_code": "RO",
-    "name": "M247",
-    "org": "M247 Europe SRL",
-    "domain": "m247.ro"
-  },
-  {
-    "network": "102.135.25.0/24",
-    "asn": "9009",
-    "country_code": "RO",
-    "name": "M247",
-    "org": "M247 Europe SRL",
-    "domain": "m247.ro"
-  },
-  {
-    "network": "102.135.26.0/24",
     "asn": "9009",
     "country_code": "RO",
     "name": "M247",
@@ -44224,14 +44224,6 @@
     "domain": "zet.net"
   },
   {
-    "network": "94.118.125.0/24",
-    "asn": "25198",
-    "country_code": "RO",
-    "name": "ZetServers",
-    "org": "INTERKVM HOST SRL",
-    "domain": "zet.net"
-  },
-  {
     "network": "95.133.245.0/24",
     "asn": "25198",
     "country_code": "RO",
@@ -47153,6 +47145,14 @@
   },
   {
     "network": "2a05:1c07::/32",
+    "asn": "6718",
+    "country_code": "RO",
+    "name": "NAV",
+    "org": "NAV COMMUNICATIONS SRL",
+    "domain": "nav.ro"
+  },
+  {
+    "network": "2a10:fa80:21::/48",
     "asn": "6718",
     "country_code": "RO",
     "name": "NAV",
@@ -51856,6 +51856,14 @@
     "domain": "roedu.net"
   },
   {
+    "network": "193.230.157.0/24",
+    "asn": "2614",
+    "country_code": "RO",
+    "name": "RoEduNet",
+    "org": "Agentia de Administrare a Retelei Nationale de Informatica pentru Educatie si Cercetare",
+    "domain": "roedu.net"
+  },
+  {
     "network": "193.230.188.0/24",
     "asn": "2614",
     "country_code": "RO",
@@ -52073,14 +52081,6 @@
   },
   {
     "network": "193.231.148.0/24",
-    "asn": "2614",
-    "country_code": "RO",
-    "name": "RoEduNet",
-    "org": "Agentia de Administrare a Retelei Nationale de Informatica pentru Educatie si Cercetare",
-    "domain": "roedu.net"
-  },
-  {
-    "network": "193.231.157.0/24",
     "asn": "2614",
     "country_code": "RO",
     "name": "RoEduNet",
@@ -77080,6 +77080,14 @@
     "domain": "bobeicadavid.eu"
   },
   {
+    "network": "2a0f:7100::/32",
+    "asn": "218995",
+    "country_code": "RO",
+    "name": "BMD3-AS",
+    "org": "Bobeica Mihaita David",
+    "domain": "bobeicadavid.eu"
+  },
+  {
     "network": "2a13:c8c3:e802::/48",
     "asn": "218995",
     "country_code": "RO",
@@ -77168,23 +77176,7 @@
     "domain": "bobeicadavid.eu"
   },
   {
-    "network": "2a13:c8c4:fc52::/48",
-    "asn": "218995",
-    "country_code": "RO",
-    "name": "BMD3-AS",
-    "org": "Bobeica Mihaita David",
-    "domain": "bobeicadavid.eu"
-  },
-  {
     "network": "2a13:c8c4:fc9b::/48",
-    "asn": "218995",
-    "country_code": "RO",
-    "name": "BMD3-AS",
-    "org": "Bobeica Mihaita David",
-    "domain": "bobeicadavid.eu"
-  },
-  {
-    "network": "2a13:c8c4:fcad::/48",
     "asn": "218995",
     "country_code": "RO",
     "name": "BMD3-AS",
@@ -77208,14 +77200,6 @@
     "domain": "bobeicadavid.eu"
   },
   {
-    "network": "2a13:c8c4:fe00::/40",
-    "asn": "218995",
-    "country_code": "RO",
-    "name": "BMD3-AS",
-    "org": "Bobeica Mihaita David",
-    "domain": "bobeicadavid.eu"
-  },
-  {
     "network": "2a13:c8c4:fe04::/46",
     "asn": "218995",
     "country_code": "RO",
@@ -77225,6 +77209,14 @@
   },
   {
     "network": "2a13:c8c4:fe08::/46",
+    "asn": "218995",
+    "country_code": "RO",
+    "name": "BMD3-AS",
+    "org": "Bobeica Mihaita David",
+    "domain": "bobeicadavid.eu"
+  },
+  {
+    "network": "2a13:c8c4:fe0c::/46",
     "asn": "218995",
     "country_code": "RO",
     "name": "BMD3-AS",
@@ -81222,14 +81214,6 @@
     "name": "CHROOT-NETWORK",
     "org": "Chroot Network SRL",
     "domain": "chroot.ro"
-  },
-  {
-    "network": "2a06:9801:15b5::/48",
-    "asn": "218263",
-    "country_code": "RO",
-    "name": "AEVIAN",
-    "org": "ALEXANDRU-NICOLAE BRODOCEANU",
-    "domain": "aevian.online"
   },
   {
     "network": "2a06:a005:b61::/48",

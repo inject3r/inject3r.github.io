@@ -3048,7 +3048,13 @@
     "country_name": "Czechia"
   },
   {
-    "network": "62.200.76.96/29",
+    "network": "62.200.76.96/28",
+    "continent_code": "EU",
+    "country_code": "CZ",
+    "country_name": "Czechia"
+  },
+  {
+    "network": "62.200.76.112/30",
     "continent_code": "EU",
     "country_code": "CZ",
     "country_name": "Czechia"
@@ -12109,12 +12115,6 @@
   },
   {
     "network": "159.26.111.0/24",
-    "continent_code": "EU",
-    "country_code": "CZ",
-    "country_name": "Czechia"
-  },
-  {
-    "network": "159.48.162.49/32",
     "continent_code": "EU",
     "country_code": "CZ",
     "country_name": "Czechia"
@@ -62173,6 +62173,18 @@
   },
   {
     "network": "2001:67c:1b50:105::/64",
+    "continent_code": "EU",
+    "country_code": "CZ",
+    "country_name": "Czechia"
+  },
+  {
+    "network": "2001:df7:d8c0:d00::/64",
+    "continent_code": "EU",
+    "country_code": "CZ",
+    "country_name": "Czechia"
+  },
+  {
+    "network": "2001:df7:d8c0:cc00::/64",
     "continent_code": "EU",
     "country_code": "CZ",
     "country_name": "Czechia"

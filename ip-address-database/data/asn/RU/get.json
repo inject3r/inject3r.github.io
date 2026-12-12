@@ -1640,14 +1640,6 @@
     "domain": "rt.ru"
   },
   {
-    "network": "5.142.38.0/24",
-    "asn": "12389",
-    "country_code": "RU",
-    "name": "ROSTELECOM-AS",
-    "org": "PJSC Rostelecom",
-    "domain": "rt.ru"
-  },
-  {
     "network": "5.142.44.0/22",
     "asn": "12389",
     "country_code": "RU",
@@ -4944,14 +4936,6 @@
     "domain": "rt.ru"
   },
   {
-    "network": "78.36.195.0/24",
-    "asn": "12389",
-    "country_code": "RU",
-    "name": "ROSTELECOM-AS",
-    "org": "PJSC Rostelecom",
-    "domain": "rt.ru"
-  },
-  {
     "network": "78.36.196.0/23",
     "asn": "12389",
     "country_code": "RU",
@@ -5081,14 +5065,6 @@
   },
   {
     "network": "78.37.84.0/22",
-    "asn": "12389",
-    "country_code": "RU",
-    "name": "ROSTELECOM-AS",
-    "org": "PJSC Rostelecom",
-    "domain": "rt.ru"
-  },
-  {
-    "network": "78.37.85.0/24",
     "asn": "12389",
     "country_code": "RU",
     "name": "ROSTELECOM-AS",
@@ -71144,14 +71120,6 @@
     "domain": "pinspb.ru"
   },
   {
-    "network": "195.2.240.0/23",
-    "asn": "34665",
-    "country_code": "RU",
-    "name": "PINDC-AS",
-    "org": "Petersburg Internet Network ltd.",
-    "domain": "pinspb.ru"
-  },
-  {
     "network": "2a06:35c1::/32",
     "asn": "34665",
     "country_code": "RU",
@@ -93496,14 +93464,6 @@
     "domain": "yandex.ru"
   },
   {
-    "network": "5.42.214.0/24",
-    "asn": "60287",
-    "country_code": "RU",
-    "name": "IPDOM-AS",
-    "org": "IPDOM LLC",
-    "domain": ""
-  },
-  {
     "network": "5.42.215.0/24",
     "asn": "216140",
     "country_code": "RU",
@@ -102144,6 +102104,14 @@
     "domain": "reg.ru"
   },
   {
+    "network": "212.193.164.0/24",
+    "asn": "197695",
+    "country_code": "RU",
+    "name": "AS-REGRU",
+    "org": "\"Domain names registrar REG.RU\", Ltd",
+    "domain": "reg.ru"
+  },
+  {
     "network": "213.189.193.0/24",
     "asn": "197695",
     "country_code": "RU",
@@ -103832,7 +103800,7 @@
     "domain": "is74.ru"
   },
   {
-    "network": "195.114.122.0/24",
+    "network": "195.114.123.0/24",
     "asn": "8369",
     "country_code": "RU",
     "name": "INTERSVYAZ-AS",
@@ -108457,6 +108425,14 @@
   },
   {
     "network": "192.235.32.0/20",
+    "asn": "44050",
+    "country_code": "RU",
+    "name": "PIN-AS",
+    "org": "Petersburg Internet Network ltd.",
+    "domain": "pindc.ru"
+  },
+  {
+    "network": "195.2.240.0/23",
     "asn": "44050",
     "country_code": "RU",
     "name": "PIN-AS",
@@ -135936,6 +135912,14 @@
     "domain": "mtu.ru"
   },
   {
+    "network": "5.227.108.0/24",
+    "asn": "48000",
+    "country_code": "RU",
+    "name": "STREAM-TV-TAMBOV-AS",
+    "org": "MTS PJSC",
+    "domain": "mtu.ru"
+  },
+  {
     "network": "46.148.248.0/23",
     "asn": "48000",
     "country_code": "RU",
@@ -135969,6 +135953,14 @@
   },
   {
     "network": "213.176.248.0/21",
+    "asn": "48000",
+    "country_code": "RU",
+    "name": "STREAM-TV-TAMBOV-AS",
+    "org": "MTS PJSC",
+    "domain": "mtu.ru"
+  },
+  {
+    "network": "213.176.254.0/23",
     "asn": "48000",
     "country_code": "RU",
     "name": "STREAM-TV-TAMBOV-AS",
@@ -137777,6 +137769,14 @@
   },
   {
     "network": "2a0d:d940:201f::/48",
+    "asn": "218464",
+    "country_code": "RU",
+    "name": "Verkut",
+    "org": "Aleksei Ivanov",
+    "domain": "yandex.ru"
+  },
+  {
+    "network": "2a0d:d940:a030::/44",
     "asn": "218464",
     "country_code": "RU",
     "name": "Verkut",
@@ -141232,7 +141232,39 @@
     "domain": "silverwaveglobal.com"
   },
   {
+    "network": "185.184.26.0/24",
+    "asn": "217854",
+    "country_code": "RU",
+    "name": "LARUD-SW",
+    "org": "LARISA UDOVICHENKO",
+    "domain": "silverwaveglobal.com"
+  },
+  {
+    "network": "185.249.203.0/24",
+    "asn": "217854",
+    "country_code": "RU",
+    "name": "LARUD-SW",
+    "org": "LARISA UDOVICHENKO",
+    "domain": "silverwaveglobal.com"
+  },
+  {
     "network": "201.58.135.0/24",
+    "asn": "217854",
+    "country_code": "RU",
+    "name": "LARUD-SW",
+    "org": "LARISA UDOVICHENKO",
+    "domain": "silverwaveglobal.com"
+  },
+  {
+    "network": "212.107.5.0/24",
+    "asn": "217854",
+    "country_code": "RU",
+    "name": "LARUD-SW",
+    "org": "LARISA UDOVICHENKO",
+    "domain": "silverwaveglobal.com"
+  },
+  {
+    "network": "217.60.199.0/24",
     "asn": "217854",
     "country_code": "RU",
     "name": "LARUD-SW",
@@ -141297,6 +141329,14 @@
   },
   {
     "network": "185.243.181.0/24",
+    "asn": "218749",
+    "country_code": "RU",
+    "name": "CYBERLAB-AS",
+    "org": "CYBERLAB LLC",
+    "domain": ""
+  },
+  {
+    "network": "194.87.183.0/24",
     "asn": "218749",
     "country_code": "RU",
     "name": "CYBERLAB-AS",
@@ -144521,6 +144561,14 @@
   },
   {
     "network": "176.15.144.0/24",
+    "asn": "16345",
+    "country_code": "RU",
+    "name": "BEE-AS",
+    "org": "PJSC \"Vimpelcom\"",
+    "domain": "beeline.ru"
+  },
+  {
+    "network": "176.15.146.0/23",
     "asn": "16345",
     "country_code": "RU",
     "name": "BEE-AS",
@@ -149304,6 +149352,14 @@
     "domain": "cloud.ru"
   },
   {
+    "network": "129.101.84.0/24",
+    "asn": "208677",
+    "country_code": "RU",
+    "name": "CLOUDRU-AS",
+    "org": "\"Cloud Technologies\" LLC trading as Cloud.ru",
+    "domain": "cloud.ru"
+  },
+  {
     "network": "131.222.134.0/23",
     "asn": "208677",
     "country_code": "RU",
@@ -152441,6 +152497,14 @@
   },
   {
     "network": "31.59.126.0/24",
+    "asn": "64439",
+    "country_code": "RU",
+    "name": "RocketCloud",
+    "org": "IT Outsourcing LLC",
+    "domain": "rocketcloud.ru"
+  },
+  {
+    "network": "31.59.194.0/24",
     "asn": "64439",
     "country_code": "RU",
     "name": "RocketCloud",
@@ -187976,14 +188040,6 @@
     "domain": ""
   },
   {
-    "network": "195.133.7.0/24",
-    "asn": "217942",
-    "country_code": "RU",
-    "name": "BEA-AS",
-    "org": "Bayanova Elizaveta Alekseevna",
-    "domain": ""
-  },
-  {
     "network": "37.235.196.0/24",
     "asn": "218073",
     "country_code": "RU",
@@ -190265,6 +190321,54 @@
   },
   {
     "network": "213.109.107.0/24",
+    "asn": "60042",
+    "country_code": "RU",
+    "name": "OnTelecom-AS",
+    "org": "OnTelecom LLC",
+    "domain": "on-telecom.ru"
+  },
+  {
+    "network": "217.196.96.0/24",
+    "asn": "60042",
+    "country_code": "RU",
+    "name": "OnTelecom-AS",
+    "org": "OnTelecom LLC",
+    "domain": "on-telecom.ru"
+  },
+  {
+    "network": "217.196.97.0/24",
+    "asn": "60042",
+    "country_code": "RU",
+    "name": "OnTelecom-AS",
+    "org": "OnTelecom LLC",
+    "domain": "on-telecom.ru"
+  },
+  {
+    "network": "217.196.100.0/24",
+    "asn": "60042",
+    "country_code": "RU",
+    "name": "OnTelecom-AS",
+    "org": "OnTelecom LLC",
+    "domain": "on-telecom.ru"
+  },
+  {
+    "network": "217.196.101.0/24",
+    "asn": "60042",
+    "country_code": "RU",
+    "name": "OnTelecom-AS",
+    "org": "OnTelecom LLC",
+    "domain": "on-telecom.ru"
+  },
+  {
+    "network": "217.196.102.0/24",
+    "asn": "60042",
+    "country_code": "RU",
+    "name": "OnTelecom-AS",
+    "org": "OnTelecom LLC",
+    "domain": "on-telecom.ru"
+  },
+  {
+    "network": "217.196.103.0/24",
     "asn": "60042",
     "country_code": "RU",
     "name": "OnTelecom-AS",
@@ -201118,6 +201222,22 @@
     "name": "OMIPLAT-AS",
     "org": "Omiplat LLC",
     "domain": "omiplat.ru"
+  },
+  {
+    "network": "45.151.103.0/24",
+    "asn": "217835",
+    "country_code": "RU",
+    "name": "OTA-AS",
+    "org": "Otto Tatyana Anatolyevna",
+    "domain": ""
+  },
+  {
+    "network": "45.153.22.0/24",
+    "asn": "217835",
+    "country_code": "RU",
+    "name": "OTA-AS",
+    "org": "Otto Tatyana Anatolyevna",
+    "domain": ""
   },
   {
     "network": "45.151.108.0/24",
@@ -229824,6 +229944,14 @@
     "domain": "mtu.ru"
   },
   {
+    "network": "62.113.85.0/24",
+    "asn": "13155",
+    "country_code": "RU",
+    "name": "MTS-IRK-AS",
+    "org": "MTS PJSC",
+    "domain": "mtu.ru"
+  },
+  {
     "network": "78.109.32.0/24",
     "asn": "13155",
     "country_code": "RU",
@@ -245600,7 +245728,7 @@
     "domain": "curator.pro"
   },
   {
-    "network": "177.122.26.0/24",
+    "network": "177.122.194.0/24",
     "asn": "51115",
     "country_code": "RU",
     "name": "HLL-AS",
@@ -245608,23 +245736,7 @@
     "domain": "curator.pro"
   },
   {
-    "network": "177.122.76.0/24",
-    "asn": "51115",
-    "country_code": "RU",
-    "name": "HLL-AS",
-    "org": "HLL LLC",
-    "domain": "curator.pro"
-  },
-  {
-    "network": "177.122.192.0/24",
-    "asn": "51115",
-    "country_code": "RU",
-    "name": "HLL-AS",
-    "org": "HLL LLC",
-    "domain": "curator.pro"
-  },
-  {
-    "network": "177.122.193.0/24",
+    "network": "177.122.225.0/24",
     "asn": "51115",
     "country_code": "RU",
     "name": "HLL-AS",
@@ -252361,14 +252473,6 @@
   },
   {
     "network": "185.214.76.0/22",
-    "asn": "58067",
-    "country_code": "RU",
-    "name": "ASCHITATEH",
-    "org": "JOINT-STOCK COMPANY \"MOSCOW ENERGY COMMUNICATION NODE\"",
-    "domain": "eesnet.ru"
-  },
-  {
-    "network": "2a0b:97c0::/29",
     "asn": "58067",
     "country_code": "RU",
     "name": "ASCHITATEH",
@@ -261968,6 +262072,14 @@
     "domain": "wellserver.ru"
   },
   {
+    "network": "91.242.37.0/24",
+    "asn": "56864",
+    "country_code": "RU",
+    "name": "WELLSERVER-AS",
+    "org": "Xeon LLC",
+    "domain": "wellserver.ru"
+  },
+  {
     "network": "91.242.38.0/23",
     "asn": "56864",
     "country_code": "RU",
@@ -261977,6 +262089,14 @@
   },
   {
     "network": "185.196.168.0/22",
+    "asn": "56864",
+    "country_code": "RU",
+    "name": "WELLSERVER-AS",
+    "org": "Xeon LLC",
+    "domain": "wellserver.ru"
+  },
+  {
+    "network": "185.196.171.0/24",
     "asn": "56864",
     "country_code": "RU",
     "name": "WELLSERVER-AS",
@@ -266529,6 +266649,14 @@
   },
   {
     "network": "84.237.48.0/21",
+    "asn": "3335",
+    "country_code": "RU",
+    "name": "NSU-AS",
+    "org": "Federal State Educational Institution of Higher Professional Education \"Novosibirsk State University, National Research\"",
+    "domain": "nsu.ru"
+  },
+  {
+    "network": "84.237.53.0/24",
     "asn": "3335",
     "country_code": "RU",
     "name": "NSU-AS",
@@ -274384,14 +274512,6 @@
     "domain": "vpsville.ru"
   },
   {
-    "network": "2a05:fb46::/32",
-    "asn": "204916",
-    "country_code": "RU",
-    "name": "racktech",
-    "org": "LLC Vpsville",
-    "domain": "vpsville.ru"
-  },
-  {
     "network": "2a06:d900::/32",
     "asn": "204916",
     "country_code": "RU",
@@ -274641,14 +274761,6 @@
   },
   {
     "network": "2a09:b681::/32",
-    "asn": "204916",
-    "country_code": "RU",
-    "name": "racktech",
-    "org": "LLC Vpsville",
-    "domain": "vpsville.ru"
-  },
-  {
-    "network": "2a09:b683::/32",
     "asn": "204916",
     "country_code": "RU",
     "name": "racktech",
@@ -277033,6 +277145,14 @@
   },
   {
     "network": "89.169.92.0/24",
+    "asn": "48061",
+    "country_code": "RU",
+    "name": "UMA-TECH-AS",
+    "org": "Limited Liability Company GPM Digital Technologies",
+    "domain": "uma.tech"
+  },
+  {
+    "network": "89.169.93.0/24",
     "asn": "48061",
     "country_code": "RU",
     "name": "UMA-TECH-AS",
@@ -288648,6 +288768,14 @@
     "domain": "ixbt.com"
   },
   {
+    "network": "177.122.224.0/24",
+    "asn": "47577",
+    "country_code": "RU",
+    "name": "IXBT-AS",
+    "org": "Pravilnyy khosting Ltd",
+    "domain": "ixbt.com"
+  },
+  {
     "network": "91.208.84.0/24",
     "asn": "47418",
     "country_code": "RU",
@@ -293504,38 +293632,6 @@
     "domain": "pumori.ru"
   },
   {
-    "network": "91.220.170.0/24",
-    "asn": "41082",
-    "country_code": "RU",
-    "name": "URALTRANSCOM-AS",
-    "org": "Company Uraltranskom Ltd.",
-    "domain": "uraltcom.ru"
-  },
-  {
-    "network": "194.87.174.0/23",
-    "asn": "41082",
-    "country_code": "RU",
-    "name": "URALTRANSCOM-AS",
-    "org": "Company Uraltranskom Ltd.",
-    "domain": "uraltcom.ru"
-  },
-  {
-    "network": "195.19.211.0/24",
-    "asn": "41082",
-    "country_code": "RU",
-    "name": "URALTRANSCOM-AS",
-    "org": "Company Uraltranskom Ltd.",
-    "domain": "uraltcom.ru"
-  },
-  {
-    "network": "195.189.108.0/22",
-    "asn": "41082",
-    "country_code": "RU",
-    "name": "URALTRANSCOM-AS",
-    "org": "Company Uraltranskom Ltd.",
-    "domain": "uraltcom.ru"
-  },
-  {
     "network": "91.220.181.0/24",
     "asn": "52047",
     "country_code": "RU",
@@ -294081,6 +294177,14 @@
   },
   {
     "network": "91.236.51.0/24",
+    "asn": "197482",
+    "country_code": "RU",
+    "name": "DGIS",
+    "org": "DoubleGIS LLC",
+    "domain": "2gis.ru"
+  },
+  {
+    "network": "177.122.195.0/24",
     "asn": "197482",
     "country_code": "RU",
     "name": "DGIS",
@@ -307664,14 +307768,6 @@
     "domain": "mtu.ru"
   },
   {
-    "network": "178.72.115.0/24",
-    "asn": "48541",
-    "country_code": "RU",
-    "name": "NVKZ-STREAM-AS",
-    "org": "MTS PJSC",
-    "domain": "mtu.ru"
-  },
-  {
     "network": "94.229.20.0/24",
     "asn": "41938",
     "country_code": "RU",
@@ -314168,6 +314264,22 @@
     "domain": "investpr.ru"
   },
   {
+    "network": "141.133.129.0/24",
+    "asn": "210553",
+    "country_code": "RU",
+    "name": "connect-as",
+    "org": "Connecting LLC",
+    "domain": ""
+  },
+  {
+    "network": "193.3.185.0/24",
+    "asn": "210553",
+    "country_code": "RU",
+    "name": "connect-as",
+    "org": "Connecting LLC",
+    "domain": ""
+  },
+  {
     "network": "144.48.81.0/24",
     "asn": "197761",
     "country_code": "RU",
@@ -316992,14 +317104,6 @@
     "domain": "real.su"
   },
   {
-    "network": "176.100.66.0/24",
-    "asn": "49718",
-    "country_code": "RU",
-    "name": "NTS-REAL-AS",
-    "org": "Nizhnevolzhskie Telecommunication Networks Real LLC",
-    "domain": "real.su"
-  },
-  {
     "network": "176.100.68.0/22",
     "asn": "49718",
     "country_code": "RU",
@@ -319104,23 +319208,7 @@
     "domain": "ktv-spb.ru"
   },
   {
-    "network": "176.117.144.0/21",
-    "asn": "58158",
-    "country_code": "RU",
-    "name": "KTV-AS",
-    "org": "KTV Ltd.",
-    "domain": "ktv-spb.ru"
-  },
-  {
     "network": "176.117.149.0/24",
-    "asn": "58158",
-    "country_code": "RU",
-    "name": "KTV-AS",
-    "org": "KTV Ltd.",
-    "domain": "ktv-spb.ru"
-  },
-  {
-    "network": "176.117.152.0/21",
     "asn": "58158",
     "country_code": "RU",
     "name": "KTV-AS",
@@ -320537,14 +320625,6 @@
   },
   {
     "network": "178.22.42.0/24",
-    "asn": "202058",
-    "country_code": "RU",
-    "name": "PTK-AS",
-    "org": "Ekaterinburg-2000 LLC",
-    "domain": "motivtelecom.ru"
-  },
-  {
-    "network": "178.22.45.0/24",
     "asn": "202058",
     "country_code": "RU",
     "name": "PTK-AS",
@@ -325240,14 +325320,6 @@
     "domain": "plazma.vip"
   },
   {
-    "network": "217.70.5.0/24",
-    "asn": "62440",
-    "country_code": "RU",
-    "name": "PLAZMATELEKOM-AS",
-    "org": "PLAZMATELEKOM LLC",
-    "domain": "plazma.vip"
-  },
-  {
     "network": "185.35.160.0/22",
     "asn": "62450",
     "country_code": "RU",
@@ -326648,6 +326720,14 @@
     "domain": "na0.ru"
   },
   {
+    "network": "185.246.88.0/24",
+    "asn": "204576",
+    "country_code": "RU",
+    "name": "k12-servermall",
+    "org": "Denis Dmitrievich Galyamin",
+    "domain": "na0.ru"
+  },
+  {
     "network": "185.246.89.0/24",
     "asn": "204576",
     "country_code": "RU",
@@ -326657,6 +326737,14 @@
   },
   {
     "network": "185.246.90.0/24",
+    "asn": "204576",
+    "country_code": "RU",
+    "name": "k12-servermall",
+    "org": "Denis Dmitrievich Galyamin",
+    "domain": "na0.ru"
+  },
+  {
+    "network": "185.246.91.0/24",
     "asn": "204576",
     "country_code": "RU",
     "name": "k12-servermall",
@@ -327385,6 +327473,14 @@
   },
   {
     "network": "194.12.59.0/24",
+    "asn": "210028",
+    "country_code": "RU",
+    "name": "cs",
+    "org": "LLC \"Complex Systems\"",
+    "domain": "csc.ru"
+  },
+  {
+    "network": "194.12.60.0/24",
     "asn": "210028",
     "country_code": "RU",
     "name": "cs",
@@ -332384,14 +332480,6 @@
     "domain": "rdpterm.ru"
   },
   {
-    "network": "187.13.71.0/24",
-    "asn": "218952",
-    "country_code": "RU",
-    "name": "HR-LINK-AS",
-    "org": "Innovatsii v upravlenii kadrami LLC",
-    "domain": "hr-link.ru"
-  },
-  {
     "network": "188.0.0.0/19",
     "asn": "57261",
     "country_code": "RU",
@@ -334048,14 +334136,6 @@
     "domain": "tilda.ru"
   },
   {
-    "network": "193.3.185.0/24",
-    "asn": "210553",
-    "country_code": "RU",
-    "name": "connect-as",
-    "org": "Connecting LLC",
-    "domain": ""
-  },
-  {
     "network": "193.3.230.0/24",
     "asn": "212670",
     "country_code": "RU",
@@ -334854,6 +334934,14 @@
     "name": "PNTZ-AS",
     "org": "PJSC \"PIPE METALLURGICAL COMPANY\"",
     "domain": "tmk-group.com"
+  },
+  {
+    "network": "193.37.141.0/24",
+    "asn": "41762",
+    "country_code": "RU",
+    "name": "SEVNET",
+    "org": "Nikita Sergienko",
+    "domain": "sevcity.net"
   },
   {
     "network": "193.37.157.0/24",
@@ -344320,6 +344408,14 @@
     "domain": "qiwi.com"
   },
   {
+    "network": "195.189.108.0/22",
+    "asn": "41082",
+    "country_code": "RU",
+    "name": "URALTRANSCOM-AS",
+    "org": "Company Uraltranskom Ltd.",
+    "domain": "uraltcom.ru"
+  },
+  {
     "network": "195.189.222.0/24",
     "asn": "42524",
     "country_code": "RU",
@@ -349070,6 +349166,14 @@
     "name": "NET67X-Networks",
     "org": "Arseniy Likhacev",
     "domain": "as214745.ru"
+  },
+  {
+    "network": "2a10:ab80:448::/48",
+    "asn": "218609",
+    "country_code": "RU",
+    "name": "nekai-as",
+    "org": "Mukhammed Mamedov",
+    "domain": "nekai.net"
   },
   {
     "network": "2a10:ccc1:10f::/48",

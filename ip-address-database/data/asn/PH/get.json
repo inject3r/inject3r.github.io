@@ -20216,14 +20216,6 @@
     "domain": "pldt.com"
   },
   {
-    "network": "112.203.176.0/20",
-    "asn": "9299",
-    "country_code": "PH",
-    "name": "IPG-AS-AP",
-    "org": "Philippine Long Distance Telephone Co.",
-    "domain": "pldt.com"
-  },
-  {
     "network": "112.203.192.0/19",
     "asn": "9299",
     "country_code": "PH",
@@ -40208,6 +40200,14 @@
     "domain": "nayswannetwork.com"
   },
   {
+    "network": "2402:36a0::/32",
+    "asn": "154335",
+    "country_code": "PH",
+    "name": "NAYSWAN-AS-AP",
+    "org": "NAYSWAN NETWORK AND DATA SOLUTION",
+    "domain": "nayswannetwork.com"
+  },
+  {
     "network": "79.170.37.0/24",
     "asn": "45593",
     "country_code": "PH",
@@ -53840,47 +53840,7 @@
     "domain": "carsu.edu.ph"
   },
   {
-    "network": "162.4.170.0/24",
-    "asn": "154689",
-    "country_code": "PH",
-    "name": "RLINK-AS-AP",
-    "org": "R-link network and data solution",
-    "domain": "r-linkcbb.com"
-  },
-  {
     "network": "162.4.171.0/24",
-    "asn": "154689",
-    "country_code": "PH",
-    "name": "RLINK-AS-AP",
-    "org": "R-link network and data solution",
-    "domain": "r-linkcbb.com"
-  },
-  {
-    "network": "2402:5f60::/48",
-    "asn": "154689",
-    "country_code": "PH",
-    "name": "RLINK-AS-AP",
-    "org": "R-link network and data solution",
-    "domain": "r-linkcbb.com"
-  },
-  {
-    "network": "2402:5f60:1::/48",
-    "asn": "154689",
-    "country_code": "PH",
-    "name": "RLINK-AS-AP",
-    "org": "R-link network and data solution",
-    "domain": "r-linkcbb.com"
-  },
-  {
-    "network": "2402:5f60:2::/48",
-    "asn": "154689",
-    "country_code": "PH",
-    "name": "RLINK-AS-AP",
-    "org": "R-link network and data solution",
-    "domain": "r-linkcbb.com"
-  },
-  {
-    "network": "2402:5f60:3::/48",
     "asn": "154689",
     "country_code": "PH",
     "name": "RLINK-AS-AP",

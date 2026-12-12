@@ -10544,6 +10544,14 @@
     "domain": "vgccl.net"
   },
   {
+    "network": "102.89.134.0/24",
+    "asn": "29465",
+    "country_code": "NG",
+    "name": "VCG-AS",
+    "org": "MTN NIGERIA Communication limited",
+    "domain": "vgccl.net"
+  },
+  {
     "network": "102.90.0.0/24",
     "asn": "29465",
     "country_code": "NG",
@@ -15784,86 +15792,6 @@
     "domain": "tizeti.com"
   },
   {
-    "network": "102.36.160.0/22",
-    "asn": "328780",
-    "country_code": "NG",
-    "name": "Imbil-Telecom-AS",
-    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
-    "domain": "imbil.co.uk"
-  },
-  {
-    "network": "102.206.200.0/24",
-    "asn": "328780",
-    "country_code": "NG",
-    "name": "Imbil-Telecom-AS",
-    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
-    "domain": "imbil.co.uk"
-  },
-  {
-    "network": "102.206.201.0/24",
-    "asn": "328780",
-    "country_code": "NG",
-    "name": "Imbil-Telecom-AS",
-    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
-    "domain": "imbil.co.uk"
-  },
-  {
-    "network": "102.206.202.0/24",
-    "asn": "328780",
-    "country_code": "NG",
-    "name": "Imbil-Telecom-AS",
-    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
-    "domain": "imbil.co.uk"
-  },
-  {
-    "network": "102.206.203.0/24",
-    "asn": "328780",
-    "country_code": "NG",
-    "name": "Imbil-Telecom-AS",
-    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
-    "domain": "imbil.co.uk"
-  },
-  {
-    "network": "102.220.212.0/22",
-    "asn": "328780",
-    "country_code": "NG",
-    "name": "Imbil-Telecom-AS",
-    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
-    "domain": "imbil.co.uk"
-  },
-  {
-    "network": "102.221.84.0/24",
-    "asn": "328780",
-    "country_code": "NG",
-    "name": "Imbil-Telecom-AS",
-    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
-    "domain": "imbil.co.uk"
-  },
-  {
-    "network": "102.221.85.0/24",
-    "asn": "328780",
-    "country_code": "NG",
-    "name": "Imbil-Telecom-AS",
-    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
-    "domain": "imbil.co.uk"
-  },
-  {
-    "network": "102.221.86.0/24",
-    "asn": "328780",
-    "country_code": "NG",
-    "name": "Imbil-Telecom-AS",
-    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
-    "domain": "imbil.co.uk"
-  },
-  {
-    "network": "102.221.87.0/24",
-    "asn": "328780",
-    "country_code": "NG",
-    "name": "Imbil-Telecom-AS",
-    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
-    "domain": "imbil.co.uk"
-  },
-  {
     "network": "102.36.160.0/24",
     "asn": "328528",
     "country_code": "NG",
@@ -16270,14 +16198,6 @@
     "name": "Brainshare-Technologies-AS",
     "org": "Brainshare Technologies and Services Nigeria Limited",
     "domain": "brainshare.ng"
-  },
-  {
-    "network": "102.128.192.0/18",
-    "asn": "328419",
-    "country_code": "NG",
-    "name": "Bayero-University-AS",
-    "org": "Bayero University",
-    "domain": "buk.edu.ng"
   },
   {
     "network": "102.130.52.0/24",
@@ -17160,6 +17080,78 @@
     "domain": "fbnquestmb.com"
   },
   {
+    "network": "102.206.200.0/24",
+    "asn": "328780",
+    "country_code": "NG",
+    "name": "Imbil-Telecom-AS",
+    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
+    "domain": "imbil.co.uk"
+  },
+  {
+    "network": "102.206.201.0/24",
+    "asn": "328780",
+    "country_code": "NG",
+    "name": "Imbil-Telecom-AS",
+    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
+    "domain": "imbil.co.uk"
+  },
+  {
+    "network": "102.206.202.0/24",
+    "asn": "328780",
+    "country_code": "NG",
+    "name": "Imbil-Telecom-AS",
+    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
+    "domain": "imbil.co.uk"
+  },
+  {
+    "network": "102.206.203.0/24",
+    "asn": "328780",
+    "country_code": "NG",
+    "name": "Imbil-Telecom-AS",
+    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
+    "domain": "imbil.co.uk"
+  },
+  {
+    "network": "102.220.212.0/22",
+    "asn": "328780",
+    "country_code": "NG",
+    "name": "Imbil-Telecom-AS",
+    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
+    "domain": "imbil.co.uk"
+  },
+  {
+    "network": "102.221.84.0/24",
+    "asn": "328780",
+    "country_code": "NG",
+    "name": "Imbil-Telecom-AS",
+    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
+    "domain": "imbil.co.uk"
+  },
+  {
+    "network": "102.221.85.0/24",
+    "asn": "328780",
+    "country_code": "NG",
+    "name": "Imbil-Telecom-AS",
+    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
+    "domain": "imbil.co.uk"
+  },
+  {
+    "network": "102.221.86.0/24",
+    "asn": "328780",
+    "country_code": "NG",
+    "name": "Imbil-Telecom-AS",
+    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
+    "domain": "imbil.co.uk"
+  },
+  {
+    "network": "102.221.87.0/24",
+    "asn": "328780",
+    "country_code": "NG",
+    "name": "Imbil-Telecom-AS",
+    "org": "IMBIL TELECOM SOLUTIONS NIG. LTD",
+    "domain": "imbil.co.uk"
+  },
+  {
     "network": "102.207.116.0/22",
     "asn": "329511",
     "country_code": "NG",
@@ -17270,6 +17262,14 @@
     "name": "Vitel-Wireless",
     "org": "Vitel Wireless Limited",
     "domain": "vitelwireless.com"
+  },
+  {
+    "network": "102.208.223.0/24",
+    "asn": "329441",
+    "country_code": "NG",
+    "name": "FZX-Media",
+    "org": "FZX Media Consulting Limited",
+    "domain": "fzxmedia.com.ng"
   },
   {
     "network": "102.209.190.0/24",
@@ -17721,14 +17721,6 @@
   },
   {
     "network": "102.216.10.0/23",
-    "asn": "329057",
-    "country_code": "NG",
-    "name": "Smart-City-Tech",
-    "org": "Smart City Technology Company Ltd",
-    "domain": "smartciti.com.ng"
-  },
-  {
-    "network": "2c0f:7c0::/32",
     "asn": "329057",
     "country_code": "NG",
     "name": "Smart-City-Tech",
@@ -22648,14 +22640,6 @@
     "domain": "airtel.com.ng"
   },
   {
-    "network": "197.214.56.0/24",
-    "asn": "36873",
-    "country_code": "NG",
-    "name": "VNL1-AS",
-    "org": "Airtel Networks Limited",
-    "domain": "airtel.com.ng"
-  },
-  {
     "network": "197.214.58.0/24",
     "asn": "36873",
     "country_code": "NG",
@@ -24238,6 +24222,14 @@
     "name": "Union_Bank",
     "org": "UNION BANK OF NIGERIA PLC",
     "domain": "unionbankng.com"
+  },
+  {
+    "network": "196.6.216.0/23",
+    "asn": "327953",
+    "country_code": "NG",
+    "name": "ABUJA-ELECTRIC",
+    "org": "ABUJA ELECTRICITY DISTRIBUTION PLC",
+    "domain": "abujaelectricity.com"
   },
   {
     "network": "196.10.231.0/24",
