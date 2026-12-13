@@ -202872,14 +202872,6 @@
     "domain": "nkn.in"
   },
   {
-    "network": "2405:8a00:20e2::/48",
-    "asn": "55824",
-    "country_code": "IN",
-    "name": "NKN-CORE-NW",
-    "org": "National Knowledge Network",
-    "domain": "nkn.in"
-  },
-  {
     "network": "2405:8a00:20e3::/48",
     "asn": "55824",
     "country_code": "IN",
@@ -202913,14 +202905,6 @@
   },
   {
     "network": "2405:8a00:20e8::/48",
-    "asn": "55824",
-    "country_code": "IN",
-    "name": "NKN-CORE-NW",
-    "org": "National Knowledge Network",
-    "domain": "nkn.in"
-  },
-  {
-    "network": "2405:8a00:20f3::/48",
     "asn": "55824",
     "country_code": "IN",
     "name": "NKN-CORE-NW",
@@ -299280,6 +299264,38 @@
     "domain": ""
   },
   {
+    "network": "2401:4900:d300::/44",
+    "asn": "45609",
+    "country_code": "IN",
+    "name": "BHARTI-MOBILITY-AS-AP",
+    "org": "Bharti Airtel Limited",
+    "domain": ""
+  },
+  {
+    "network": "2401:4900:d310::/44",
+    "asn": "45609",
+    "country_code": "IN",
+    "name": "BHARTI-MOBILITY-AS-AP",
+    "org": "Bharti Airtel Limited",
+    "domain": ""
+  },
+  {
+    "network": "2401:4900:d320::/44",
+    "asn": "45609",
+    "country_code": "IN",
+    "name": "BHARTI-MOBILITY-AS-AP",
+    "org": "Bharti Airtel Limited",
+    "domain": ""
+  },
+  {
+    "network": "2401:4900:d330::/44",
+    "asn": "45609",
+    "country_code": "IN",
+    "name": "BHARTI-MOBILITY-AS-AP",
+    "org": "Bharti Airtel Limited",
+    "domain": ""
+  },
+  {
     "network": "2401:4900:d800::/44",
     "asn": "45609",
     "country_code": "IN",
@@ -320297,30 +320313,6 @@
   },
   {
     "network": "2401:4900:8856::/47",
-    "asn": "24560",
-    "country_code": "IN",
-    "name": "AIRTELBROADBAND-AS-AP",
-    "org": "Bharti Airtel Limited",
-    "domain": "airtel.com"
-  },
-  {
-    "network": "2401:4900:8858::/48",
-    "asn": "24560",
-    "country_code": "IN",
-    "name": "AIRTELBROADBAND-AS-AP",
-    "org": "Bharti Airtel Limited",
-    "domain": "airtel.com"
-  },
-  {
-    "network": "2401:4900:8859::/48",
-    "asn": "24560",
-    "country_code": "IN",
-    "name": "AIRTELBROADBAND-AS-AP",
-    "org": "Bharti Airtel Limited",
-    "domain": "airtel.com"
-  },
-  {
-    "network": "2401:4900:885a::/47",
     "asn": "24560",
     "country_code": "IN",
     "name": "AIRTELBROADBAND-AS-AP",
@@ -363361,14 +363353,6 @@
   },
   {
     "network": "203.223.191.0/24",
-    "asn": "45536",
-    "country_code": "IN",
-    "name": "READYLINK-AS-AP",
-    "org": "Readylink Internet Services Limited",
-    "domain": "readylink.in"
-  },
-  {
-    "network": "2405:e8c0::/32",
     "asn": "45536",
     "country_code": "IN",
     "name": "READYLINK-AS-AP",
@@ -437141,7 +437125,7 @@
     "country_code": "IN",
     "name": "AATTIZEN-AS-IN",
     "org": "AATTIZEN TELECOM PRIVATE LIMITED",
-    "domain": ""
+    "domain": "aattizen.net"
   },
   {
     "network": "103.48.2.0/24",
@@ -437149,7 +437133,7 @@
     "country_code": "IN",
     "name": "AATTIZEN-AS-IN",
     "org": "AATTIZEN TELECOM PRIVATE LIMITED",
-    "domain": ""
+    "domain": "aattizen.net"
   },
   {
     "network": "103.48.3.0/24",
@@ -437157,7 +437141,7 @@
     "country_code": "IN",
     "name": "AATTIZEN-AS-IN",
     "org": "AATTIZEN TELECOM PRIVATE LIMITED",
-    "domain": ""
+    "domain": "aattizen.net"
   },
   {
     "network": "103.71.112.0/24",
@@ -437165,7 +437149,7 @@
     "country_code": "IN",
     "name": "AATTIZEN-AS-IN",
     "org": "AATTIZEN TELECOM PRIVATE LIMITED",
-    "domain": ""
+    "domain": "aattizen.net"
   },
   {
     "network": "103.71.113.0/24",
@@ -437173,7 +437157,7 @@
     "country_code": "IN",
     "name": "AATTIZEN-AS-IN",
     "org": "AATTIZEN TELECOM PRIVATE LIMITED",
-    "domain": ""
+    "domain": "aattizen.net"
   },
   {
     "network": "103.137.112.0/24",
@@ -437181,7 +437165,7 @@
     "country_code": "IN",
     "name": "AATTIZEN-AS-IN",
     "org": "AATTIZEN TELECOM PRIVATE LIMITED",
-    "domain": ""
+    "domain": "aattizen.net"
   },
   {
     "network": "103.137.113.0/24",
@@ -437189,7 +437173,7 @@
     "country_code": "IN",
     "name": "AATTIZEN-AS-IN",
     "org": "AATTIZEN TELECOM PRIVATE LIMITED",
-    "domain": ""
+    "domain": "aattizen.net"
   },
   {
     "network": "103.153.224.0/24",
@@ -437197,7 +437181,7 @@
     "country_code": "IN",
     "name": "AATTIZEN-AS-IN",
     "org": "AATTIZEN TELECOM PRIVATE LIMITED",
-    "domain": ""
+    "domain": "aattizen.net"
   },
   {
     "network": "103.153.225.0/24",
@@ -437205,7 +437189,7 @@
     "country_code": "IN",
     "name": "AATTIZEN-AS-IN",
     "org": "AATTIZEN TELECOM PRIVATE LIMITED",
-    "domain": ""
+    "domain": "aattizen.net"
   },
   {
     "network": "163.52.46.0/24",
@@ -437213,7 +437197,7 @@
     "country_code": "IN",
     "name": "AATTIZEN-AS-IN",
     "org": "AATTIZEN TELECOM PRIVATE LIMITED",
-    "domain": ""
+    "domain": "aattizen.net"
   },
   {
     "network": "163.52.47.0/24",
@@ -437221,7 +437205,7 @@
     "country_code": "IN",
     "name": "AATTIZEN-AS-IN",
     "org": "AATTIZEN TELECOM PRIVATE LIMITED",
-    "domain": ""
+    "domain": "aattizen.net"
   },
   {
     "network": "2404:de40::/32",
@@ -437229,7 +437213,7 @@
     "country_code": "IN",
     "name": "AATTIZEN-AS-IN",
     "org": "AATTIZEN TELECOM PRIVATE LIMITED",
-    "domain": ""
+    "domain": "aattizen.net"
   },
   {
     "network": "103.48.44.0/24",
@@ -443136,14 +443120,6 @@
     "domain": "ashokanetsol.com"
   },
   {
-    "network": "2001:df2:6a40::/48",
-    "asn": "141277",
-    "country_code": "IN",
-    "name": "ANPL",
-    "org": "Ashoka Netsol Private Limited",
-    "domain": "ashokanetsol.com"
-  },
-  {
     "network": "103.66.48.0/24",
     "asn": "135234",
     "country_code": "IN",
@@ -446577,14 +446553,6 @@
   },
   {
     "network": "165.101.139.0/24",
-    "asn": "135702",
-    "country_code": "IN",
-    "name": "ATRINM-AS",
-    "org": "Atri Networks And Media Pvt Ltd",
-    "domain": "netron.in"
-  },
-  {
-    "network": "2406:6440::/32",
     "asn": "135702",
     "country_code": "IN",
     "name": "ATRINM-AS",
@@ -473136,6 +473104,14 @@
     "domain": "onremote.in"
   },
   {
+    "network": "2001:df2:6a40::/48",
+    "asn": "151732",
+    "country_code": "IN",
+    "name": "ORTEL-AS-IN",
+    "org": "NIXI",
+    "domain": "onremote.in"
+  },
+  {
     "network": "2001:df4:5c40::/48",
     "asn": "151732",
     "country_code": "IN",
@@ -493889,6 +493865,14 @@
   },
   {
     "network": "103.204.45.0/24",
+    "asn": "152566",
+    "country_code": "IN",
+    "name": "ABNISPNET-AS-IN",
+    "org": "NIXI",
+    "domain": "nixi.in"
+  },
+  {
+    "network": "2401:3ce0::/32",
     "asn": "152566",
     "country_code": "IN",
     "name": "ABNISPNET-AS-IN",
