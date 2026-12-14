@@ -6630,7 +6630,19 @@
     "country_name": "Brazil"
   },
   {
-    "network": "38.213.112.0/21",
+    "network": "38.213.112.0/22",
+    "continent_code": "SA",
+    "country_code": "BR",
+    "country_name": "Brazil"
+  },
+  {
+    "network": "38.213.117.0/24",
+    "continent_code": "SA",
+    "country_code": "BR",
+    "country_name": "Brazil"
+  },
+  {
+    "network": "38.213.118.0/23",
     "continent_code": "SA",
     "country_code": "BR",
     "country_name": "Brazil"
@@ -6643,12 +6655,6 @@
   },
   {
     "network": "38.213.176.0/22",
-    "continent_code": "SA",
-    "country_code": "BR",
-    "country_name": "Brazil"
-  },
-  {
-    "network": "38.213.180.0/24",
     "continent_code": "SA",
     "country_code": "BR",
     "country_name": "Brazil"
@@ -55416,12 +55422,6 @@
     "country_name": "Brazil"
   },
   {
-    "network": "185.47.143.0/24",
-    "continent_code": "SA",
-    "country_code": "BR",
-    "country_name": "Brazil"
-  },
-  {
     "network": "185.50.104.0/22",
     "continent_code": "SA",
     "country_code": "BR",
@@ -68340,7 +68340,13 @@
     "country_name": "Brazil"
   },
   {
-    "network": "206.62.96.0/22",
+    "network": "206.62.96.0/24",
+    "continent_code": "SA",
+    "country_code": "BR",
+    "country_name": "Brazil"
+  },
+  {
+    "network": "206.62.98.0/23",
     "continent_code": "SA",
     "country_code": "BR",
     "country_name": "Brazil"
@@ -68353,12 +68359,6 @@
   },
   {
     "network": "206.62.102.0/24",
-    "continent_code": "SA",
-    "country_code": "BR",
-    "country_name": "Brazil"
-  },
-  {
-    "network": "206.62.113.0/24",
     "continent_code": "SA",
     "country_code": "BR",
     "country_name": "Brazil"
@@ -134058,6 +134058,12 @@
     "country_name": "Brazil"
   },
   {
+    "network": "2620:4d:4010::/48",
+    "continent_code": "SA",
+    "country_code": "BR",
+    "country_name": "Brazil"
+  },
+  {
     "network": "2620:4d:4038::/48",
     "continent_code": "SA",
     "country_code": "BR",
@@ -134065,6 +134071,12 @@
   },
   {
     "network": "2620:4d:4040::/48",
+    "continent_code": "SA",
+    "country_code": "BR",
+    "country_name": "Brazil"
+  },
+  {
+    "network": "2620:4d:40ef::/48",
     "continent_code": "SA",
     "country_code": "BR",
     "country_name": "Brazil"
@@ -167527,6 +167539,12 @@
   },
   {
     "network": "2804:5330:3::200/119",
+    "continent_code": "SA",
+    "country_code": "BR",
+    "country_name": "Brazil"
+  },
+  {
+    "network": "2001:5a0:f00:500::/120",
     "continent_code": "SA",
     "country_code": "BR",
     "country_name": "Brazil"
