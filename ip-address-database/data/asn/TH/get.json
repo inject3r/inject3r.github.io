@@ -80360,6 +80360,14 @@
     "domain": ""
   },
   {
+    "network": "2403:6200:8832::/48",
+    "asn": "138524",
+    "country_code": "TH",
+    "name": "AWN-CO-LTD-AS-AP",
+    "org": "ADVANCED WIRELESS NETWORK COMPANY LIMITED",
+    "domain": ""
+  },
+  {
     "network": "2403:6200:8833::/48",
     "asn": "138524",
     "country_code": "TH",
@@ -80368,7 +80376,23 @@
     "domain": ""
   },
   {
+    "network": "2403:6200:8834::/48",
+    "asn": "138524",
+    "country_code": "TH",
+    "name": "AWN-CO-LTD-AS-AP",
+    "org": "ADVANCED WIRELESS NETWORK COMPANY LIMITED",
+    "domain": ""
+  },
+  {
     "network": "2403:6200:8836::/48",
+    "asn": "138524",
+    "country_code": "TH",
+    "name": "AWN-CO-LTD-AS-AP",
+    "org": "ADVANCED WIRELESS NETWORK COMPANY LIMITED",
+    "domain": ""
+  },
+  {
+    "network": "2403:6200:8838::/48",
     "asn": "138524",
     "country_code": "TH",
     "name": "AWN-CO-LTD-AS-AP",
@@ -94664,22 +94688,6 @@
     "domain": "cng.co.th"
   },
   {
-    "network": "2001:df6:3480::/48",
-    "asn": "150787",
-    "country_code": "TH",
-    "name": "CGCL-AS",
-    "org": "CHANNEL G COMPANY LIMITED",
-    "domain": "cng.co.th"
-  },
-  {
-    "network": "2001:df6:3481::/48",
-    "asn": "150787",
-    "country_code": "TH",
-    "name": "CGCL-AS",
-    "org": "CHANNEL G COMPANY LIMITED",
-    "domain": "cng.co.th"
-  },
-  {
     "network": "103.164.85.0/24",
     "asn": "136906",
     "country_code": "TH",
@@ -105968,7 +105976,31 @@
     "domain": "dtac.co.th"
   },
   {
+    "network": "2001:df6:3481::/48",
+    "asn": "141780",
+    "country_code": "TH",
+    "name": "CGCL-AS-AP",
+    "org": "CHANNEL G COMPANY LIMITED",
+    "domain": "cng.co.th"
+  },
+  {
     "network": "2a02:f240::/29",
+    "asn": "401819",
+    "country_code": "TH",
+    "name": "ESKER-BROAD",
+    "org": "Esker Broadband LLC",
+    "domain": "eskerbroadband.org"
+  },
+  {
+    "network": "2a02:f240::/30",
+    "asn": "401819",
+    "country_code": "TH",
+    "name": "ESKER-BROAD",
+    "org": "Esker Broadband LLC",
+    "domain": "eskerbroadband.org"
+  },
+  {
+    "network": "2a02:f244::/30",
     "asn": "401819",
     "country_code": "TH",
     "name": "ESKER-BROAD",
@@ -105984,7 +106016,39 @@
     "domain": "eskerbroadband.org"
   },
   {
+    "network": "2a04:3e80::/30",
+    "asn": "401819",
+    "country_code": "TH",
+    "name": "ESKER-BROAD",
+    "org": "Esker Broadband LLC",
+    "domain": "eskerbroadband.org"
+  },
+  {
+    "network": "2a04:3e84::/30",
+    "asn": "401819",
+    "country_code": "TH",
+    "name": "ESKER-BROAD",
+    "org": "Esker Broadband LLC",
+    "domain": "eskerbroadband.org"
+  },
+  {
     "network": "2a05:13c0::/29",
+    "asn": "401819",
+    "country_code": "TH",
+    "name": "ESKER-BROAD",
+    "org": "Esker Broadband LLC",
+    "domain": "eskerbroadband.org"
+  },
+  {
+    "network": "2a05:13c0::/30",
+    "asn": "401819",
+    "country_code": "TH",
+    "name": "ESKER-BROAD",
+    "org": "Esker Broadband LLC",
+    "domain": "eskerbroadband.org"
+  },
+  {
+    "network": "2a05:13c4::/30",
     "asn": "401819",
     "country_code": "TH",
     "name": "ESKER-BROAD",
@@ -106000,7 +106064,39 @@
     "domain": "eskerbroadband.org"
   },
   {
+    "network": "2a05:b480::/30",
+    "asn": "401819",
+    "country_code": "TH",
+    "name": "ESKER-BROAD",
+    "org": "Esker Broadband LLC",
+    "domain": "eskerbroadband.org"
+  },
+  {
+    "network": "2a05:b484::/30",
+    "asn": "401819",
+    "country_code": "TH",
+    "name": "ESKER-BROAD",
+    "org": "Esker Broadband LLC",
+    "domain": "eskerbroadband.org"
+  },
+  {
     "network": "2a06:8240::/29",
+    "asn": "401819",
+    "country_code": "TH",
+    "name": "ESKER-BROAD",
+    "org": "Esker Broadband LLC",
+    "domain": "eskerbroadband.org"
+  },
+  {
+    "network": "2a06:8240::/30",
+    "asn": "401819",
+    "country_code": "TH",
+    "name": "ESKER-BROAD",
+    "org": "Esker Broadband LLC",
+    "domain": "eskerbroadband.org"
+  },
+  {
+    "network": "2a06:8244::/30",
     "asn": "401819",
     "country_code": "TH",
     "name": "ESKER-BROAD",
@@ -106016,12 +106112,20 @@
     "domain": "eskerbroadband.org"
   },
   {
-    "network": "2a0c:9a40:e030::/48",
-    "asn": "218811",
+    "network": "2a06:9ec0::/30",
+    "asn": "401819",
     "country_code": "TH",
-    "name": "Tangnipatjinda",
-    "org": "Peeraboon Tangnipatjinda",
-    "domain": "as218811.net"
+    "name": "ESKER-BROAD",
+    "org": "Esker Broadband LLC",
+    "domain": "eskerbroadband.org"
+  },
+  {
+    "network": "2a06:9ec4::/30",
+    "asn": "401819",
+    "country_code": "TH",
+    "name": "ESKER-BROAD",
+    "org": "Esker Broadband LLC",
+    "domain": "eskerbroadband.org"
   },
   {
     "network": "2a0e:b107:760::/44",
