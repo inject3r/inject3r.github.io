@@ -23024,6 +23024,14 @@
     "domain": "bestlink.in.ua"
   },
   {
+    "network": "2a11:aa00::/29",
+    "asn": "50012",
+    "country_code": "UA",
+    "name": "BESTLINK-AS",
+    "org": "LLC \"BEST-LINK\"",
+    "domain": "bestlink.in.ua"
+  },
+  {
     "network": "31.129.240.0/22",
     "asn": "56716",
     "country_code": "UA",
@@ -75076,16 +75084,16 @@
     "asn": "35586",
     "country_code": "UA",
     "name": "VOM",
-    "org": "VOLYN OPTICAL NETWORKS LLC",
-    "domain": "vom.lutsk.ua"
+    "org": "VOM network LLC",
+    "domain": "ukr.net"
   },
   {
     "network": "185.183.92.0/22",
     "asn": "35586",
     "country_code": "UA",
     "name": "VOM",
-    "org": "VOLYN OPTICAL NETWORKS LLC",
-    "domain": "vom.lutsk.ua"
+    "org": "VOM network LLC",
+    "domain": "ukr.net"
   },
   {
     "network": "94.131.214.0/24",
@@ -75164,7 +75172,7 @@
     "asn": "204455",
     "country_code": "UA",
     "name": "DC-LINK-AS",
-    "org": "TOV DC-Link",
+    "org": "\"DC-LINK PLUS\" LLC",
     "domain": "dclink.com.ua"
   },
   {
@@ -80137,6 +80145,22 @@
   },
   {
     "network": "185.121.111.0/24",
+    "asn": "64418",
+    "country_code": "UA",
+    "name": "VI-PORT-AS",
+    "org": "VI-PORT LLC",
+    "domain": "vi-port.com.ua"
+  },
+  {
+    "network": "2406:9d40:104::/48",
+    "asn": "64418",
+    "country_code": "UA",
+    "name": "VI-PORT-AS",
+    "org": "VI-PORT LLC",
+    "domain": "vi-port.com.ua"
+  },
+  {
+    "network": "2406:9d40:105::/48",
     "asn": "64418",
     "country_code": "UA",
     "name": "VI-PORT-AS",
@@ -88656,6 +88680,14 @@
     "domain": "as35213.com"
   },
   {
+    "network": "2001:678:135c::/48",
+    "asn": "215715",
+    "country_code": "UA",
+    "name": "AS-VSUA",
+    "org": "Valerii Solodovichenko",
+    "domain": "vs.co.ua"
+  },
+  {
     "network": "2001:678:1398::/48",
     "asn": "218351",
     "country_code": "UA",
@@ -89147,7 +89179,7 @@
     "network": "2a10:ab80:3ef::/48",
     "asn": "219431",
     "country_code": "UA",
-    "name": "MANEKO-AS",
+    "name": "TORII-AS",
     "org": "Artur Dibrova",
     "domain": "webstealing.cc"
   },
@@ -89310,13 +89342,5 @@
     "name": "Lynqia",
     "org": "Daniil Koval",
     "domain": "lynqia.dev"
-  },
-  {
-    "network": "2a14:7581:9f30::/44",
-    "asn": "216386",
-    "country_code": "UA",
-    "name": "CARIBIAN-AS",
-    "org": "Aleksandr Kuznetsov",
-    "domain": "firefox.com"
   }
 ]

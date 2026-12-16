@@ -1380,13 +1380,13 @@
     "country_name": "Azerbaijan"
   },
   {
-    "network": "154.219.84.0/22",
+    "network": "154.219.84.0/24",
     "continent_code": "AS",
     "country_code": "AZ",
     "country_name": "Azerbaijan"
   },
   {
-    "network": "154.219.88.0/23",
+    "network": "154.219.87.0/24",
     "continent_code": "AS",
     "country_code": "AZ",
     "country_name": "Azerbaijan"
@@ -8563,6 +8563,12 @@
   },
   {
     "network": "2a04:4e41:5609::/48",
+    "continent_code": "AS",
+    "country_code": "AZ",
+    "country_name": "Azerbaijan"
+  },
+  {
+    "network": "2a06:9801:348b::/48",
     "continent_code": "AS",
     "country_code": "AZ",
     "country_name": "Azerbaijan"

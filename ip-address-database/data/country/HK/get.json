@@ -4980,7 +4980,13 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "38.181.0.0/18",
+    "network": "38.181.0.0/19",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "38.181.32.0/21",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -6985,12 +6991,6 @@
   },
   {
     "network": "43.241.42.48/32",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "43.241.43.40/31",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -11059,6 +11059,12 @@
   },
   {
     "network": "45.248.68.0/22",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "45.248.202.0/24",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -16128,7 +16134,19 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "63.220.193.176/28",
+    "network": "63.220.193.178/31",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "63.220.193.180/30",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "63.220.193.184/29",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -24150,12 +24168,6 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "80.89.1.0/24",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
     "network": "80.97.46.0/24",
     "continent_code": "AS",
     "country_code": "HK",
@@ -24372,12 +24384,6 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "82.24.68.0/24",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
     "network": "82.24.105.0/24",
     "continent_code": "AS",
     "country_code": "HK",
@@ -24385,12 +24391,6 @@
   },
   {
     "network": "82.24.127.0/24",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "82.24.145.0/24",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -44328,6 +44328,12 @@
     "country_name": "Hong Kong"
   },
   {
+    "network": "144.225.163.0/24",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
     "network": "144.230.0.0/19",
     "continent_code": "AS",
     "country_code": "HK",
@@ -45151,6 +45157,12 @@
   },
   {
     "network": "149.174.26.0/23",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "149.245.248.80/28",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -48210,36 +48222,6 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "154.86.128.0/20",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "154.86.144.0/21",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "154.86.152.0/22",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "154.86.158.0/23",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "154.86.160.0/19",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
     "network": "154.88.4.0/22",
     "continent_code": "AS",
     "country_code": "HK",
@@ -49422,12 +49404,6 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "154.212.64.0/18",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
     "network": "154.212.128.0/21",
     "continent_code": "AS",
     "country_code": "HK",
@@ -49542,12 +49518,6 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "154.215.128.0/18",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
     "network": "154.216.2.0/23",
     "continent_code": "AS",
     "country_code": "HK",
@@ -49608,6 +49578,12 @@
     "country_name": "Hong Kong"
   },
   {
+    "network": "154.219.88.0/24",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
     "network": "154.219.96.0/20",
     "continent_code": "AS",
     "country_code": "HK",
@@ -49615,12 +49591,6 @@
   },
   {
     "network": "154.219.112.0/21",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "154.219.128.0/18",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -50436,13 +50406,7 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "156.225.5.0/24",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "156.225.6.0/23",
+    "network": "156.225.4.0/22",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -55482,6 +55446,12 @@
     "country_name": "Hong Kong"
   },
   {
+    "network": "173.82.149.0/24",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
     "network": "173.82.208.0/24",
     "continent_code": "AS",
     "country_code": "HK",
@@ -55848,7 +55818,7 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "177.29.252.0/22",
+    "network": "177.29.254.0/23",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -55896,37 +55866,13 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "177.122.229.0/24",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
     "network": "177.122.230.0/23",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
   },
   {
-    "network": "177.122.232.0/24",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "177.122.241.0/24",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
     "network": "177.122.242.0/23",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "177.166.21.0/24",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -55956,19 +55902,7 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "177.166.74.0/24",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
     "network": "177.166.76.0/23",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "177.166.78.0/24",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -57054,7 +56988,37 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "180.87.146.128/25",
+    "network": "180.87.146.128/26",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "180.87.146.192/29",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "180.87.146.200/30",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "180.87.146.204/31",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "180.87.146.208/28",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "180.87.146.224/27",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -57091,12 +57055,6 @@
   },
   {
     "network": "180.87.153.0/24",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "180.87.156.184/31",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -57198,31 +57156,7 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "180.87.168.0/27",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "180.87.168.32/29",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "180.87.168.40/30",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "180.87.168.48/28",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "180.87.168.64/26",
+    "network": "180.87.168.0/25",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -57252,7 +57186,19 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "180.87.168.224/28",
+    "network": "180.87.168.224/30",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "180.87.168.230/31",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "180.87.168.232/29",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -57282,13 +57228,7 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "180.87.185.128/30",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "180.87.185.132/31",
+    "network": "180.87.185.128/29",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -58633,12 +58573,6 @@
   },
   {
     "network": "185.202.103.0/24",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "185.202.222.0/24",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -61903,6 +61837,12 @@
   },
   {
     "network": "193.176.211.0/24",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "193.177.220.0/24",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -69120,12 +69060,6 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "202.155.120.0/24",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
     "network": "202.155.141.0/24",
     "continent_code": "AS",
     "country_code": "HK",
@@ -72774,13 +72708,7 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "206.44.197.0/24",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "206.44.198.0/23",
+    "network": "206.44.196.0/22",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -75775,6 +75703,12 @@
   },
   {
     "network": "216.250.104.0/21",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "216.254.2.0/24",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -84072,12 +84006,6 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "2401:47c0:1400::/38",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
     "network": "2401:47c0:1800::/38",
     "continent_code": "AS",
     "country_code": "HK",
@@ -84931,6 +84859,12 @@
   },
   {
     "network": "2401:47c0:1000::/39",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "2401:47c0:1400::/39",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -85891,6 +85825,12 @@
   },
   {
     "network": "2401:47c0:1300::/40",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "2401:47c0:1600::/40",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -101256,12 +101196,6 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "2001:470:6931::/48",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
     "network": "2001:470:69ab::/48",
     "continent_code": "AS",
     "country_code": "HK",
@@ -104940,6 +104874,18 @@
     "country_name": "Hong Kong"
   },
   {
+    "network": "2401:af20:dfd1::/48",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "2401:af20:dfd7::/48",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
     "network": "2401:af20:dfdd::/48",
     "continent_code": "AS",
     "country_code": "HK",
@@ -106620,6 +106566,12 @@
     "country_name": "Hong Kong"
   },
   {
+    "network": "2602:f7c1:8::/48",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
     "network": "2602:f7c8:50e::/48",
     "continent_code": "AS",
     "country_code": "HK",
@@ -107731,6 +107683,12 @@
   },
   {
     "network": "2a06:9801:1501::/48",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "2a06:9801:343c::/48",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -108936,13 +108894,19 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "2a12:3fc2:dfcd::/48",
+    "network": "2a12:3fc2:dfcf::/48",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
   },
   {
-    "network": "2a12:3fc2:dfcf::/48",
+    "network": "2a12:3fc2:dfd1::/48",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "2a12:3fc2:dfd7::/48",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -111324,6 +111288,12 @@
     "country_name": "Hong Kong"
   },
   {
+    "network": "2001:678:1468:600::/56",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
     "network": "2001:d80:11c0::/56",
     "continent_code": "AS",
     "country_code": "HK",
@@ -111871,12 +111841,6 @@
   },
   {
     "network": "2a0e:4003:bb79:ff00::/56",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "2a0e:8f02:f03d:1600::/56",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -115584,12 +115548,6 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "2001:470:8:5c6::/64",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
     "network": "2001:470:8:5f1::/64",
     "continent_code": "AS",
     "country_code": "HK",
@@ -117667,6 +117625,24 @@
   },
   {
     "network": "2001:470:19:7b0::/64",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "2001:470:19:7bc::/64",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "2001:470:19:7be::/64",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "2001:470:19:7c0::/64",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -121260,6 +121236,12 @@
     "country_name": "Hong Kong"
   },
   {
+    "network": "2001:470:1f2b:76::/64",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
     "network": "2001:470:1f2b:176::/64",
     "continent_code": "AS",
     "country_code": "HK",
@@ -122797,12 +122779,6 @@
   },
   {
     "network": "2a09:bac0:1000:18f7::/64",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "2a09:bac0:1000:1950::/64",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -130440,12 +130416,6 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "2405:2000:a01:1::/123",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
     "network": "2400:8800:f000:1::20/124",
     "continent_code": "AS",
     "country_code": "HK",
@@ -130603,6 +130573,12 @@
   },
   {
     "network": "2404:7ac0:6b4:2041:2000:3430:2333:3320/124",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "2405:2000:a01:1::10/124",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -130777,6 +130753,12 @@
   },
   {
     "network": "2404:7ac0:6b4:2041:2000:3430:2333:3338/125",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "2405:2000:a01:1::8/125",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -131173,6 +131155,12 @@
   },
   {
     "network": "2404:7ac0:6b4:2041:2000:3430:2333:3334/126",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "2405:2000:a01:1::/126",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -132066,13 +132054,7 @@
     "country_name": "Hong Kong"
   },
   {
-    "network": "2405:2000:b00:1::2/127",
-    "continent_code": "AS",
-    "country_code": "HK",
-    "country_name": "Hong Kong"
-  },
-  {
-    "network": "2405:2000:2300::10/127",
+    "network": "2405:2000:a01:1::6/127",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"
@@ -133795,6 +133777,12 @@
   },
   {
     "network": "2a0b:4342:64::6/128",
+    "continent_code": "AS",
+    "country_code": "HK",
+    "country_name": "Hong Kong"
+  },
+  {
+    "network": "2a0f:1cc5:10::4/128",
     "continent_code": "AS",
     "country_code": "HK",
     "country_name": "Hong Kong"

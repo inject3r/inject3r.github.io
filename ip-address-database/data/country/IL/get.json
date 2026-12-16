@@ -2328,12 +2328,6 @@
     "country_name": "Israel"
   },
   {
-    "network": "45.192.254.0/23",
-    "continent_code": "AS",
-    "country_code": "IL",
-    "country_name": "Israel"
-  },
-  {
     "network": "45.199.196.0/24",
     "continent_code": "AS",
     "country_code": "IL",
@@ -3756,13 +3750,7 @@
     "country_name": "Israel"
   },
   {
-    "network": "79.176.68.0/23",
-    "continent_code": "AS",
-    "country_code": "IL",
-    "country_name": "Israel"
-  },
-  {
-    "network": "79.176.71.0/24",
+    "network": "79.176.68.0/22",
     "continent_code": "AS",
     "country_code": "IL",
     "country_name": "Israel"
@@ -4266,12 +4254,6 @@
     "country_name": "Israel"
   },
   {
-    "network": "79.180.196.0/23",
-    "continent_code": "AS",
-    "country_code": "IL",
-    "country_name": "Israel"
-  },
-  {
     "network": "79.180.230.0/23",
     "continent_code": "AS",
     "country_code": "IL",
@@ -4561,12 +4543,6 @@
   },
   {
     "network": "79.182.165.0/24",
-    "continent_code": "AS",
-    "country_code": "IL",
-    "country_name": "Israel"
-  },
-  {
-    "network": "79.182.166.0/23",
     "continent_code": "AS",
     "country_code": "IL",
     "country_name": "Israel"
@@ -5011,12 +4987,6 @@
   },
   {
     "network": "79.183.246.0/24",
-    "continent_code": "AS",
-    "country_code": "IL",
-    "country_name": "Israel"
-  },
-  {
-    "network": "79.183.250.0/23",
     "continent_code": "AS",
     "country_code": "IL",
     "country_name": "Israel"
@@ -5478,7 +5448,19 @@
     "country_name": "Israel"
   },
   {
-    "network": "82.26.176.0/21",
+    "network": "82.26.176.0/24",
+    "continent_code": "AS",
+    "country_code": "IL",
+    "country_name": "Israel"
+  },
+  {
+    "network": "82.26.178.0/23",
+    "continent_code": "AS",
+    "country_code": "IL",
+    "country_name": "Israel"
+  },
+  {
+    "network": "82.26.180.0/22",
     "continent_code": "AS",
     "country_code": "IL",
     "country_name": "Israel"
@@ -7980,7 +7962,25 @@
     "country_name": "Israel"
   },
   {
-    "network": "109.64.16.0/20",
+    "network": "109.64.16.0/22",
+    "continent_code": "AS",
+    "country_code": "IL",
+    "country_name": "Israel"
+  },
+  {
+    "network": "109.64.20.0/23",
+    "continent_code": "AS",
+    "country_code": "IL",
+    "country_name": "Israel"
+  },
+  {
+    "network": "109.64.24.0/23",
+    "continent_code": "AS",
+    "country_code": "IL",
+    "country_name": "Israel"
+  },
+  {
+    "network": "109.64.28.0/22",
     "continent_code": "AS",
     "country_code": "IL",
     "country_name": "Israel"
@@ -8238,13 +8238,7 @@
     "country_name": "Israel"
   },
   {
-    "network": "109.65.44.0/23",
-    "continent_code": "AS",
-    "country_code": "IL",
-    "country_name": "Israel"
-  },
-  {
-    "network": "109.65.46.0/24",
+    "network": "109.65.44.0/22",
     "continent_code": "AS",
     "country_code": "IL",
     "country_name": "Israel"
@@ -8826,7 +8820,13 @@
     "country_name": "Israel"
   },
   {
-    "network": "109.66.200.0/21",
+    "network": "109.66.200.0/23",
+    "continent_code": "AS",
+    "country_code": "IL",
+    "country_name": "Israel"
+  },
+  {
+    "network": "109.66.206.0/23",
     "continent_code": "AS",
     "country_code": "IL",
     "country_name": "Israel"
@@ -27025,6 +27025,12 @@
   },
   {
     "network": "2a06:c5c:9::/48",
+    "continent_code": "AS",
+    "country_code": "IL",
+    "country_name": "Israel"
+  },
+  {
+    "network": "2a06:9801:3450::/48",
     "continent_code": "AS",
     "country_code": "IL",
     "country_name": "Israel"
