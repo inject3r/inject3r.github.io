@@ -8,14 +8,6 @@
     "domain": ""
   },
   {
-    "network": "31.57.217.0/24",
-    "asn": "201269",
-    "country_code": "LV",
-    "name": "IVANS-AS",
-    "org": "Ivans Lavrentjevs",
-    "domain": ""
-  },
-  {
     "network": "31.76.201.0/24",
     "asn": "201269",
     "country_code": "LV",
@@ -142,6 +134,22 @@
     "name": "Kristine-AS",
     "org": "Kristine Dubrovska",
     "domain": "datagio.net"
+  },
+  {
+    "network": "2.27.197.0/24",
+    "asn": "218080",
+    "country_code": "LV",
+    "name": "Juris-AS",
+    "org": "Juris Kaledins",
+    "domain": "hypercubemail.com"
+  },
+  {
+    "network": "177.202.94.0/24",
+    "asn": "218080",
+    "country_code": "LV",
+    "name": "Juris-AS",
+    "org": "Juris Kaledins",
+    "domain": "hypercubemail.com"
   },
   {
     "network": "2.27.241.0/24",
@@ -5480,6 +5488,14 @@
     "domain": "lvrtc.lv"
   },
   {
+    "network": "31.24.194.0/24",
+    "asn": "8194",
+    "country_code": "LV",
+    "name": "VITA",
+    "org": "VAS \"Latvijas Valsts radio un televizijas centrs\"",
+    "domain": "lvrtc.lv"
+  },
+  {
     "network": "31.24.198.0/24",
     "asn": "8194",
     "country_code": "LV",
@@ -10512,38 +10528,6 @@
     "domain": "avelacom.com"
   },
   {
-    "network": "48.103.141.0/24",
-    "asn": "218147",
-    "country_code": "LV",
-    "name": "Martins-AS",
-    "org": "Martins Kramins",
-    "domain": "microversemail.com"
-  },
-  {
-    "network": "132.243.76.0/24",
-    "asn": "218147",
-    "country_code": "LV",
-    "name": "Martins-AS",
-    "org": "Martins Kramins",
-    "domain": "microversemail.com"
-  },
-  {
-    "network": "195.226.89.0/24",
-    "asn": "218147",
-    "country_code": "LV",
-    "name": "Martins-AS",
-    "org": "Martins Kramins",
-    "domain": "microversemail.com"
-  },
-  {
-    "network": "209.161.107.0/24",
-    "asn": "218147",
-    "country_code": "LV",
-    "name": "Martins-AS",
-    "org": "Martins Kramins",
-    "domain": "microversemail.com"
-  },
-  {
     "network": "62.63.128.0/21",
     "asn": "5518",
     "country_code": "LV",
@@ -10734,38 +10718,6 @@
     "name": "KDC-AS",
     "org": "Telenet SIA",
     "domain": "telenet.lv"
-  },
-  {
-    "network": "68.164.56.0/24",
-    "asn": "198924",
-    "country_code": "LV",
-    "name": "SUGAILO-AS",
-    "org": "Sugailo Raitis",
-    "domain": "proton.me"
-  },
-  {
-    "network": "68.164.143.0/24",
-    "asn": "198924",
-    "country_code": "LV",
-    "name": "SUGAILO-AS",
-    "org": "Sugailo Raitis",
-    "domain": "proton.me"
-  },
-  {
-    "network": "217.60.193.0/24",
-    "asn": "198924",
-    "country_code": "LV",
-    "name": "SUGAILO-AS",
-    "org": "Sugailo Raitis",
-    "domain": "proton.me"
-  },
-  {
-    "network": "2a10:ab80:3fe::/48",
-    "asn": "198924",
-    "country_code": "LV",
-    "name": "SUGAILO-AS",
-    "org": "Sugailo Raitis",
-    "domain": "proton.me"
   },
   {
     "network": "72.56.55.0/24",
@@ -11620,24 +11572,24 @@
     "asn": "44441",
     "country_code": "LV",
     "name": "POSTMT-AS",
-    "org": "SIA PostMet",
-    "domain": "postmet.com"
+    "org": "PostMet-Netzwerk GmbH",
+    "domain": "postmet.de"
   },
   {
     "network": "80.233.248.0/24",
     "asn": "44441",
     "country_code": "LV",
     "name": "POSTMT-AS",
-    "org": "SIA PostMet",
-    "domain": "postmet.com"
+    "org": "PostMet-Netzwerk GmbH",
+    "domain": "postmet.de"
   },
   {
     "network": "2a02:16d8:104::/48",
     "asn": "44441",
     "country_code": "LV",
     "name": "POSTMT-AS",
-    "org": "SIA PostMet",
-    "domain": "postmet.com"
+    "org": "PostMet-Netzwerk GmbH",
+    "domain": "postmet.de"
   },
   {
     "network": "80.233.167.0/24",
@@ -13024,6 +12976,14 @@
     "domain": "mwtv.lv"
   },
   {
+    "network": "91.204.67.0/24",
+    "asn": "47371",
+    "country_code": "LV",
+    "name": "xomobile",
+    "org": "XOmobile Ltd.",
+    "domain": "mwtv.lv"
+  },
+  {
     "network": "91.212.63.0/24",
     "asn": "48867",
     "country_code": "LV",
@@ -13520,6 +13480,38 @@
     "domain": "rixhost.lv"
   },
   {
+    "network": "132.243.76.0/24",
+    "asn": "218147",
+    "country_code": "LV",
+    "name": "Martins-AS",
+    "org": "Martins Kramins",
+    "domain": "microversemail.com"
+  },
+  {
+    "network": "195.226.89.0/24",
+    "asn": "218147",
+    "country_code": "LV",
+    "name": "Martins-AS",
+    "org": "Martins Kramins",
+    "domain": "microversemail.com"
+  },
+  {
+    "network": "195.226.90.0/24",
+    "asn": "218147",
+    "country_code": "LV",
+    "name": "Martins-AS",
+    "org": "Martins Kramins",
+    "domain": "microversemail.com"
+  },
+  {
+    "network": "209.161.107.0/24",
+    "asn": "218147",
+    "country_code": "LV",
+    "name": "Martins-AS",
+    "org": "Martins Kramins",
+    "domain": "microversemail.com"
+  },
+  {
     "network": "139.28.252.0/22",
     "asn": "47485",
     "country_code": "LV",
@@ -13784,14 +13776,6 @@
     "domain": "hypercubemail.com"
   },
   {
-    "network": "177.202.94.0/24",
-    "asn": "218080",
-    "country_code": "LV",
-    "name": "Juris-AS",
-    "org": "Juris Kaledins",
-    "domain": "hypercubemail.com"
-  },
-  {
     "network": "177.202.96.0/24",
     "asn": "218490",
     "country_code": "LV",
@@ -13870,14 +13854,6 @@
     "name": "RXTX",
     "org": "SIA \"RXTX Baltija\"",
     "domain": "rxtx.lv"
-  },
-  {
-    "network": "185.47.8.0/24",
-    "asn": "204130",
-    "country_code": "LV",
-    "name": "DLVSIA",
-    "org": "DLV, sia",
-    "domain": "telenet.lv"
   },
   {
     "network": "185.59.254.0/24",
@@ -14710,6 +14686,22 @@
     "name": "AIGARS-AS",
     "org": "Aigars Praskevics",
     "domain": "xyecoc.com"
+  },
+  {
+    "network": "217.60.193.0/24",
+    "asn": "198924",
+    "country_code": "LV",
+    "name": "SUGAILO-AS",
+    "org": "Sugailo Raitis",
+    "domain": "proton.me"
+  },
+  {
+    "network": "2a10:ab80:3fe::/48",
+    "asn": "198924",
+    "country_code": "LV",
+    "name": "SUGAILO-AS",
+    "org": "Sugailo Raitis",
+    "domain": "proton.me"
   },
   {
     "network": "217.69.113.0/24",

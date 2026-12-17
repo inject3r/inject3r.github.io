@@ -1320,14 +1320,6 @@
     "domain": "glesys.com"
   },
   {
-    "network": "194.68.51.0/24",
-    "asn": "42708",
-    "country_code": "SE",
-    "name": "GLESYS",
-    "org": "Glesys Sweden AB",
-    "domain": "glesys.com"
-  },
-  {
     "network": "194.68.70.0/24",
     "asn": "42708",
     "country_code": "SE",
@@ -10305,6 +10297,14 @@
   },
   {
     "network": "109.228.128.0/18",
+    "asn": "8473",
+    "country_code": "SE",
+    "name": "BAHNHOF",
+    "org": "Bahnhof AB",
+    "domain": "bahnhof.net"
+  },
+  {
+    "network": "116.193.159.0/24",
     "asn": "8473",
     "country_code": "SE",
     "name": "BAHNHOF",
@@ -20376,6 +20376,14 @@
     "domain": "iis.se"
   },
   {
+    "network": "2a10:ba00:30::/48",
+    "asn": "197564",
+    "country_code": "SE",
+    "name": "INTERNETSTIFTELSEN",
+    "org": "Stiftelsen for Internetinfrastruktur",
+    "domain": "iis.se"
+  },
+  {
     "network": "46.16.232.0/21",
     "asn": "44136",
     "country_code": "SE",
@@ -23496,6 +23504,14 @@
     "domain": "netnod.se"
   },
   {
+    "network": "194.169.243.0/24",
+    "asn": "8674",
+    "country_code": "SE",
+    "name": "NETNOD-IX",
+    "org": "Netnod AB",
+    "domain": "netnod.se"
+  },
+  {
     "network": "213.32.232.0/21",
     "asn": "8674",
     "country_code": "SE",
@@ -23705,14 +23721,6 @@
   },
   {
     "network": "185.45.84.0/22",
-    "asn": "62183",
-    "country_code": "SE",
-    "name": "NORDICOM",
-    "org": "Bredband2 Bredbandsson AB",
-    "domain": "bredband2.se"
-  },
-  {
-    "network": "185.105.60.0/22",
     "asn": "62183",
     "country_code": "SE",
     "name": "NORDICOM",
@@ -29792,6 +29800,14 @@
     "domain": "qlosr.se"
   },
   {
+    "network": "92.53.238.0/24",
+    "asn": "51956",
+    "country_code": "SE",
+    "name": "AS-QlosrAB",
+    "org": "ECIT Solutions AB",
+    "domain": "qlosr.se"
+  },
+  {
     "network": "92.53.239.0/24",
     "asn": "51956",
     "country_code": "SE",
@@ -34808,14 +34824,6 @@
     "domain": "kiruna.se"
   },
   {
-    "network": "185.80.255.0/24",
-    "asn": "43645",
-    "country_code": "SE",
-    "name": "KIRUNAKOMMUN",
-    "org": "Kiruna kommun",
-    "domain": "kiruna.se"
-  },
-  {
     "network": "2a05:8380::/29",
     "asn": "43645",
     "country_code": "SE",
@@ -35216,7 +35224,71 @@
     "domain": "cloudsson.se"
   },
   {
+    "network": "185.113.176.0/24",
+    "asn": "218146",
+    "country_code": "SE",
+    "name": "CLOUDSSON-AS",
+    "org": "Cloudsson AB",
+    "domain": "cloudsson.se"
+  },
+  {
+    "network": "185.113.177.0/24",
+    "asn": "218146",
+    "country_code": "SE",
+    "name": "CLOUDSSON-AS",
+    "org": "Cloudsson AB",
+    "domain": "cloudsson.se"
+  },
+  {
+    "network": "185.113.178.0/24",
+    "asn": "218146",
+    "country_code": "SE",
+    "name": "CLOUDSSON-AS",
+    "org": "Cloudsson AB",
+    "domain": "cloudsson.se"
+  },
+  {
+    "network": "185.113.179.0/24",
+    "asn": "218146",
+    "country_code": "SE",
+    "name": "CLOUDSSON-AS",
+    "org": "Cloudsson AB",
+    "domain": "cloudsson.se"
+  },
+  {
     "network": "185.161.212.0/22",
+    "asn": "218146",
+    "country_code": "SE",
+    "name": "CLOUDSSON-AS",
+    "org": "Cloudsson AB",
+    "domain": "cloudsson.se"
+  },
+  {
+    "network": "185.161.212.0/24",
+    "asn": "218146",
+    "country_code": "SE",
+    "name": "CLOUDSSON-AS",
+    "org": "Cloudsson AB",
+    "domain": "cloudsson.se"
+  },
+  {
+    "network": "185.161.213.0/24",
+    "asn": "218146",
+    "country_code": "SE",
+    "name": "CLOUDSSON-AS",
+    "org": "Cloudsson AB",
+    "domain": "cloudsson.se"
+  },
+  {
+    "network": "185.161.214.0/24",
+    "asn": "218146",
+    "country_code": "SE",
+    "name": "CLOUDSSON-AS",
+    "org": "Cloudsson AB",
+    "domain": "cloudsson.se"
+  },
+  {
+    "network": "185.161.215.0/24",
     "asn": "218146",
     "country_code": "SE",
     "name": "CLOUDSSON-AS",
@@ -35232,7 +35304,31 @@
     "domain": "cloudsson.se"
   },
   {
+    "network": "185.174.244.0/24",
+    "asn": "218146",
+    "country_code": "SE",
+    "name": "CLOUDSSON-AS",
+    "org": "Cloudsson AB",
+    "domain": "cloudsson.se"
+  },
+  {
+    "network": "185.174.245.0/24",
+    "asn": "218146",
+    "country_code": "SE",
+    "name": "CLOUDSSON-AS",
+    "org": "Cloudsson AB",
+    "domain": "cloudsson.se"
+  },
+  {
     "network": "185.174.246.0/24",
+    "asn": "218146",
+    "country_code": "SE",
+    "name": "CLOUDSSON-AS",
+    "org": "Cloudsson AB",
+    "domain": "cloudsson.se"
+  },
+  {
+    "network": "185.174.247.0/24",
     "asn": "218146",
     "country_code": "SE",
     "name": "CLOUDSSON-AS",
@@ -43104,14 +43200,6 @@
     "domain": "transfer.se"
   },
   {
-    "network": "195.190.157.0/24",
-    "asn": "219385",
-    "country_code": "SE",
-    "name": "SECURESPACE",
-    "org": "Secure Space AB",
-    "domain": "securespace.se"
-  },
-  {
     "network": "195.200.219.0/24",
     "asn": "199780",
     "country_code": "SE",
@@ -43225,6 +43313,14 @@
   },
   {
     "network": "217.21.139.0/24",
+    "asn": "48768",
+    "country_code": "SE",
+    "name": "BMNETWORKS",
+    "org": "GTECH SWEDEN INTERACTIVE AB",
+    "domain": "g2-networks.com"
+  },
+  {
+    "network": "217.21.140.0/24",
     "asn": "48768",
     "country_code": "SE",
     "name": "BMNETWORKS",

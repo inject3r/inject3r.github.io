@@ -4592,6 +4592,14 @@
     "domain": "devoli.com"
   },
   {
+    "network": "2401:7000:9::/48",
+    "asn": "45177",
+    "country_code": "NZ",
+    "name": "DEVOLI-AS-AP",
+    "org": "Devoli LTD",
+    "domain": "devoli.com"
+  },
+  {
     "network": "2401:7000:5000::/40",
     "asn": "45177",
     "country_code": "NZ",
@@ -11040,6 +11048,14 @@
     "domain": "zl4c.at"
   },
   {
+    "network": "2a0c:9a40:d500::/48",
+    "asn": "199243",
+    "country_code": "NZ",
+    "name": "ZL4CAT-NET",
+    "org": "Alex Smith",
+    "domain": "zl4c.at"
+  },
+  {
     "network": "2a0c:9a40:d508::/48",
     "asn": "199243",
     "country_code": "NZ",
@@ -11073,6 +11089,14 @@
   },
   {
     "network": "2a10:ccc3:1300::/40",
+    "asn": "199243",
+    "country_code": "NZ",
+    "name": "ZL4CAT-NET",
+    "org": "Alex Smith",
+    "domain": "zl4c.at"
+  },
+  {
+    "network": "2a10:ccc3:1300::/48",
     "asn": "199243",
     "country_code": "NZ",
     "name": "ZL4CAT-NET",
@@ -13344,7 +13368,31 @@
     "domain": "2degrees.nz"
   },
   {
-    "network": "121.98.0.0/15",
+    "network": "121.98.0.0/18",
+    "asn": "9790",
+    "country_code": "NZ",
+    "name": "TWO-DEGREES-AS-AP",
+    "org": "Two Degrees Mobile Limited",
+    "domain": "2degrees.nz"
+  },
+  {
+    "network": "121.98.64.0/18",
+    "asn": "9790",
+    "country_code": "NZ",
+    "name": "TWO-DEGREES-AS-AP",
+    "org": "Two Degrees Mobile Limited",
+    "domain": "2degrees.nz"
+  },
+  {
+    "network": "121.98.128.0/18",
+    "asn": "9790",
+    "country_code": "NZ",
+    "name": "TWO-DEGREES-AS-AP",
+    "org": "Two Degrees Mobile Limited",
+    "domain": "2degrees.nz"
+  },
+  {
+    "network": "121.99.0.0/16",
     "asn": "9790",
     "country_code": "NZ",
     "name": "TWO-DEGREES-AS-AP",
@@ -15193,6 +15241,14 @@
   },
   {
     "network": "121.98.75.0/24",
+    "asn": "140220",
+    "country_code": "NZ",
+    "name": "SKYTELEVISION-AS-AP",
+    "org": "Sky Network Television Ltd",
+    "domain": "skybb.co.nz"
+  },
+  {
+    "network": "121.98.108.0/24",
     "asn": "140220",
     "country_code": "NZ",
     "name": "SKYTELEVISION-AS-AP",
@@ -27678,14 +27734,6 @@
     "name": "PHFSCIENCE-AS-AP",
     "org": "NEW ZEALAND INSTITUTE FOR PUBLIC HEALTH AND FORENSIC SCIENCE LIMITED",
     "domain": "nspire.co.nz"
-  },
-  {
-    "network": "202.50.193.0/24",
-    "asn": "17792",
-    "country_code": "NZ",
-    "name": "MET-AS-AP",
-    "org": "Meteorological Service of New Zealand Ltd",
-    "domain": "metservice.com"
   },
   {
     "network": "202.50.208.0/21",

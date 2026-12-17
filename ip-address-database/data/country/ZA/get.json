@@ -6,6 +6,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2.16.14.0/24",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2.16.34.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -114,7 +120,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "3.2.34.0/25",
+    "network": "3.2.34.0/26",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -570,7 +576,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "13.105.250.0/24",
+    "network": "13.105.250.0/25",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -1285,12 +1291,6 @@
   },
   {
     "network": "31.43.191.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "31.57.129.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -4656,19 +4656,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "41.194.36.0/23",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "41.194.38.255/32",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "41.194.39.0/24",
+    "network": "41.194.36.0/22",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -4686,61 +4674,19 @@
     "country_name": "South Africa"
   },
   {
-    "network": "41.194.44.0/23",
+    "network": "41.194.44.0/22",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
   },
   {
-    "network": "41.194.47.0/24",
+    "network": "41.194.48.0/20",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
   },
   {
-    "network": "41.194.49.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "41.194.51.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "41.194.52.0/22",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "41.194.56.0/21",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "41.194.64.0/21",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "41.194.73.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "41.194.74.0/23",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "41.194.76.0/22",
+    "network": "41.194.64.0/20",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -4842,25 +4788,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "41.194.192.0/21",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "41.194.200.0/22",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "41.194.204.0/23",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "41.194.206.0/24",
+    "network": "41.194.192.0/20",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -4975,6 +4903,36 @@
   },
   {
     "network": "41.206.98.0/24",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "41.206.107.0/24",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "41.206.118.0/24",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "41.206.121.0/24",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "41.206.122.0/23",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "41.206.124.0/23",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -5370,7 +5328,13 @@
     "country_name": "South Africa"
   },
   {
-    "network": "45.57.4.0/23",
+    "network": "45.57.4.128/25",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "45.57.5.128/25",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -6216,6 +6180,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "52.107.225.112/28",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "52.107.243.128/27",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -6432,6 +6402,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "57.171.28.0/24",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "57.171.121.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -6606,12 +6582,6 @@
     "country_name": "South Africa"
   },
   {
-    "network": "62.187.27.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
     "network": "62.187.28.0/22",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -6685,6 +6655,12 @@
   },
   {
     "network": "62.200.131.240/29",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "62.200.133.9/32",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -7842,12 +7818,6 @@
     "country_name": "South Africa"
   },
   {
-    "network": "77.246.56.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
     "network": "78.111.101.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -8292,37 +8262,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "93.113.124.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "93.113.125.0/26",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "93.113.125.64/28",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "93.113.125.88/29",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "93.113.125.96/27",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "93.113.125.128/25",
+    "network": "93.113.124.0/23",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -8868,49 +8808,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "102.66.0.0/17",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "102.66.128.0/18",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "102.66.192.0/19",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "102.66.224.0/20",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "102.66.240.0/21",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "102.66.248.0/23",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "102.66.251.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "102.66.252.0/22",
+    "network": "102.66.0.0/16",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -9732,12 +9630,6 @@
     "country_name": "South Africa"
   },
   {
-    "network": "102.130.67.25/32",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
     "network": "102.130.68.152/32",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -9852,7 +9744,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "102.132.100.0/24",
+    "network": "102.132.100.0/23",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -9876,13 +9768,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "102.132.109.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "102.132.110.0/23",
+    "network": "102.132.108.0/22",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -9894,13 +9780,31 @@
     "country_name": "South Africa"
   },
   {
+    "network": "102.132.115.0/24",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "102.132.116.0/23",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
   },
   {
-    "network": "102.132.120.0/24",
+    "network": "102.132.119.0/24",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "102.132.120.0/23",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "102.132.123.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -10464,18 +10368,6 @@
     "country_name": "South Africa"
   },
   {
-    "network": "102.177.114.152/29",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "102.177.114.160/30",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
     "network": "102.177.115.8/29",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -10668,13 +10560,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "102.177.184.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "102.177.186.0/23",
+    "network": "102.177.184.0/22",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -15318,25 +15204,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "105.22.160.0/23",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "105.22.162.0/25",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "105.22.163.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "105.22.164.0/22",
+    "network": "105.22.160.0/21",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -15816,6 +15684,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "105.27.100.0/24",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "105.27.102.0/23",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -15823,6 +15697,12 @@
   },
   {
     "network": "105.27.104.0/23",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "105.27.106.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -15852,25 +15732,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "105.27.128.0/22",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "105.27.132.0/23",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "105.27.135.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "105.27.136.0/21",
+    "network": "105.27.128.0/20",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -15954,6 +15816,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "105.28.0.0/24",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "105.28.16.0/20",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -15972,7 +15840,31 @@
     "country_name": "South Africa"
   },
   {
-    "network": "105.28.128.0/20",
+    "network": "105.28.128.128/25",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "105.28.129.0/24",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "105.28.130.0/23",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "105.28.132.0/22",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "105.28.136.0/21",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -16050,7 +15942,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "105.28.208.0/24",
+    "network": "105.28.208.0/23",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -16140,7 +16032,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "105.28.240.0/25",
+    "network": "105.28.240.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -17088,7 +16980,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "105.30.197.128/25",
+    "network": "105.30.196.0/23",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -18516,12 +18408,6 @@
     "country_name": "South Africa"
   },
   {
-    "network": "142.251.216.80/28",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
     "network": "143.13.92.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -18864,13 +18750,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "147.243.19.0/27",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "147.243.19.96/27",
+    "network": "147.243.19.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -19422,12 +19302,6 @@
     "country_name": "South Africa"
   },
   {
-    "network": "154.16.37.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
     "network": "154.16.38.0/23",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -19488,13 +19362,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "154.16.66.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "154.16.69.0/24",
+    "network": "154.16.68.0/23",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -19597,6 +19465,12 @@
   },
   {
     "network": "154.16.132.0/24",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "154.16.136.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -19734,7 +19608,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "154.16.230.0/23",
+    "network": "154.16.231.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -19777,6 +19651,12 @@
   },
   {
     "network": "154.26.124.0/24",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "154.26.126.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -19896,7 +19776,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "154.70.152.0/23",
+    "network": "154.70.153.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -22572,18 +22452,6 @@
     "country_name": "South Africa"
   },
   {
-    "network": "165.49.89.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "165.49.102.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
     "network": "165.49.105.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -22626,7 +22494,19 @@
     "country_name": "South Africa"
   },
   {
-    "network": "165.49.224.0/21",
+    "network": "165.49.224.0/24",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "165.49.226.0/23",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "165.49.228.0/22",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -22716,7 +22596,13 @@
     "country_name": "South Africa"
   },
   {
-    "network": "165.73.246.0/23",
+    "network": "165.73.247.64/26",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "165.73.247.128/25",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -22728,7 +22614,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "165.73.250.0/23",
+    "network": "165.73.251.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -23185,12 +23071,6 @@
   },
   {
     "network": "169.239.128.0/23",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "169.239.130.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -23851,18 +23731,6 @@
   },
   {
     "network": "185.205.223.0/24",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "185.236.104.0/23",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "185.236.107.0/24",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -25470,7 +25338,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "196.8.219.0/24",
+    "network": "196.8.218.0/23",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -30678,7 +30546,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "213.193.45.0/24",
+    "network": "213.193.44.0/23",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -35538,12 +35406,6 @@
     "country_name": "South Africa"
   },
   {
-    "network": "2001:42c8:110::/44",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
     "network": "2001:42c8:ffe0::/44",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -35959,6 +35821,12 @@
   },
   {
     "network": "2001:42c8:108::/45",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:118::/45",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -41070,6 +40938,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:114::/46",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2001:42c8:fff4::/46",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -41227,6 +41101,12 @@
   },
   {
     "network": "2001:42c8:102::/47",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:112::/47",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -41743,6 +41623,12 @@
   },
   {
     "network": "2001:42c8:101::/48",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:111::/48",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -43680,6 +43566,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2c0f:eef0:27::/48",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:ef78::/48",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -43776,6 +43668,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110:8000::/49",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2001:42c8:fff0:8000::/49",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -43801,6 +43699,12 @@
   },
   {
     "network": "2001:42c8:100:4000::/50",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:4000::/50",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -43848,6 +43752,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110:2000::/51",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2001:42c8:fff0:2000::/51",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -43885,6 +43795,12 @@
   },
   {
     "network": "2001:42c8:100:1000::/52",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:1000::/52",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -44010,6 +43926,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110:800::/53",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2001:42c8:fff0:800::/53",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -44077,6 +43999,12 @@
   },
   {
     "network": "2001:42c8:100:400::/54",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:400::/54",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -44268,6 +44196,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:1be0:1660::/55",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2001:4210:200:200::/55",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -44275,6 +44209,12 @@
   },
   {
     "network": "2001:42c8:100:200::/55",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:200::/55",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -44580,6 +44520,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:1be0:1670::/56",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2001:4210:200:100::/56",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -44587,6 +44533,12 @@
   },
   {
     "network": "2001:42c8:100:100::/56",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:100::/56",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -44851,6 +44803,18 @@
   },
   {
     "network": "2a04:4e41:9c:ce00::/56",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2a07:8246:ab1e:a000::/56",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2a07:8246:ed9e:a000::/56",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -45180,6 +45144,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110:80::/57",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2603:1061:2002:2800::/57",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -45493,6 +45463,12 @@
   },
   {
     "network": "2001:4210:200:40::/58",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:40::/58",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -45847,6 +45823,12 @@
   },
   {
     "network": "2001:4210:200:20::/59",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:20::/59",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -46219,6 +46201,12 @@
   },
   {
     "network": "2001:4210:200:10::/60",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:10::/60",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -46723,6 +46711,12 @@
   },
   {
     "network": "2001:4210:200:8::/61",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:8::/61",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -47251,6 +47245,12 @@
   },
   {
     "network": "2001:4210:200:4::/62",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:4::/62",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -47815,6 +47815,12 @@
   },
   {
     "network": "2001:4210:200::/63",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:2::/63",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -49074,6 +49080,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110:1::/64",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2001:4860:7:22c::/64",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -50010,12 +50022,6 @@
     "country_name": "South Africa"
   },
   {
-    "network": "2a09:bac0:1000:1960::/64",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
     "network": "2a09:bac0:1000:1b2b::/64",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -50814,6 +50820,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110:0:8000::/65",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2:0:8000::/65",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -50821,6 +50833,12 @@
   },
   {
     "network": "2c0f:fc04:2000:0:8000::/65",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:0:4000::/66",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -50838,6 +50856,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110:0:2000::/67",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2:0:2000::/67",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -50845,6 +50869,12 @@
   },
   {
     "network": "2c0f:fc04:2000:0:2000::/67",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:0:1000::/68",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -50862,6 +50892,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110:0:800::/69",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2:0:800::/69",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -50869,6 +50905,12 @@
   },
   {
     "network": "2c0f:fc04:2000:0:800::/69",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:0:400::/70",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -50886,6 +50928,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110:0:200::/71",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2:0:200::/71",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -50893,6 +50941,12 @@
   },
   {
     "network": "2c0f:fc04:2000:0:200::/71",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:0:100::/72",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -50910,6 +50964,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110:0:80::/73",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2:0:80::/73",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -50917,6 +50977,12 @@
   },
   {
     "network": "2c0f:fc04:2000:0:80::/73",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:0:40::/74",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -50934,6 +51000,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110:0:20::/75",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2:0:20::/75",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -50941,6 +51013,12 @@
   },
   {
     "network": "2c0f:fc04:2000:0:20::/75",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:0:10::/76",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -50958,6 +51036,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110:0:8::/77",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2:0:8::/77",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -50965,6 +51049,12 @@
   },
   {
     "network": "2c0f:fc04:2000:0:8::/77",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:0:4::/78",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -50982,6 +51072,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110:0:2::/79",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2:0:2::/79",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -50989,6 +51085,12 @@
   },
   {
     "network": "2c0f:fc04:2000:0:2::/79",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110:0:1::/80",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51006,6 +51108,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::8000:0:0/81",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2::8000:0:0/81",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51013,6 +51121,12 @@
   },
   {
     "network": "2c0f:fc04:2000::8000:0:0/81",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::4000:0:0/82",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51030,6 +51144,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::2000:0:0/83",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2::2000:0:0/83",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51037,6 +51157,12 @@
   },
   {
     "network": "2c0f:fc04:2000::2000:0:0/83",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::1000:0:0/84",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51054,6 +51180,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::800:0:0/85",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2::800:0:0/85",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51061,6 +51193,12 @@
   },
   {
     "network": "2c0f:fc04:2000::800:0:0/85",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::400:0:0/86",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51078,6 +51216,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::200:0:0/87",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2::200:0:0/87",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51085,6 +51229,12 @@
   },
   {
     "network": "2c0f:fc04:2000::200:0:0/87",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::100:0:0/88",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51102,6 +51252,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::80:0:0/89",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2::80:0:0/89",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51109,6 +51265,12 @@
   },
   {
     "network": "2c0f:fc04:2000::80:0:0/89",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::40:0:0/90",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51126,6 +51288,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::20:0:0/91",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2::20:0:0/91",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51133,6 +51301,12 @@
   },
   {
     "network": "2c0f:fc04:2000::20:0:0/91",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::10:0:0/92",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51150,6 +51324,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::8:0:0/93",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2::8:0:0/93",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51157,6 +51337,12 @@
   },
   {
     "network": "2c0f:fc04:2000::8:0:0/93",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::4:0:0/94",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51174,6 +51360,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::2:0:0/95",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2::2:0:0/95",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51181,6 +51373,12 @@
   },
   {
     "network": "2c0f:fc04:2000::2:0:0/95",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::1:0:0/96",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51198,6 +51396,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::8000:0/97",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2::8000:0/97",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51205,6 +51409,12 @@
   },
   {
     "network": "2c0f:fc04:2000::8000:0/97",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::4000:0/98",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51222,6 +51432,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::2000:0/99",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2::2000:0/99",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51229,6 +51445,12 @@
   },
   {
     "network": "2c0f:fc04:2000::2000:0/99",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::1000:0/100",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51246,6 +51468,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::800:0/101",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2::800:0/101",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51253,6 +51481,12 @@
   },
   {
     "network": "2c0f:fc04:2000::800:0/101",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::400:0/102",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51270,6 +51504,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::200:0/103",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2::200:0/103",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51277,6 +51517,12 @@
   },
   {
     "network": "2c0f:fc04:2000::200:0/103",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::100:0/104",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51294,6 +51540,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::80:0/105",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2::80:0/105",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51301,6 +51553,12 @@
   },
   {
     "network": "2c0f:fc04:2000::80:0/105",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::40:0/106",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51318,6 +51576,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::20:0/107",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2::/107",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51325,6 +51589,12 @@
   },
   {
     "network": "2c0f:fc04:2000::20:0/107",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::10:0/108",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51342,6 +51612,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::8:0/109",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2::20:0/109",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51349,6 +51625,12 @@
   },
   {
     "network": "2c0f:fc04:2000::8:0/109",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::4:0/110",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51366,6 +51648,12 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::2:0/111",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:e9a0:2::28:0/111",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51373,6 +51661,12 @@
   },
   {
     "network": "2c0f:fc04:2000::2:0/111",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::1:0/112",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51426,7 +51720,19 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::8000/113",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:fc04:2000::8000/113",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::4000/114",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51438,7 +51744,19 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::2000/115",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:fc04:2000::2000/115",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::1000/116",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51450,7 +51768,19 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::800/117",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:fc04:2000::800/117",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::400/118",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51462,13 +51792,19 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::200/119",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:fc04:2000::200/119",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
   },
   {
-    "network": "2a01:3e0:10:1000::/120",
+    "network": "2001:42c8:110::100/120",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51480,7 +51816,19 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::80/121",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:fc04:2000::80/121",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::40/122",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51492,7 +51840,19 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::20/123",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:fc04:2000::20/123",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::10/124",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51504,7 +51864,19 @@
     "country_name": "South Africa"
   },
   {
+    "network": "2001:42c8:110::8/125",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
     "network": "2c0f:fc04:2000::8/125",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::4/126",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51535,6 +51907,12 @@
   },
   {
     "network": "2001:978:2:32::3e/127",
+    "continent_code": "AF",
+    "country_code": "ZA",
+    "country_name": "South Africa"
+  },
+  {
+    "network": "2001:42c8:110::2/127",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51684,12 +52062,6 @@
     "country_name": "South Africa"
   },
   {
-    "network": "2600:1416:9000:40f::1/128",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
     "network": "2600:1416:9000:411::1/128",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51697,12 +52069,6 @@
   },
   {
     "network": "2600:1416:9000:412::1/128",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "2600:1416:9000:41a::1/128",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51720,18 +52086,6 @@
     "country_name": "South Africa"
   },
   {
-    "network": "2600:1416:9000:508::1/128",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "2600:1416:9000:50f::1/128",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
     "network": "2600:1416:9000:511::1/128",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51744,13 +52098,7 @@
     "country_name": "South Africa"
   },
   {
-    "network": "2600:1416:9000:516::1/128",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "2600:1416:9000:605::1/128",
+    "network": "2600:1416:9000:517::1/128",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51774,12 +52122,6 @@
     "country_name": "South Africa"
   },
   {
-    "network": "2600:1416:9000:60f::1/128",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
     "network": "2600:1416:9000:611::1/128",
     "continent_code": "AF",
     "country_code": "ZA",
@@ -51787,12 +52129,6 @@
   },
   {
     "network": "2600:1416:9000:612::1/128",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "2600:1416:9000:617::1/128",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51816,19 +52152,13 @@
     "country_name": "South Africa"
   },
   {
-    "network": "2600:1416:9000:70f::1/128",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
     "network": "2600:1416:9000:711::1/128",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
   },
   {
-    "network": "2600:1416:9000:712::1/128",
+    "network": "2600:1416:9000:719::1/128",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"
@@ -51883,12 +52213,6 @@
   },
   {
     "network": "2c0f:fc04:2000::2/128",
-    "continent_code": "AF",
-    "country_code": "ZA",
-    "country_name": "South Africa"
-  },
-  {
-    "network": "2c0f:feb0:c::1/128",
     "continent_code": "AF",
     "country_code": "ZA",
     "country_name": "South Africa"

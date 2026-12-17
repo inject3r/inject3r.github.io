@@ -6080,14 +6080,6 @@
     "domain": "otenet.gr"
   },
   {
-    "network": "13.141.40.0/23",
-    "asn": "210697",
-    "country_code": "GR",
-    "name": "SHOST",
-    "org": "SOMETHING SINGLE MEMBER P.C.",
-    "domain": "something.host"
-  },
-  {
     "network": "31.22.112.0/24",
     "asn": "197746",
     "country_code": "GR",
@@ -10729,14 +10721,6 @@
   },
   {
     "network": "94.131.44.0/24",
-    "asn": "200736",
-    "country_code": "GR",
-    "name": "INALAN",
-    "org": "MEDIANET INVEST AE",
-    "domain": "inalan.gr"
-  },
-  {
-    "network": "94.131.46.0/24",
     "asn": "200736",
     "country_code": "GR",
     "name": "INALAN",
@@ -15632,6 +15616,30 @@
     "domain": "iphost.gr"
   },
   {
+    "network": "94.131.46.0/24",
+    "asn": "48172",
+    "country_code": "GR",
+    "name": "INTERTELECOM-GR-AS",
+    "org": "Inter Telecom O.E.",
+    "domain": "intertelecom.gr"
+  },
+  {
+    "network": "146.120.226.0/24",
+    "asn": "48172",
+    "country_code": "GR",
+    "name": "INTERTELECOM-GR-AS",
+    "org": "Inter Telecom O.E.",
+    "domain": "intertelecom.gr"
+  },
+  {
+    "network": "194.33.114.0/24",
+    "asn": "48172",
+    "country_code": "GR",
+    "name": "INTERTELECOM-GR-AS",
+    "org": "Inter Telecom O.E.",
+    "domain": "intertelecom.gr"
+  },
+  {
     "network": "94.156.67.0/24",
     "asn": "215804",
     "country_code": "GR",
@@ -15918,22 +15926,6 @@
     "name": "supervoice",
     "org": "Genco Power AE",
     "domain": "supervoice.eu"
-  },
-  {
-    "network": "146.120.226.0/24",
-    "asn": "48172",
-    "country_code": "GR",
-    "name": "INTERTELECOM-GR-AS",
-    "org": "Inter Telecom O.E.",
-    "domain": "intertelecom.gr"
-  },
-  {
-    "network": "194.33.114.0/24",
-    "asn": "48172",
-    "country_code": "GR",
-    "name": "INTERTELECOM-GR-AS",
-    "org": "Inter Telecom O.E.",
-    "domain": "intertelecom.gr"
   },
   {
     "network": "146.124.0.0/16",
@@ -16385,6 +16377,14 @@
   },
   {
     "network": "165.217.165.0/24",
+    "asn": "218429",
+    "country_code": "GR",
+    "name": "GN-AS",
+    "org": "Galenius Nodes I.K.E.",
+    "domain": "galeniusnodes.com"
+  },
+  {
+    "network": "165.217.167.0/24",
     "asn": "218429",
     "country_code": "GR",
     "name": "GN-AS",
@@ -19272,7 +19272,7 @@
     "domain": "spanagiot.gr"
   },
   {
-    "network": "2a0d:3dc1:c42b::/48",
+    "network": "2a0d:3dc1:c4bc::/48",
     "asn": "210312",
     "country_code": "GR",
     "name": "BGP-CLOCK",

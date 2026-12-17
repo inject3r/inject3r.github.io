@@ -3816,14 +3816,6 @@
     "domain": "viettel.com.vn"
   },
   {
-    "network": "36.37.146.0/24",
-    "asn": "38623",
-    "country_code": "KH",
-    "name": "VIETTELCAMBODIA-AS-AP",
-    "org": "VIETTEL (CAMBODIA) PTE., LTD",
-    "domain": "viettel.com.vn"
-  },
-  {
     "network": "36.37.147.0/24",
     "asn": "38623",
     "country_code": "KH",
@@ -7088,6 +7080,14 @@
     "domain": "viettel.com.vn"
   },
   {
+    "network": "175.100.62.0/24",
+    "asn": "38623",
+    "country_code": "KH",
+    "name": "VIETTELCAMBODIA-AS-AP",
+    "org": "VIETTEL (CAMBODIA) PTE., LTD",
+    "domain": "viettel.com.vn"
+  },
+  {
     "network": "175.100.63.0/24",
     "asn": "38623",
     "country_code": "KH",
@@ -7289,6 +7289,14 @@
   },
   {
     "network": "175.100.78.0/23",
+    "asn": "38623",
+    "country_code": "KH",
+    "name": "VIETTELCAMBODIA-AS-AP",
+    "org": "VIETTEL (CAMBODIA) PTE., LTD",
+    "domain": "viettel.com.vn"
+  },
+  {
+    "network": "175.100.78.0/24",
     "asn": "38623",
     "country_code": "KH",
     "name": "VIETTELCAMBODIA-AS-AP",
@@ -10328,6 +10336,30 @@
     "domain": "neocomisp.com"
   },
   {
+    "network": "43.230.61.0/24",
+    "asn": "135664",
+    "country_code": "KH",
+    "name": "GCX-AS-AP",
+    "org": "GLOBAL CLOUD EXCHANGE Co., Ltd.",
+    "domain": "neocomisp.com"
+  },
+  {
+    "network": "43.230.62.0/24",
+    "asn": "135664",
+    "country_code": "KH",
+    "name": "GCX-AS-AP",
+    "org": "GLOBAL CLOUD EXCHANGE Co., Ltd.",
+    "domain": "neocomisp.com"
+  },
+  {
+    "network": "43.230.63.0/24",
+    "asn": "135664",
+    "country_code": "KH",
+    "name": "GCX-AS-AP",
+    "org": "GLOBAL CLOUD EXCHANGE Co., Ltd.",
+    "domain": "neocomisp.com"
+  },
+  {
     "network": "103.78.128.0/22",
     "asn": "135664",
     "country_code": "KH",
@@ -12640,38 +12672,6 @@
     "domain": "megatruenet.com"
   },
   {
-    "network": "150.129.20.0/24",
-    "asn": "139628",
-    "country_code": "KH",
-    "name": "MEGATRUENET-AS-AP",
-    "org": "Mega Truenet Communication Co., Ltd.",
-    "domain": "megatruenet.com"
-  },
-  {
-    "network": "150.129.21.0/24",
-    "asn": "139628",
-    "country_code": "KH",
-    "name": "MEGATRUENET-AS-AP",
-    "org": "Mega Truenet Communication Co., Ltd.",
-    "domain": "megatruenet.com"
-  },
-  {
-    "network": "150.129.22.0/24",
-    "asn": "139628",
-    "country_code": "KH",
-    "name": "MEGATRUENET-AS-AP",
-    "org": "Mega Truenet Communication Co., Ltd.",
-    "domain": "megatruenet.com"
-  },
-  {
-    "network": "150.129.23.0/24",
-    "asn": "139628",
-    "country_code": "KH",
-    "name": "MEGATRUENET-AS-AP",
-    "org": "Mega Truenet Communication Co., Ltd.",
-    "domain": "megatruenet.com"
-  },
-  {
     "network": "167.179.20.0/23",
     "asn": "139628",
     "country_code": "KH",
@@ -14113,14 +14113,6 @@
   },
   {
     "network": "144.48.136.0/24",
-    "asn": "55769",
-    "country_code": "KH",
-    "name": "SEATELECOM-KH",
-    "org": "SOUTH EAST ASIA TELECOM (Cambodia) Co., LTD",
-    "domain": "yes.com.kh"
-  },
-  {
-    "network": "144.48.137.0/24",
     "asn": "55769",
     "country_code": "KH",
     "name": "SEATELECOM-KH",
@@ -17320,6 +17312,22 @@
     "domain": "passapptaxis.com"
   },
   {
+    "network": "103.210.210.0/24",
+    "asn": "150796",
+    "country_code": "KH",
+    "name": "DGBBANKPLC-AS-AP",
+    "org": "DGB BANK PLC.",
+    "domain": "dgbcambodia.com"
+  },
+  {
+    "network": "2001:df2:1540::/48",
+    "asn": "150796",
+    "country_code": "KH",
+    "name": "DGBBANKPLC-AS-AP",
+    "org": "DGB BANK PLC.",
+    "domain": "dgbcambodia.com"
+  },
+  {
     "network": "103.218.176.0/23",
     "asn": "137829",
     "country_code": "KH",
@@ -18134,13 +18142,5 @@
     "name": "BYTEDC1-AS-AP",
     "org": "Bytedc Solutions Co., Ltd",
     "domain": "bytedc.co"
-  },
-  {
-    "network": "2001:df2:1540::/48",
-    "asn": "150796",
-    "country_code": "KH",
-    "name": "DGBBANKPLC-AS-AP",
-    "org": "DGB BANK PLC.",
-    "domain": "dgbcambodia.com"
   }
 ]

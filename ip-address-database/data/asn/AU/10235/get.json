@@ -1,6 +1,6 @@
 [
   {
-    "network": "155.60.0.0/16",
+    "network": "155.60.0.0/17",
     "asn": "10235",
     "country_code": "AU",
     "name": "NAB-AS-AP",
@@ -8,7 +8,7 @@
     "domain": "nab.com.au"
   },
   {
-    "network": "155.60.100.0/24",
+    "network": "155.60.192.0/19",
     "asn": "10235",
     "country_code": "AU",
     "name": "NAB-AS-AP",
@@ -97,14 +97,6 @@
   },
   {
     "network": "164.53.78.0/24",
-    "asn": "10235",
-    "country_code": "AU",
-    "name": "NAB-AS-AP",
-    "org": "National Australia Bank Limited",
-    "domain": "nab.com.au"
-  },
-  {
-    "network": "164.53.86.0/24",
     "asn": "10235",
     "country_code": "AU",
     "name": "NAB-AS-AP",
@@ -432,23 +424,7 @@
     "domain": "nab.com.au"
   },
   {
-    "network": "164.53.252.0/24",
-    "asn": "10235",
-    "country_code": "AU",
-    "name": "NAB-AS-AP",
-    "org": "National Australia Bank Limited",
-    "domain": "nab.com.au"
-  },
-  {
     "network": "164.53.254.0/24",
-    "asn": "10235",
-    "country_code": "AU",
-    "name": "NAB-AS-AP",
-    "org": "National Australia Bank Limited",
-    "domain": "nab.com.au"
-  },
-  {
-    "network": "203.8.32.0/19",
     "asn": "10235",
     "country_code": "AU",
     "name": "NAB-AS-AP",

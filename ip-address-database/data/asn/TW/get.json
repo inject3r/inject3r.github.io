@@ -11696,6 +11696,14 @@
     "domain": "fttx.tw"
   },
   {
+    "network": "123.50.34.0/23",
+    "asn": "18429",
+    "country_code": "TW",
+    "name": "EXTRALAN-TW",
+    "org": "Extra-Lan Technologies Co., LTD",
+    "domain": "fttx.tw"
+  },
+  {
     "network": "123.50.40.0/21",
     "asn": "18429",
     "country_code": "TW",
@@ -11896,14 +11904,6 @@
     "domain": "cochentek.com"
   },
   {
-    "network": "84.75.217.0/24",
-    "asn": "56913",
-    "country_code": "TW",
-    "name": "COCHENTEK-AS",
-    "org": "CoChen Technology LTD.",
-    "domain": "cochentek.com"
-  },
-  {
     "network": "85.237.71.0/24",
     "asn": "56913",
     "country_code": "TW",
@@ -11964,70 +11964,6 @@
     "asn": "56913",
     "country_code": "TW",
     "name": "COCHENTEK-AS",
-    "org": "CoChen Technology LTD.",
-    "domain": "cochentek.com"
-  },
-  {
-    "network": "31.59.72.0/24",
-    "asn": "49608",
-    "country_code": "TW",
-    "name": "COCHENTEK-AS-UK",
-    "org": "CoChen Technology LTD.",
-    "domain": "cochentek.com"
-  },
-  {
-    "network": "31.77.245.0/24",
-    "asn": "49608",
-    "country_code": "TW",
-    "name": "COCHENTEK-AS-UK",
-    "org": "CoChen Technology LTD.",
-    "domain": "cochentek.com"
-  },
-  {
-    "network": "87.76.216.0/24",
-    "asn": "49608",
-    "country_code": "TW",
-    "name": "COCHENTEK-AS-UK",
-    "org": "CoChen Technology LTD.",
-    "domain": "cochentek.com"
-  },
-  {
-    "network": "88.209.247.0/24",
-    "asn": "49608",
-    "country_code": "TW",
-    "name": "COCHENTEK-AS-UK",
-    "org": "CoChen Technology LTD.",
-    "domain": "cochentek.com"
-  },
-  {
-    "network": "96.126.144.0/24",
-    "asn": "49608",
-    "country_code": "TW",
-    "name": "COCHENTEK-AS-UK",
-    "org": "CoChen Technology LTD.",
-    "domain": "cochentek.com"
-  },
-  {
-    "network": "109.64.8.0/24",
-    "asn": "49608",
-    "country_code": "TW",
-    "name": "COCHENTEK-AS-UK",
-    "org": "CoChen Technology LTD.",
-    "domain": "cochentek.com"
-  },
-  {
-    "network": "109.64.25.0/24",
-    "asn": "49608",
-    "country_code": "TW",
-    "name": "COCHENTEK-AS-UK",
-    "org": "CoChen Technology LTD.",
-    "domain": "cochentek.com"
-  },
-  {
-    "network": "201.4.22.0/24",
-    "asn": "49608",
-    "country_code": "TW",
-    "name": "COCHENTEK-AS-UK",
     "org": "CoChen Technology LTD.",
     "domain": "cochentek.com"
   },
@@ -12214,6 +12150,62 @@
     "name": "SHINETEL-AS-TW",
     "org": "SHINE TELECOM CO., LTD.",
     "domain": "shine-telecom.com"
+  },
+  {
+    "network": "31.77.245.0/24",
+    "asn": "49608",
+    "country_code": "TW",
+    "name": "COCHENTEK-AS-UK",
+    "org": "CoChen Technology LTD.",
+    "domain": "cochentek.com"
+  },
+  {
+    "network": "87.76.216.0/24",
+    "asn": "49608",
+    "country_code": "TW",
+    "name": "COCHENTEK-AS-UK",
+    "org": "CoChen Technology LTD.",
+    "domain": "cochentek.com"
+  },
+  {
+    "network": "88.209.247.0/24",
+    "asn": "49608",
+    "country_code": "TW",
+    "name": "COCHENTEK-AS-UK",
+    "org": "CoChen Technology LTD.",
+    "domain": "cochentek.com"
+  },
+  {
+    "network": "96.126.144.0/24",
+    "asn": "49608",
+    "country_code": "TW",
+    "name": "COCHENTEK-AS-UK",
+    "org": "CoChen Technology LTD.",
+    "domain": "cochentek.com"
+  },
+  {
+    "network": "109.64.8.0/24",
+    "asn": "49608",
+    "country_code": "TW",
+    "name": "COCHENTEK-AS-UK",
+    "org": "CoChen Technology LTD.",
+    "domain": "cochentek.com"
+  },
+  {
+    "network": "109.64.25.0/24",
+    "asn": "49608",
+    "country_code": "TW",
+    "name": "COCHENTEK-AS-UK",
+    "org": "CoChen Technology LTD.",
+    "domain": "cochentek.com"
+  },
+  {
+    "network": "201.4.22.0/24",
+    "asn": "49608",
+    "country_code": "TW",
+    "name": "COCHENTEK-AS-UK",
+    "org": "CoChen Technology LTD.",
+    "domain": "cochentek.com"
   },
   {
     "network": "36.50.228.0/24",
@@ -33304,14 +33296,6 @@
     "domain": "imcloud.tw"
   },
   {
-    "network": "45.221.104.0/22",
-    "asn": "134823",
-    "country_code": "TW",
-    "name": "SDCL-AS-AP",
-    "org": "Sky Digital Co., Ltd.",
-    "domain": "imcloud.tw"
-  },
-  {
     "network": "45.221.108.0/22",
     "asn": "134823",
     "country_code": "TW",
@@ -34257,14 +34241,6 @@
   },
   {
     "network": "118.232.116.0/22",
-    "asn": "38841",
-    "country_code": "TW",
-    "name": "kbro-AS-TW",
-    "org": "kbro CO. Ltd.",
-    "domain": "kbro.com.tw"
-  },
-  {
-    "network": "118.232.120.0/22",
     "asn": "38841",
     "country_code": "TW",
     "name": "kbro-AS-TW",
@@ -36593,6 +36569,14 @@
   },
   {
     "network": "180.176.104.0/21",
+    "asn": "38841",
+    "country_code": "TW",
+    "name": "kbro-AS-TW",
+    "org": "kbro CO. Ltd.",
+    "domain": "kbro.com.tw"
+  },
+  {
+    "network": "180.176.120.0/21",
     "asn": "38841",
     "country_code": "TW",
     "name": "kbro-AS-TW",
@@ -45752,6 +45736,70 @@
     "domain": "taiwanmobile.com"
   },
   {
+    "network": "101.13.16.0/22",
+    "asn": "24158",
+    "country_code": "TW",
+    "name": "taiwanmobile-as",
+    "org": "Taiwan Mobile Co., Ltd.",
+    "domain": "taiwanmobile.com"
+  },
+  {
+    "network": "101.13.20.0/22",
+    "asn": "24158",
+    "country_code": "TW",
+    "name": "taiwanmobile-as",
+    "org": "Taiwan Mobile Co., Ltd.",
+    "domain": "taiwanmobile.com"
+  },
+  {
+    "network": "101.13.24.0/22",
+    "asn": "24158",
+    "country_code": "TW",
+    "name": "taiwanmobile-as",
+    "org": "Taiwan Mobile Co., Ltd.",
+    "domain": "taiwanmobile.com"
+  },
+  {
+    "network": "101.13.28.0/22",
+    "asn": "24158",
+    "country_code": "TW",
+    "name": "taiwanmobile-as",
+    "org": "Taiwan Mobile Co., Ltd.",
+    "domain": "taiwanmobile.com"
+  },
+  {
+    "network": "101.13.32.0/22",
+    "asn": "24158",
+    "country_code": "TW",
+    "name": "taiwanmobile-as",
+    "org": "Taiwan Mobile Co., Ltd.",
+    "domain": "taiwanmobile.com"
+  },
+  {
+    "network": "101.13.36.0/22",
+    "asn": "24158",
+    "country_code": "TW",
+    "name": "taiwanmobile-as",
+    "org": "Taiwan Mobile Co., Ltd.",
+    "domain": "taiwanmobile.com"
+  },
+  {
+    "network": "101.13.40.0/22",
+    "asn": "24158",
+    "country_code": "TW",
+    "name": "taiwanmobile-as",
+    "org": "Taiwan Mobile Co., Ltd.",
+    "domain": "taiwanmobile.com"
+  },
+  {
+    "network": "101.13.44.0/22",
+    "asn": "24158",
+    "country_code": "TW",
+    "name": "taiwanmobile-as",
+    "org": "Taiwan Mobile Co., Ltd.",
+    "domain": "taiwanmobile.com"
+  },
+  {
     "network": "101.14.0.0/22",
     "asn": "24158",
     "country_code": "TW",
@@ -45785,6 +45833,22 @@
   },
   {
     "network": "101.14.16.0/22",
+    "asn": "24158",
+    "country_code": "TW",
+    "name": "taiwanmobile-as",
+    "org": "Taiwan Mobile Co., Ltd.",
+    "domain": "taiwanmobile.com"
+  },
+  {
+    "network": "101.14.48.0/22",
+    "asn": "24158",
+    "country_code": "TW",
+    "name": "taiwanmobile-as",
+    "org": "Taiwan Mobile Co., Ltd.",
+    "domain": "taiwanmobile.com"
+  },
+  {
+    "network": "101.14.52.0/22",
     "asn": "24158",
     "country_code": "TW",
     "name": "taiwanmobile-as",
@@ -71888,6 +71952,38 @@
     "domain": "pumo.com.tw"
   },
   {
+    "network": "124.150.128.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "124.150.129.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "124.150.130.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "124.150.131.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
     "network": "124.150.132.0/22",
     "asn": "38843",
     "country_code": "TW",
@@ -71897,6 +71993,30 @@
   },
   {
     "network": "124.150.132.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "124.150.133.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "124.150.134.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "124.150.135.0/24",
     "asn": "38843",
     "country_code": "TW",
     "name": "PUMO-NET",
@@ -71920,6 +72040,14 @@
     "domain": "pumo.com.tw"
   },
   {
+    "network": "223.27.32.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
     "network": "223.27.33.0/24",
     "asn": "38843",
     "country_code": "TW",
@@ -71936,6 +72064,46 @@
     "domain": "pumo.com.tw"
   },
   {
+    "network": "223.27.35.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.36.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.37.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.38.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.39.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
     "network": "223.27.40.0/24",
     "asn": "38843",
     "country_code": "TW",
@@ -71944,7 +72112,55 @@
     "domain": "pumo.com.tw"
   },
   {
+    "network": "223.27.41.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.42.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
     "network": "223.27.43.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.44.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.45.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.46.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.47.0/24",
     "asn": "38843",
     "country_code": "TW",
     "name": "PUMO-NET",
@@ -71968,7 +72184,79 @@
     "domain": "pumo.com.tw"
   },
   {
+    "network": "223.27.49.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.50.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.51.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
     "network": "223.27.52.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.53.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.54.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.55.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.56.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.57.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.58.0/24",
     "asn": "38843",
     "country_code": "TW",
     "name": "PUMO-NET",
@@ -71984,7 +72272,31 @@
     "domain": "pumo.com.tw"
   },
   {
+    "network": "223.27.60.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
     "network": "223.27.61.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.62.0/24",
+    "asn": "38843",
+    "country_code": "TW",
+    "name": "PUMO-NET",
+    "org": "PUMO NETWORK DIGITAL TECHNOLOGY CO.,LTD",
+    "domain": "pumo.com.tw"
+  },
+  {
+    "network": "223.27.63.0/24",
     "asn": "38843",
     "country_code": "TW",
     "name": "PUMO-NET",
@@ -72617,22 +72929,6 @@
   },
   {
     "network": "103.23.108.0/23",
-    "asn": "152611",
-    "country_code": "TW",
-    "name": "BEIDOU",
-    "org": "Taiwan Network Information Center",
-    "domain": "beidou.tw"
-  },
-  {
-    "network": "160.30.78.0/24",
-    "asn": "152611",
-    "country_code": "TW",
-    "name": "BEIDOU",
-    "org": "Taiwan Network Information Center",
-    "domain": "beidou.tw"
-  },
-  {
-    "network": "160.30.79.0/24",
     "asn": "152611",
     "country_code": "TW",
     "name": "BEIDOU",
@@ -76800,30 +77096,6 @@
     "domain": "moe.gov.tw"
   },
   {
-    "network": "120.96.144.0/20",
-    "asn": "1659",
-    "country_code": "TW",
-    "name": "ERX-TANET-ASN1",
-    "org": "Taiwan Academic Network (TANet) Information Center",
-    "domain": "moe.gov.tw"
-  },
-  {
-    "network": "120.96.160.0/19",
-    "asn": "1659",
-    "country_code": "TW",
-    "name": "ERX-TANET-ASN1",
-    "org": "Taiwan Academic Network (TANet) Information Center",
-    "domain": "moe.gov.tw"
-  },
-  {
-    "network": "120.96.192.0/20",
-    "asn": "1659",
-    "country_code": "TW",
-    "name": "ERX-TANET-ASN1",
-    "org": "Taiwan Academic Network (TANet) Information Center",
-    "domain": "moe.gov.tw"
-  },
-  {
     "network": "120.96.208.0/20",
     "asn": "1659",
     "country_code": "TW",
@@ -78048,14 +78320,6 @@
     "domain": "moe.gov.tw"
   },
   {
-    "network": "192.83.193.0/24",
-    "asn": "1659",
-    "country_code": "TW",
-    "name": "ERX-TANET-ASN1",
-    "org": "Taiwan Academic Network (TANet) Information Center",
-    "domain": "moe.gov.tw"
-  },
-  {
     "network": "192.83.196.0/24",
     "asn": "1659",
     "country_code": "TW",
@@ -78217,14 +78481,6 @@
   },
   {
     "network": "203.64.128.0/21",
-    "asn": "1659",
-    "country_code": "TW",
-    "name": "ERX-TANET-ASN1",
-    "org": "Taiwan Academic Network (TANet) Information Center",
-    "domain": "moe.gov.tw"
-  },
-  {
-    "network": "203.64.207.0/24",
     "asn": "1659",
     "country_code": "TW",
     "name": "ERX-TANET-ASN1",
@@ -78521,14 +78777,6 @@
   },
   {
     "network": "210.70.84.0/22",
-    "asn": "1659",
-    "country_code": "TW",
-    "name": "ERX-TANET-ASN1",
-    "org": "Taiwan Academic Network (TANet) Information Center",
-    "domain": "moe.gov.tw"
-  },
-  {
-    "network": "210.70.94.0/23",
     "asn": "1659",
     "country_code": "TW",
     "name": "ERX-TANET-ASN1",
@@ -80617,6 +80865,14 @@
   },
   {
     "network": "165.99.66.0/24",
+    "asn": "152624",
+    "country_code": "TW",
+    "name": "UWAYIO",
+    "org": "Taiwan Network Information Center",
+    "domain": "power.li"
+  },
+  {
+    "network": "2402:b20::/32",
     "asn": "152624",
     "country_code": "TW",
     "name": "UWAYIO",
