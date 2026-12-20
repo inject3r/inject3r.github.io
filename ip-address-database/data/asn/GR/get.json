@@ -4216,14 +4216,6 @@
     "domain": "vodafone.gr"
   },
   {
-    "network": "2a01:8c8::/32",
-    "asn": "3329",
-    "country_code": "GR",
-    "name": "HOL-GR",
-    "org": "Vodafone-panafon Hellenic Telecommunications Company SA",
-    "domain": "vodafone.gr"
-  },
-  {
     "network": "2a02:858::/29",
     "asn": "3329",
     "country_code": "GR",
@@ -8328,7 +8320,7 @@
     "domain": "forthnet.gr"
   },
   {
-    "network": "109.242.72.0/22",
+    "network": "109.242.72.0/23",
     "asn": "25472",
     "country_code": "GR",
     "name": "WIND-AS",
@@ -10536,15 +10528,7 @@
     "domain": "inalan.gr"
   },
   {
-    "network": "45.66.42.0/24",
-    "asn": "200736",
-    "country_code": "GR",
-    "name": "INALAN",
-    "org": "MEDIANET INVEST AE",
-    "domain": "inalan.gr"
-  },
-  {
-    "network": "45.66.43.0/24",
+    "network": "45.66.42.0/23",
     "asn": "200736",
     "country_code": "GR",
     "name": "INALAN",
@@ -19216,14 +19200,6 @@
     "domain": "daminet.gr"
   },
   {
-    "network": "2a06:9801:74d::/48",
-    "asn": "197174",
-    "country_code": "GR",
-    "name": "ANTHOID",
-    "org": "GRIGOROPOULOS RND L.P.",
-    "domain": "dgrig.com"
-  },
-  {
     "network": "2a06:9801:7fa::/48",
     "asn": "219249",
     "country_code": "GR",
@@ -19272,19 +19248,11 @@
     "domain": "spanagiot.gr"
   },
   {
-    "network": "2a0d:3dc1:c4bc::/48",
+    "network": "2a0d:3dc1:c66c::/48",
     "asn": "210312",
     "country_code": "GR",
     "name": "BGP-CLOCK",
     "org": "Antonios A. Chariton",
     "domain": "daknob.net"
-  },
-  {
-    "network": "2a14:6f44:20::/44",
-    "asn": "217936",
-    "country_code": "GR",
-    "name": "AI7KU",
-    "org": "Panagiotis Michail Plessas",
-    "domain": "fttp.gr"
   }
 ]

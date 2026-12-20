@@ -12,12 +12,6 @@
     "country_name": "U.S. Virgin Islands"
   },
   {
-    "network": "8.38.116.0/23",
-    "continent_code": "NA",
-    "country_code": "VI",
-    "country_name": "U.S. Virgin Islands"
-  },
-  {
     "network": "9.170.186.0/23",
     "continent_code": "NA",
     "country_code": "VI",
@@ -30,19 +24,25 @@
     "country_name": "U.S. Virgin Islands"
   },
   {
-    "network": "24.41.133.0/24",
-    "continent_code": "NA",
-    "country_code": "VI",
-    "country_name": "U.S. Virgin Islands"
-  },
-  {
-    "network": "24.41.151.0/24",
-    "continent_code": "NA",
-    "country_code": "VI",
-    "country_name": "U.S. Virgin Islands"
-  },
-  {
     "network": "24.42.3.0/24",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "24.54.232.0/25",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "24.54.232.128/26",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "24.54.232.192/27",
     "continent_code": "NA",
     "country_code": "VI",
     "country_name": "U.S. Virgin Islands"
@@ -60,7 +60,7 @@
     "country_name": "U.S. Virgin Islands"
   },
   {
-    "network": "24.139.99.0/24",
+    "network": "24.55.173.96/27",
     "continent_code": "NA",
     "country_code": "VI",
     "country_name": "U.S. Virgin Islands"
@@ -72,7 +72,7 @@
     "country_name": "U.S. Virgin Islands"
   },
   {
-    "network": "24.139.222.0/24",
+    "network": "24.139.222.0/23",
     "continent_code": "NA",
     "country_code": "VI",
     "country_name": "U.S. Virgin Islands"
@@ -115,6 +115,12 @@
   },
   {
     "network": "64.27.182.0/23",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "64.27.184.0/23",
     "continent_code": "NA",
     "country_code": "VI",
     "country_name": "U.S. Virgin Islands"
@@ -181,12 +187,6 @@
   },
   {
     "network": "74.244.152.0/23",
-    "continent_code": "NA",
-    "country_code": "VI",
-    "country_name": "U.S. Virgin Islands"
-  },
-  {
-    "network": "76.76.174.0/24",
     "continent_code": "NA",
     "country_code": "VI",
     "country_name": "U.S. Virgin Islands"
@@ -312,6 +312,30 @@
     "country_name": "U.S. Virgin Islands"
   },
   {
+    "network": "132.147.225.0/24",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "132.147.226.0/23",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "132.147.228.0/22",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "132.147.232.0/21",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
     "network": "136.22.25.219/32",
     "continent_code": "NA",
     "country_code": "VI",
@@ -354,18 +378,6 @@
     "country_name": "U.S. Virgin Islands"
   },
   {
-    "network": "140.248.57.239/32",
-    "continent_code": "NA",
-    "country_code": "VI",
-    "country_name": "U.S. Virgin Islands"
-  },
-  {
-    "network": "140.248.58.239/32",
-    "continent_code": "NA",
-    "country_code": "VI",
-    "country_name": "U.S. Virgin Islands"
-  },
-  {
     "network": "140.248.59.239/32",
     "continent_code": "NA",
     "country_code": "VI",
@@ -385,12 +397,6 @@
   },
   {
     "network": "140.248.62.239/32",
-    "continent_code": "NA",
-    "country_code": "VI",
-    "country_name": "U.S. Virgin Islands"
-  },
-  {
-    "network": "140.248.63.239/32",
     "continent_code": "NA",
     "country_code": "VI",
     "country_name": "U.S. Virgin Islands"
@@ -576,7 +582,19 @@
     "country_name": "U.S. Virgin Islands"
   },
   {
-    "network": "199.27.96.197/32",
+    "network": "199.76.14.0/24",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "199.77.133.129/32",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "199.77.206.0/23",
     "continent_code": "NA",
     "country_code": "VI",
     "country_name": "U.S. Virgin Islands"
@@ -858,6 +876,12 @@
     "country_name": "U.S. Virgin Islands"
   },
   {
+    "network": "2606:6a40:70::/44",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
     "network": "2a09:3f00:3c20::/44",
     "continent_code": "NA",
     "country_code": "VI",
@@ -894,6 +918,12 @@
     "country_name": "U.S. Virgin Islands"
   },
   {
+    "network": "2606:6a40:10::/45",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
     "network": "2a09:bac4:770::/45",
     "continent_code": "NA",
     "country_code": "VI",
@@ -925,6 +955,12 @@
   },
   {
     "network": "2602:814:ffbc::/46",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "2606:6a40:18::/46",
     "continent_code": "NA",
     "country_code": "VI",
     "country_name": "U.S. Virgin Islands"
@@ -1080,18 +1116,6 @@
     "country_name": "U.S. Virgin Islands"
   },
   {
-    "network": "2a02:26f7:e682::/48",
-    "continent_code": "NA",
-    "country_code": "VI",
-    "country_name": "U.S. Virgin Islands"
-  },
-  {
-    "network": "2a02:26f7:e684::/48",
-    "continent_code": "NA",
-    "country_code": "VI",
-    "country_name": "U.S. Virgin Islands"
-  },
-  {
     "network": "2a04:4e41:3627::/48",
     "continent_code": "NA",
     "country_code": "VI",
@@ -1123,6 +1147,12 @@
   },
   {
     "network": "2a05:dfc1:660b::/48",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "2a05:dfc1:8c2e::/48",
     "continent_code": "NA",
     "country_code": "VI",
     "country_name": "U.S. Virgin Islands"
@@ -1183,6 +1213,12 @@
   },
   {
     "network": "2a10:fa81:18ef::/48",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "2a12:5340:3::/48",
     "continent_code": "NA",
     "country_code": "VI",
     "country_name": "U.S. Virgin Islands"
@@ -1345,6 +1381,18 @@
   },
   {
     "network": "2a02:26f7:e680:4f40::/63",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "2a02:26f7:e682:4f40::/63",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "2a02:26f7:e684:4f40::/63",
     "continent_code": "NA",
     "country_code": "VI",
     "country_name": "U.S. Virgin Islands"
@@ -1602,7 +1650,31 @@
     "country_name": "U.S. Virgin Islands"
   },
   {
+    "network": "2a02:26f7:e682:4000::/64",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "2a02:26f7:e682:4f42::/64",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
     "network": "2a02:26f7:e683:4000::/64",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "2a02:26f7:e684:4000::/64",
+    "continent_code": "NA",
+    "country_code": "VI",
+    "country_name": "U.S. Virgin Islands"
+  },
+  {
+    "network": "2a02:26f7:e684:4f42::/64",
     "continent_code": "NA",
     "country_code": "VI",
     "country_name": "U.S. Virgin Islands"

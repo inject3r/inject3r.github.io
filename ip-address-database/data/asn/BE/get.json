@@ -2136,6 +2136,14 @@
     "domain": "hermes-telecom.net"
   },
   {
+    "network": "86.39.40.0/24",
+    "asn": "50083",
+    "country_code": "BE",
+    "name": "HERMES-TELECOM-BACKBONE",
+    "org": "Hermes Telecom BVBA",
+    "domain": "hermes-telecom.net"
+  },
+  {
     "network": "91.208.164.0/24",
     "asn": "50083",
     "country_code": "BE",
@@ -5416,38 +5424,6 @@
     "domain": "white2net.com"
   },
   {
-    "network": "176.105.246.0/24",
-    "asn": "209768",
-    "country_code": "BE",
-    "name": "white2net",
-    "org": "white2net Srl",
-    "domain": "white2net.com"
-  },
-  {
-    "network": "191.96.176.0/24",
-    "asn": "209768",
-    "country_code": "BE",
-    "name": "white2net",
-    "org": "white2net Srl",
-    "domain": "white2net.com"
-  },
-  {
-    "network": "2a12:5840:1f0::/48",
-    "asn": "209768",
-    "country_code": "BE",
-    "name": "white2net",
-    "org": "white2net Srl",
-    "domain": "white2net.com"
-  },
-  {
-    "network": "2a12:5840:1f1::/48",
-    "asn": "209768",
-    "country_code": "BE",
-    "name": "white2net",
-    "org": "white2net Srl",
-    "domain": "white2net.com"
-  },
-  {
     "network": "2a12:5840:1f2::/48",
     "asn": "209768",
     "country_code": "BE",
@@ -6025,6 +6001,14 @@
   },
   {
     "network": "93.92.17.0/24",
+    "asn": "209725",
+    "country_code": "BE",
+    "name": "FASTFIBER",
+    "org": "Localitel bvba",
+    "domain": "rootsecurity.be"
+  },
+  {
+    "network": "93.92.22.0/23",
     "asn": "209725",
     "country_code": "BE",
     "name": "FASTFIBER",
@@ -12312,6 +12296,22 @@
     "domain": "itaf.eu"
   },
   {
+    "network": "145.11.146.0/24",
+    "asn": "218161",
+    "country_code": "BE",
+    "name": "FLOOFNET",
+    "org": "Gilles Brands",
+    "domain": "magicvpn.eu"
+  },
+  {
+    "network": "2a12:4946:e621::/48",
+    "asn": "218161",
+    "country_code": "BE",
+    "name": "FLOOFNET",
+    "org": "Gilles Brands",
+    "domain": "magicvpn.eu"
+  },
+  {
     "network": "145.60.0.0/21",
     "asn": "197949",
     "country_code": "BE",
@@ -16976,6 +16976,14 @@
     "domain": "mail.be"
   },
   {
+    "network": "2a06:de01:c4::/48",
+    "asn": "209552",
+    "country_code": "BE",
+    "name": "Jan",
+    "org": "Jan Siroky",
+    "domain": "mail.be"
+  },
+  {
     "network": "2a0b:4e07:2d::/48",
     "asn": "209552",
     "country_code": "BE",
@@ -17248,14 +17256,6 @@
     "domain": "servperso.net"
   },
   {
-    "network": "2a0f:8d00::/48",
-    "asn": "208214",
-    "country_code": "BE",
-    "name": "LINK2LINK_CUSTOMER",
-    "org": "Link2Link SA",
-    "domain": "link2link.be"
-  },
-  {
     "network": "2a10:2f00:109::/48",
     "asn": "207650",
     "country_code": "BE",
@@ -17286,13 +17286,5 @@
     "name": "ALEX-AS",
     "org": "Alexandre Olemans",
     "domain": "olemans.be"
-  },
-  {
-    "network": "2a12:4946:e621::/48",
-    "asn": "218161",
-    "country_code": "BE",
-    "name": "FLOOFNET",
-    "org": "Gilles Brands",
-    "domain": "magicvpn.eu"
   }
 ]

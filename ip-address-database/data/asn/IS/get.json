@@ -160,14 +160,6 @@
     "domain": "ljosleidarinn.is"
   },
   {
-    "network": "193.4.56.0/23",
-    "asn": "12969",
-    "country_code": "IS",
-    "name": "Vodafone_Iceland",
-    "org": "Ljosleidarinn ehf",
-    "domain": "ljosleidarinn.is"
-  },
-  {
     "network": "193.4.60.0/22",
     "asn": "12969",
     "country_code": "IS",
@@ -1433,14 +1425,6 @@
   },
   {
     "network": "2a01:8280::/32",
-    "asn": "44735",
-    "country_code": "IS",
-    "name": "SIP-ASN",
-    "org": "Nova hf",
-    "domain": "nova.is"
-  },
-  {
-    "network": "2a01:8280:dc02::/48",
     "asn": "44735",
     "country_code": "IS",
     "name": "SIP-ASN",
@@ -2841,6 +2825,14 @@
   },
   {
     "network": "213.190.96.0/19",
+    "asn": "25509",
+    "country_code": "IS",
+    "name": "VORTEX-AS",
+    "org": "Hringidan ehf / Vortex Inc",
+    "domain": "vortex.is"
+  },
+  {
+    "network": "2a00:5380::/29",
     "asn": "25509",
     "country_code": "IS",
     "name": "VORTEX-AS",

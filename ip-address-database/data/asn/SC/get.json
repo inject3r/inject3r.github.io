@@ -624,14 +624,6 @@
     "domain": "koddos.com"
   },
   {
-    "network": "217.60.16.0/24",
-    "asn": "206264",
-    "country_code": "SC",
-    "name": "AMARUTU-TECHNOLOGY",
-    "org": "Amarutu Technology Ltd",
-    "domain": "koddos.com"
-  },
-  {
     "network": "2402:7840::/32",
     "asn": "206264",
     "country_code": "SC",
@@ -6144,6 +6136,14 @@
     "domain": "justg.com"
   },
   {
+    "network": "102.220.89.0/24",
+    "asn": "328543",
+    "country_code": "SC",
+    "name": "sun-asn",
+    "org": "Sun Network Company Limited",
+    "domain": "justg.com"
+  },
+  {
     "network": "102.220.90.0/24",
     "asn": "328543",
     "country_code": "SC",
@@ -7168,132 +7168,20 @@
     "domain": "dedi1.com"
   },
   {
-    "network": "91.227.168.0/24",
-    "asn": "211238",
+    "network": "86.62.18.0/24",
+    "asn": "42375",
     "country_code": "SC",
-    "name": "DCYBER",
-    "org": "Dedicated Cyber Limited",
-    "domain": "dedicatedcyber.com"
+    "name": "iNET-AS",
+    "org": "iNet Ltd",
+    "domain": "inetworkx.net"
   },
   {
-    "network": "91.247.38.0/24",
-    "asn": "61336",
+    "network": "86.62.19.0/24",
+    "asn": "42375",
     "country_code": "SC",
-    "name": "IslandServers-AS",
-    "org": "Island Servers LTD",
-    "domain": "protonmail.com"
-  },
-  {
-    "network": "94.241.132.0/22",
-    "asn": "201936",
-    "country_code": "SC",
-    "name": "RGHL1-AS",
-    "org": "REDSTART GROUP HOLDING LTD",
-    "domain": "rsholding.org"
-  },
-  {
-    "network": "102.130.50.0/24",
-    "asn": "328383",
-    "country_code": "SC",
-    "name": "xTom-Limited-AS",
-    "org": "xTom Limited",
-    "domain": "xtom.com"
-  },
-  {
-    "network": "2c0f:ec00::/48",
-    "asn": "328383",
-    "country_code": "SC",
-    "name": "xTom-Limited-AS",
-    "org": "xTom Limited",
-    "domain": "xtom.com"
-  },
-  {
-    "network": "102.141.236.0/24",
-    "asn": "327861",
-    "country_code": "SC",
-    "name": "ICT-Department-Seychelles-Govt",
-    "org": "Department of ICT Government of Seychelles",
-    "domain": "ict.gov.sc"
-  },
-  {
-    "network": "196.13.208.0/24",
-    "asn": "327861",
-    "country_code": "SC",
-    "name": "ICT-Department-Seychelles-Govt",
-    "org": "Department of ICT Government of Seychelles",
-    "domain": "ict.gov.sc"
-  },
-  {
-    "network": "102.222.76.0/23",
-    "asn": "328703",
-    "country_code": "SC",
-    "name": "Seven-Network-Seychelles-AS",
-    "org": "Seven Network Inc.",
-    "domain": "seven.network"
-  },
-  {
-    "network": "102.222.78.0/23",
-    "asn": "328703",
-    "country_code": "SC",
-    "name": "Seven-Network-Seychelles-AS",
-    "org": "Seven Network Inc.",
-    "domain": "seven.network"
-  },
-  {
-    "network": "104.224.80.0/24",
-    "asn": "199834",
-    "country_code": "SC",
-    "name": "ipsolus",
-    "org": "IP Solus Inc",
-    "domain": "ipsolus.net"
-  },
-  {
-    "network": "168.80.32.0/24",
-    "asn": "199834",
-    "country_code": "SC",
-    "name": "ipsolus",
-    "org": "IP Solus Inc",
-    "domain": "ipsolus.net"
-  },
-  {
-    "network": "174.140.226.0/24",
-    "asn": "199834",
-    "country_code": "SC",
-    "name": "ipsolus",
-    "org": "IP Solus Inc",
-    "domain": "ipsolus.net"
-  },
-  {
-    "network": "185.141.26.0/24",
-    "asn": "199834",
-    "country_code": "SC",
-    "name": "ipsolus",
-    "org": "IP Solus Inc",
-    "domain": "ipsolus.net"
-  },
-  {
-    "network": "185.188.31.0/24",
-    "asn": "199834",
-    "country_code": "SC",
-    "name": "ipsolus",
-    "org": "IP Solus Inc",
-    "domain": "ipsolus.net"
-  },
-  {
-    "network": "193.37.42.0/24",
-    "asn": "199834",
-    "country_code": "SC",
-    "name": "ipsolus",
-    "org": "IP Solus Inc",
-    "domain": "ipsolus.net"
-  },
-  {
-    "network": "2001:37c0::/29",
-    "asn": "199834",
-    "country_code": "SC",
-    "name": "ipsolus",
-    "org": "IP Solus Inc",
-    "domain": "ipsolus.net"
+    "name": "iNET-AS",
+    "org": "iNet Ltd",
+    "domain": "inetworkx.net"
   },
   {
     "network": "140.225.96.0/24",
@@ -9718,6 +9606,134 @@
     "name": "iNET-AS",
     "org": "iNet Ltd",
     "domain": "inetworkx.net"
+  },
+  {
+    "network": "91.227.168.0/24",
+    "asn": "211238",
+    "country_code": "SC",
+    "name": "DCYBER",
+    "org": "Dedicated Cyber Limited",
+    "domain": "dedicatedcyber.com"
+  },
+  {
+    "network": "91.247.38.0/24",
+    "asn": "61336",
+    "country_code": "SC",
+    "name": "IslandServers-AS",
+    "org": "Island Servers LTD",
+    "domain": "protonmail.com"
+  },
+  {
+    "network": "94.241.132.0/22",
+    "asn": "201936",
+    "country_code": "SC",
+    "name": "RGHL1-AS",
+    "org": "REDSTART GROUP HOLDING LTD",
+    "domain": "rsholding.org"
+  },
+  {
+    "network": "102.130.50.0/24",
+    "asn": "328383",
+    "country_code": "SC",
+    "name": "xTom-Limited-AS",
+    "org": "xTom Limited",
+    "domain": "xtom.com"
+  },
+  {
+    "network": "2c0f:ec00::/48",
+    "asn": "328383",
+    "country_code": "SC",
+    "name": "xTom-Limited-AS",
+    "org": "xTom Limited",
+    "domain": "xtom.com"
+  },
+  {
+    "network": "102.141.236.0/24",
+    "asn": "327861",
+    "country_code": "SC",
+    "name": "ICT-Department-Seychelles-Govt",
+    "org": "Department of ICT Government of Seychelles",
+    "domain": "ict.gov.sc"
+  },
+  {
+    "network": "196.13.208.0/24",
+    "asn": "327861",
+    "country_code": "SC",
+    "name": "ICT-Department-Seychelles-Govt",
+    "org": "Department of ICT Government of Seychelles",
+    "domain": "ict.gov.sc"
+  },
+  {
+    "network": "102.222.76.0/23",
+    "asn": "328703",
+    "country_code": "SC",
+    "name": "Seven-Network-Seychelles-AS",
+    "org": "Seven Network Inc.",
+    "domain": "seven.network"
+  },
+  {
+    "network": "102.222.78.0/23",
+    "asn": "328703",
+    "country_code": "SC",
+    "name": "Seven-Network-Seychelles-AS",
+    "org": "Seven Network Inc.",
+    "domain": "seven.network"
+  },
+  {
+    "network": "104.224.80.0/24",
+    "asn": "199834",
+    "country_code": "SC",
+    "name": "ipsolus",
+    "org": "IP Solus Inc",
+    "domain": "ipsolus.net"
+  },
+  {
+    "network": "168.80.32.0/24",
+    "asn": "199834",
+    "country_code": "SC",
+    "name": "ipsolus",
+    "org": "IP Solus Inc",
+    "domain": "ipsolus.net"
+  },
+  {
+    "network": "174.140.226.0/24",
+    "asn": "199834",
+    "country_code": "SC",
+    "name": "ipsolus",
+    "org": "IP Solus Inc",
+    "domain": "ipsolus.net"
+  },
+  {
+    "network": "185.141.26.0/24",
+    "asn": "199834",
+    "country_code": "SC",
+    "name": "ipsolus",
+    "org": "IP Solus Inc",
+    "domain": "ipsolus.net"
+  },
+  {
+    "network": "185.188.31.0/24",
+    "asn": "199834",
+    "country_code": "SC",
+    "name": "ipsolus",
+    "org": "IP Solus Inc",
+    "domain": "ipsolus.net"
+  },
+  {
+    "network": "193.37.42.0/24",
+    "asn": "199834",
+    "country_code": "SC",
+    "name": "ipsolus",
+    "org": "IP Solus Inc",
+    "domain": "ipsolus.net"
+  },
+  {
+    "network": "2001:37c0::/29",
+    "asn": "199834",
+    "country_code": "SC",
+    "name": "ipsolus",
+    "org": "IP Solus Inc",
+    "domain": "ipsolus.net"
   },
   {
     "network": "147.45.112.0/24",

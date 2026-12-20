@@ -32,7 +32,7 @@
     "domain": "optimus.com.bd"
   },
   {
-    "network": "2402:e20::/40",
+    "network": "2402:e20::/48",
     "asn": "141988",
     "country_code": "BD",
     "name": "OPTIMUS-AS-AP",
@@ -40,7 +40,23 @@
     "domain": "optimus.com.bd"
   },
   {
-    "network": "2402:e20:1000::/40",
+    "network": "2402:e20:1::/48",
+    "asn": "141988",
+    "country_code": "BD",
+    "name": "OPTIMUS-AS-AP",
+    "org": "Optimus Technologies",
+    "domain": "optimus.com.bd"
+  },
+  {
+    "network": "2402:e20:1000::/48",
+    "asn": "141988",
+    "country_code": "BD",
+    "name": "OPTIMUS-AS-AP",
+    "org": "Optimus Technologies",
+    "domain": "optimus.com.bd"
+  },
+  {
+    "network": "2402:e20:1001::/48",
     "asn": "141988",
     "country_code": "BD",
     "name": "OPTIMUS-AS-AP",

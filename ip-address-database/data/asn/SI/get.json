@@ -681,65 +681,17 @@
   },
   {
     "network": "5.32.136.0/21",
-    "asn": "12778",
+    "asn": "44549",
     "country_code": "SI",
-    "name": "SGN",
+    "name": "MEGA-M-AS",
     "org": "MEGA M, d.o.o.",
     "domain": "mega-m.net"
   },
   {
-    "network": "77.234.128.0/19",
-    "asn": "12778",
+    "network": "2a06:c180::/29",
+    "asn": "44549",
     "country_code": "SI",
-    "name": "SGN",
-    "org": "MEGA M, d.o.o.",
-    "domain": "mega-m.net"
-  },
-  {
-    "network": "91.199.161.0/24",
-    "asn": "12778",
-    "country_code": "SI",
-    "name": "SGN",
-    "org": "MEGA M, d.o.o.",
-    "domain": "mega-m.net"
-  },
-  {
-    "network": "185.205.116.0/22",
-    "asn": "12778",
-    "country_code": "SI",
-    "name": "SGN",
-    "org": "MEGA M, d.o.o.",
-    "domain": "mega-m.net"
-  },
-  {
-    "network": "185.205.116.0/24",
-    "asn": "12778",
-    "country_code": "SI",
-    "name": "SGN",
-    "org": "MEGA M, d.o.o.",
-    "domain": "mega-m.net"
-  },
-  {
-    "network": "194.247.162.0/23",
-    "asn": "12778",
-    "country_code": "SI",
-    "name": "SGN",
-    "org": "MEGA M, d.o.o.",
-    "domain": "mega-m.net"
-  },
-  {
-    "network": "212.72.96.0/19",
-    "asn": "12778",
-    "country_code": "SI",
-    "name": "SGN",
-    "org": "MEGA M, d.o.o.",
-    "domain": "mega-m.net"
-  },
-  {
-    "network": "2a02:d68::/32",
-    "asn": "12778",
-    "country_code": "SI",
-    "name": "SGN",
+    "name": "MEGA-M-AS",
     "org": "MEGA M, d.o.o.",
     "domain": "mega-m.net"
   },
@@ -2145,6 +2097,14 @@
   },
   {
     "network": "185.190.83.0/24",
+    "asn": "200325",
+    "country_code": "SI",
+    "name": "BunnyCDN",
+    "org": "BUNNYWAY, informacijske storitve d.o.o.",
+    "domain": "bunny.net"
+  },
+  {
+    "network": "192.119.172.0/22",
     "asn": "200325",
     "country_code": "SI",
     "name": "BunnyCDN",
@@ -4510,6 +4470,62 @@
     "name": "SI-STELKOM",
     "org": "Stelkom d.o.o.",
     "domain": "stelkom.si"
+  },
+  {
+    "network": "77.234.128.0/19",
+    "asn": "12778",
+    "country_code": "SI",
+    "name": "SGN",
+    "org": "MEGA M, d.o.o.",
+    "domain": "mega-m.net"
+  },
+  {
+    "network": "91.199.161.0/24",
+    "asn": "12778",
+    "country_code": "SI",
+    "name": "SGN",
+    "org": "MEGA M, d.o.o.",
+    "domain": "mega-m.net"
+  },
+  {
+    "network": "185.205.116.0/22",
+    "asn": "12778",
+    "country_code": "SI",
+    "name": "SGN",
+    "org": "MEGA M, d.o.o.",
+    "domain": "mega-m.net"
+  },
+  {
+    "network": "185.205.116.0/24",
+    "asn": "12778",
+    "country_code": "SI",
+    "name": "SGN",
+    "org": "MEGA M, d.o.o.",
+    "domain": "mega-m.net"
+  },
+  {
+    "network": "194.247.162.0/23",
+    "asn": "12778",
+    "country_code": "SI",
+    "name": "SGN",
+    "org": "MEGA M, d.o.o.",
+    "domain": "mega-m.net"
+  },
+  {
+    "network": "212.72.96.0/19",
+    "asn": "12778",
+    "country_code": "SI",
+    "name": "SGN",
+    "org": "MEGA M, d.o.o.",
+    "domain": "mega-m.net"
+  },
+  {
+    "network": "2a02:d68::/32",
+    "asn": "12778",
+    "country_code": "SI",
+    "name": "SGN",
+    "org": "MEGA M, d.o.o.",
+    "domain": "mega-m.net"
   },
   {
     "network": "81.30.101.0/24",
@@ -7952,22 +7968,6 @@
     "domain": "telekom.si"
   },
   {
-    "network": "2001:678:9d8::/48",
-    "asn": "215844",
-    "country_code": "SI",
-    "name": "xcs3com",
-    "org": "Primoz Pokerznik",
-    "domain": "xcs3.com"
-  },
-  {
-    "network": "2a06:9801:215::/48",
-    "asn": "215844",
-    "country_code": "SI",
-    "name": "xcs3com",
-    "org": "Primoz Pokerznik",
-    "domain": "xcs3.com"
-  },
-  {
     "network": "2001:678:b74::/48",
     "asn": "215472",
     "country_code": "SI",
@@ -7990,6 +7990,14 @@
     "name": "LANCOM-SI",
     "org": "LANCOM inzeniring racunalniskig sistemov d.o.o.",
     "domain": "lancom.si"
+  },
+  {
+    "network": "2a00:5542:2000::/48",
+    "asn": "218065",
+    "country_code": "SI",
+    "name": "PRUNK",
+    "org": "Jan Prunk",
+    "domain": "prunk.si"
   },
   {
     "network": "2a00:5542:2002::/48",

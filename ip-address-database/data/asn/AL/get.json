@@ -1064,6 +1064,14 @@
     "domain": "rscomputers-ks.com"
   },
   {
+    "network": "195.144.24.0/24",
+    "asn": "213900",
+    "country_code": "AL",
+    "name": "rs",
+    "org": "RS Computers L.L.C",
+    "domain": "rscomputers-ks.com"
+  },
+  {
     "network": "217.60.96.0/24",
     "asn": "213900",
     "country_code": "AL",
@@ -1089,6 +1097,14 @@
   },
   {
     "network": "2a13:c8c3:b000::/36",
+    "asn": "213900",
+    "country_code": "AL",
+    "name": "rs",
+    "org": "RS Computers L.L.C",
+    "domain": "rscomputers-ks.com"
+  },
+  {
+    "network": "2a13:c8c3:c000::/36",
     "asn": "213900",
     "country_code": "AL",
     "name": "rs",
@@ -1137,14 +1153,6 @@
   },
   {
     "network": "85.155.228.0/24",
-    "asn": "210464",
-    "country_code": "AL",
-    "name": "AVSISP",
-    "org": "ANDREW KRISTULI",
-    "domain": "avsisp.com"
-  },
-  {
-    "network": "195.144.24.0/24",
     "asn": "210464",
     "country_code": "AL",
     "name": "AVSISP",
@@ -3168,14 +3176,6 @@
     "domain": "ipko.com"
   },
   {
-    "network": "46.99.32.0/19",
-    "asn": "21246",
-    "country_code": "AL",
-    "name": "IPKO-AS",
-    "org": "IPKO Telecommunications LLC",
-    "domain": "ipko.com"
-  },
-  {
     "network": "46.99.64.0/18",
     "asn": "21246",
     "country_code": "AL",
@@ -3272,6 +3272,22 @@
     "domain": "ipko.com"
   },
   {
+    "network": "2a03:4b80:be00::/42",
+    "asn": "21246",
+    "country_code": "AL",
+    "name": "IPKO-AS",
+    "org": "IPKO Telecommunications LLC",
+    "domain": "ipko.com"
+  },
+  {
+    "network": "2a03:4b80:be40::/42",
+    "asn": "21246",
+    "country_code": "AL",
+    "name": "IPKO-AS",
+    "org": "IPKO Telecommunications LLC",
+    "domain": "ipko.com"
+  },
+  {
     "network": "46.183.120.0/24",
     "asn": "56468",
     "country_code": "AL",
@@ -3313,6 +3329,22 @@
   },
   {
     "network": "46.183.125.0/24",
+    "asn": "56468",
+    "country_code": "AL",
+    "name": "mcnet",
+    "org": "MC NETWORKING Sh.p.k.",
+    "domain": "mcn.al"
+  },
+  {
+    "network": "46.183.126.0/24",
+    "asn": "56468",
+    "country_code": "AL",
+    "name": "mcnet",
+    "org": "MC NETWORKING Sh.p.k.",
+    "domain": "mcn.al"
+  },
+  {
+    "network": "46.183.127.0/24",
     "asn": "56468",
     "country_code": "AL",
     "name": "mcnet",
@@ -5544,14 +5576,6 @@
     "domain": "vodafone.com"
   },
   {
-    "network": "2a03:6947:100::/40",
-    "asn": "50973",
-    "country_code": "AL",
-    "name": "VODAFONE-AL-ASN",
-    "org": "Vodafone Albania Sh.A.",
-    "domain": "vodafone.com"
-  },
-  {
     "network": "2a0a:a0c0::/29",
     "asn": "50973",
     "country_code": "AL",
@@ -6832,14 +6856,6 @@
     "domain": "ibc.al"
   },
   {
-    "network": "157.173.38.0/24",
-    "asn": "57388",
-    "country_code": "AL",
-    "name": "IBC-AS",
-    "org": "I.B.C - Telecom Sh.p.k.",
-    "domain": "ibc.al"
-  },
-  {
     "network": "185.85.152.0/22",
     "asn": "57388",
     "country_code": "AL",
@@ -7104,28 +7120,12 @@
     "domain": "akshi.gov.al"
   },
   {
-    "network": "146.0.16.0/21",
-    "asn": "57070",
+    "network": "135.126.10.0/24",
+    "asn": "8553",
     "country_code": "AL",
-    "name": "ITCOM-Shkoder",
-    "org": "ITCOM Shpk",
-    "domain": "itcom.al"
-  },
-  {
-    "network": "185.200.248.0/22",
-    "asn": "57070",
-    "country_code": "AL",
-    "name": "ITCOM-Shkoder",
-    "org": "ITCOM Shpk",
-    "domain": "itcom.al"
-  },
-  {
-    "network": "2a0a:bac0::/29",
-    "asn": "57070",
-    "country_code": "AL",
-    "name": "ITCOM-Shkoder",
-    "org": "ITCOM Shpk",
-    "domain": "itcom.al"
+    "name": "HOSTAL",
+    "org": "Host.AL Shpk",
+    "domain": "host.al"
   },
   {
     "network": "149.245.214.0/24",
@@ -7182,6 +7182,30 @@
     "name": "HOSTAL",
     "org": "Host.AL Shpk",
     "domain": "host.al"
+  },
+  {
+    "network": "146.0.16.0/21",
+    "asn": "57070",
+    "country_code": "AL",
+    "name": "ITCOM-Shkoder",
+    "org": "ITCOM Shpk",
+    "domain": "itcom.al"
+  },
+  {
+    "network": "185.200.248.0/22",
+    "asn": "57070",
+    "country_code": "AL",
+    "name": "ITCOM-Shkoder",
+    "org": "ITCOM Shpk",
+    "domain": "itcom.al"
+  },
+  {
+    "network": "2a0a:bac0::/29",
+    "asn": "57070",
+    "country_code": "AL",
+    "name": "ITCOM-Shkoder",
+    "org": "ITCOM Shpk",
+    "domain": "itcom.al"
   },
   {
     "network": "158.173.160.0/24",
@@ -8041,14 +8065,6 @@
   },
   {
     "network": "185.204.154.0/24",
-    "asn": "209442",
-    "country_code": "AL",
-    "name": "FastNet-Korce",
-    "org": "FASTNET ALBANIA Sh.p.k",
-    "domain": "fastnet.al"
-  },
-  {
-    "network": "185.221.252.0/22",
     "asn": "209442",
     "country_code": "AL",
     "name": "FastNet-Korce",

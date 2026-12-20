@@ -1,17 +1,5 @@
 [
   {
-    "network": "2.58.8.0/23",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
-    "network": "2.58.10.0/24",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
     "network": "5.62.60.152/30",
     "continent_code": "EU",
     "country_code": "GI",
@@ -24,13 +12,7 @@
     "country_name": "Gibraltar"
   },
   {
-    "network": "5.150.152.0/22",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
-    "network": "31.222.48.0/22",
+    "network": "31.222.51.0/24",
     "continent_code": "EU",
     "country_code": "GI",
     "country_name": "Gibraltar"
@@ -48,7 +30,13 @@
     "country_name": "Gibraltar"
   },
   {
-    "network": "31.222.56.0/21",
+    "network": "31.222.56.0/24",
+    "continent_code": "EU",
+    "country_code": "GI",
+    "country_name": "Gibraltar"
+  },
+  {
+    "network": "31.222.62.0/24",
     "continent_code": "EU",
     "country_code": "GI",
     "country_name": "Gibraltar"
@@ -204,43 +192,7 @@
     "country_name": "Gibraltar"
   },
   {
-    "network": "94.131.1.16/28",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
-    "network": "94.131.1.32/27",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
-    "network": "94.131.1.64/26",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
-    "network": "94.131.1.128/25",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
-    "network": "94.131.52.0/24",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
-    "network": "94.131.55.0/24",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
-    "network": "94.131.56.0/23",
+    "network": "94.131.56.0/24",
     "continent_code": "EU",
     "country_code": "GI",
     "country_name": "Gibraltar"
@@ -444,18 +396,6 @@
     "country_name": "Gibraltar"
   },
   {
-    "network": "140.248.57.82/32",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
-    "network": "140.248.58.82/32",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
     "network": "140.248.59.82/32",
     "continent_code": "EU",
     "country_code": "GI",
@@ -475,12 +415,6 @@
   },
   {
     "network": "140.248.62.82/32",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
-    "network": "140.248.63.82/32",
     "continent_code": "EU",
     "country_code": "GI",
     "country_name": "Gibraltar"
@@ -523,12 +457,6 @@
   },
   {
     "network": "146.75.210.30/31",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
-    "network": "147.189.164.0/22",
     "continent_code": "EU",
     "country_code": "GI",
     "country_name": "Gibraltar"
@@ -708,18 +636,6 @@
     "country_name": "Gibraltar"
   },
   {
-    "network": "163.116.169.111/32",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
-    "network": "163.116.169.112/32",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
     "network": "172.225.162.64/28",
     "continent_code": "EU",
     "country_code": "GI",
@@ -840,18 +756,6 @@
     "country_name": "Gibraltar"
   },
   {
-    "network": "185.149.69.0/24",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
-    "network": "185.149.71.0/24",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
     "network": "185.192.4.0/22",
     "continent_code": "EU",
     "country_code": "GI",
@@ -876,12 +780,6 @@
     "country_name": "Gibraltar"
   },
   {
-    "network": "193.34.188.0/23",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
     "network": "193.84.183.96/28",
     "continent_code": "EU",
     "country_code": "GI",
@@ -901,12 +799,6 @@
   },
   {
     "network": "195.166.192.0/19",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
-    "network": "195.212.11.168/29",
     "continent_code": "EU",
     "country_code": "GI",
     "country_name": "Gibraltar"
@@ -954,25 +846,55 @@
     "country_name": "Gibraltar"
   },
   {
-    "network": "212.22.224.0/20",
+    "network": "212.22.226.0/24",
     "continent_code": "EU",
     "country_code": "GI",
     "country_name": "Gibraltar"
   },
   {
-    "network": "212.22.240.0/21",
+    "network": "212.22.230.0/24",
     "continent_code": "EU",
     "country_code": "GI",
     "country_name": "Gibraltar"
   },
   {
-    "network": "212.22.252.0/22",
+    "network": "212.22.235.0/24",
     "continent_code": "EU",
     "country_code": "GI",
     "country_name": "Gibraltar"
   },
   {
-    "network": "212.86.107.0/24",
+    "network": "212.22.236.0/23",
+    "continent_code": "EU",
+    "country_code": "GI",
+    "country_name": "Gibraltar"
+  },
+  {
+    "network": "212.22.238.0/24",
+    "continent_code": "EU",
+    "country_code": "GI",
+    "country_name": "Gibraltar"
+  },
+  {
+    "network": "212.22.243.0/24",
+    "continent_code": "EU",
+    "country_code": "GI",
+    "country_name": "Gibraltar"
+  },
+  {
+    "network": "212.22.244.0/22",
+    "continent_code": "EU",
+    "country_code": "GI",
+    "country_name": "Gibraltar"
+  },
+  {
+    "network": "212.22.253.0/24",
+    "continent_code": "EU",
+    "country_code": "GI",
+    "country_name": "Gibraltar"
+  },
+  {
+    "network": "212.22.255.0/24",
     "continent_code": "EU",
     "country_code": "GI",
     "country_name": "Gibraltar"
@@ -1039,12 +961,6 @@
   },
   {
     "network": "2a09:82c0::/29",
-    "continent_code": "EU",
-    "country_code": "GI",
-    "country_name": "Gibraltar"
-  },
-  {
-    "network": "2a0a:8680::/29",
     "continent_code": "EU",
     "country_code": "GI",
     "country_name": "Gibraltar"

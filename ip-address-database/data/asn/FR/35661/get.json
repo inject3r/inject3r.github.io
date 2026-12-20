@@ -64,14 +64,6 @@
     "domain": "virtuasys.eu"
   },
   {
-    "network": "77.67.9.0/24",
-    "asn": "35661",
-    "country_code": "FR",
-    "name": "VIRTUASYS-EU",
-    "org": "VIRTUA SYSTEMS SAS",
-    "domain": "virtuasys.eu"
-  },
-  {
     "network": "79.176.70.0/24",
     "asn": "35661",
     "country_code": "FR",
@@ -105,6 +97,14 @@
   },
   {
     "network": "135.126.46.0/24",
+    "asn": "35661",
+    "country_code": "FR",
+    "name": "VIRTUASYS-EU",
+    "org": "VIRTUA SYSTEMS SAS",
+    "domain": "virtuasys.eu"
+  },
+  {
+    "network": "135.126.103.0/24",
     "asn": "35661",
     "country_code": "FR",
     "name": "VIRTUASYS-EU",
@@ -312,7 +312,15 @@
     "domain": "virtuasys.eu"
   },
   {
-    "network": "2a05:dfc3:7000::/38",
+    "network": "2a05:dfc3:5000::/36",
+    "asn": "35661",
+    "country_code": "FR",
+    "name": "VIRTUASYS-EU",
+    "org": "VIRTUA SYSTEMS SAS",
+    "domain": "virtuasys.eu"
+  },
+  {
+    "network": "2a05:dfc3:5eb9::/48",
     "asn": "35661",
     "country_code": "FR",
     "name": "VIRTUASYS-EU",
@@ -473,14 +481,6 @@
   },
   {
     "network": "2a14:7583:5a80::/41",
-    "asn": "35661",
-    "country_code": "FR",
-    "name": "VIRTUASYS-EU",
-    "org": "VIRTUA SYSTEMS SAS",
-    "domain": "virtuasys.eu"
-  },
-  {
-    "network": "2a14:7583:5a90::/44",
     "asn": "35661",
     "country_code": "FR",
     "name": "VIRTUASYS-EU",

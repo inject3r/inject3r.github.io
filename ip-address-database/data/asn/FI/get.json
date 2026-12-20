@@ -1680,6 +1680,14 @@
     "domain": "datacenter.fi"
   },
   {
+    "network": "193.143.118.0/24",
+    "asn": "41369",
+    "country_code": "FI",
+    "name": "DATACENTER-AS",
+    "org": "Advania Finland Oy",
+    "domain": "datacenter.fi"
+  },
+  {
     "network": "194.48.220.0/22",
     "asn": "41369",
     "country_code": "FI",
@@ -1945,6 +1953,14 @@
   },
   {
     "network": "84.230.0.0/15",
+    "asn": "719",
+    "country_code": "FI",
+    "name": "ELISA-AS",
+    "org": "Elisa Oyj",
+    "domain": "elisa.fi"
+  },
+  {
+    "network": "84.240.112.0/20",
     "asn": "719",
     "country_code": "FI",
     "name": "ELISA-AS",
@@ -3105,6 +3121,14 @@
   },
   {
     "network": "217.177.42.0/24",
+    "asn": "198020",
+    "country_code": "FI",
+    "name": "DATACRUNCH",
+    "org": "Verda Cloud Oy",
+    "domain": "verda.com"
+  },
+  {
+    "network": "217.177.43.0/24",
     "asn": "198020",
     "country_code": "FI",
     "name": "DATACRUNCH",
@@ -5520,14 +5544,6 @@
     "domain": "telia.fi"
   },
   {
-    "network": "193.143.118.0/24",
-    "asn": "1759",
-    "country_code": "FI",
-    "name": "TSF-IP-Core",
-    "org": "Telia Finland Oyj",
-    "domain": "telia.fi"
-  },
-  {
     "network": "193.143.232.0/21",
     "asn": "1759",
     "country_code": "FI",
@@ -6384,14 +6400,6 @@
     "domain": "creanova.org"
   },
   {
-    "network": "179.236.130.0/24",
-    "asn": "51765",
-    "country_code": "FI",
-    "name": "CREANOVA-AS",
-    "org": "Oy Crea Nova Hosting Solution Ltd",
-    "domain": "creanova.org"
-  },
-  {
     "network": "185.77.216.0/23",
     "asn": "51765",
     "country_code": "FI",
@@ -6537,6 +6545,14 @@
   },
   {
     "network": "217.22.227.0/24",
+    "asn": "51765",
+    "country_code": "FI",
+    "name": "CREANOVA-AS",
+    "org": "Oy Crea Nova Hosting Solution Ltd",
+    "domain": "creanova.org"
+  },
+  {
+    "network": "217.156.74.0/23",
     "asn": "51765",
     "country_code": "FI",
     "name": "CREANOVA-AS",
@@ -7056,7 +7072,7 @@
     "domain": "blc.fi"
   },
   {
-    "network": "83.146.162.0/23",
+    "network": "83.146.160.0/22",
     "asn": "51935",
     "country_code": "FI",
     "name": "SPY-AS",
@@ -8811,7 +8827,7 @@
     "network": "82.196.160.0/19",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8819,7 +8835,7 @@
     "network": "82.196.160.0/20",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8827,7 +8843,7 @@
     "network": "82.196.176.0/20",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8835,7 +8851,7 @@
     "network": "93.190.195.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8843,7 +8859,7 @@
     "network": "93.190.198.0/23",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8851,7 +8867,7 @@
     "network": "93.190.198.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8859,7 +8875,7 @@
     "network": "93.190.199.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8867,7 +8883,7 @@
     "network": "145.251.0.0/16",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8875,7 +8891,7 @@
     "network": "145.251.0.0/17",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8883,7 +8899,7 @@
     "network": "145.251.128.0/17",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8891,7 +8907,7 @@
     "network": "192.36.44.0/23",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8899,7 +8915,7 @@
     "network": "192.36.44.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8907,7 +8923,7 @@
     "network": "192.36.45.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8915,7 +8931,7 @@
     "network": "192.71.132.0/23",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8923,7 +8939,7 @@
     "network": "192.71.132.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8931,7 +8947,7 @@
     "network": "192.71.133.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8939,7 +8955,7 @@
     "network": "192.71.134.0/23",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8947,7 +8963,7 @@
     "network": "192.71.134.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8955,7 +8971,7 @@
     "network": "192.71.135.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8963,7 +8979,7 @@
     "network": "192.165.101.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8971,7 +8987,7 @@
     "network": "192.165.117.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8979,7 +8995,7 @@
     "network": "192.165.118.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8987,7 +9003,7 @@
     "network": "192.176.2.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -8995,7 +9011,7 @@
     "network": "192.176.131.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9003,7 +9019,7 @@
     "network": "192.176.132.0/23",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9011,7 +9027,7 @@
     "network": "192.176.132.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9019,7 +9035,7 @@
     "network": "192.176.133.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9027,7 +9043,7 @@
     "network": "192.176.148.0/23",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9035,7 +9051,7 @@
     "network": "192.176.148.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9043,7 +9059,7 @@
     "network": "192.176.149.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9051,7 +9067,7 @@
     "network": "192.176.162.0/23",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9059,7 +9075,7 @@
     "network": "192.176.162.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9067,7 +9083,7 @@
     "network": "192.176.163.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9075,7 +9091,7 @@
     "network": "193.8.32.0/22",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9083,7 +9099,7 @@
     "network": "193.8.32.0/23",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9091,7 +9107,7 @@
     "network": "193.8.34.0/23",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9099,7 +9115,7 @@
     "network": "193.41.168.0/23",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9107,7 +9123,7 @@
     "network": "193.41.168.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9115,7 +9131,7 @@
     "network": "193.41.169.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9123,7 +9139,7 @@
     "network": "193.44.76.0/22",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9131,7 +9147,7 @@
     "network": "193.44.76.0/23",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9139,7 +9155,7 @@
     "network": "193.44.78.0/23",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9147,7 +9163,7 @@
     "network": "193.44.172.0/22",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9155,7 +9171,7 @@
     "network": "193.44.172.0/23",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9163,7 +9179,7 @@
     "network": "193.44.174.0/23",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9171,7 +9187,7 @@
     "network": "194.14.63.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9179,7 +9195,7 @@
     "network": "194.14.66.0/23",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9187,7 +9203,7 @@
     "network": "194.14.66.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9195,7 +9211,7 @@
     "network": "194.14.67.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9203,7 +9219,7 @@
     "network": "194.14.70.0/23",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9211,7 +9227,7 @@
     "network": "194.14.70.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9219,7 +9235,7 @@
     "network": "194.14.71.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9227,7 +9243,7 @@
     "network": "194.132.39.0/24",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9235,7 +9251,7 @@
     "network": "213.153.96.0/19",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9243,7 +9259,7 @@
     "network": "213.153.96.0/20",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9251,7 +9267,7 @@
     "network": "213.153.112.0/20",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9259,7 +9275,7 @@
     "network": "2a01:6d00::/32",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9267,7 +9283,7 @@
     "network": "2a01:6d00::/33",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9275,7 +9291,7 @@
     "network": "2a01:6d00:8000::/33",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9283,7 +9299,7 @@
     "network": "2a03:9b80:4000::/34",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9291,7 +9307,7 @@
     "network": "2a03:9b80:4000::/35",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -9299,7 +9315,7 @@
     "network": "2a03:9b80:6000::/35",
     "asn": "5411",
     "country_code": "FI",
-    "name": "UNSPECIFIED",
+    "name": "VIVICTA-ASN5411",
     "org": "Tieto Oyj",
     "domain": "tietoevry.com"
   },
@@ -12113,67 +12129,11 @@
   },
   {
     "network": "132.155.56.0/22",
-    "asn": "41701",
+    "asn": "218315",
     "country_code": "FI",
-    "name": "CAP-FIN-AS",
-    "org": "Capgemini Finland Oy",
-    "domain": "capgemini.com"
-  },
-  {
-    "network": "145.247.0.0/16",
-    "asn": "41701",
-    "country_code": "FI",
-    "name": "CAP-FIN-AS",
-    "org": "Capgemini Finland Oy",
-    "domain": "capgemini.com"
-  },
-  {
-    "network": "145.247.254.0/24",
-    "asn": "41701",
-    "country_code": "FI",
-    "name": "CAP-FIN-AS",
-    "org": "Capgemini Finland Oy",
-    "domain": "capgemini.com"
-  },
-  {
-    "network": "145.247.255.0/24",
-    "asn": "41701",
-    "country_code": "FI",
-    "name": "CAP-FIN-AS",
-    "org": "Capgemini Finland Oy",
-    "domain": "capgemini.com"
-  },
-  {
-    "network": "157.129.0.0/16",
-    "asn": "41701",
-    "country_code": "FI",
-    "name": "CAP-FIN-AS",
-    "org": "Capgemini Finland Oy",
-    "domain": "capgemini.com"
-  },
-  {
-    "network": "192.165.244.0/24",
-    "asn": "41701",
-    "country_code": "FI",
-    "name": "CAP-FIN-AS",
-    "org": "Capgemini Finland Oy",
-    "domain": "capgemini.com"
-  },
-  {
-    "network": "194.103.234.0/23",
-    "asn": "41701",
-    "country_code": "FI",
-    "name": "CAP-FIN-AS",
-    "org": "Capgemini Finland Oy",
-    "domain": "capgemini.com"
-  },
-  {
-    "network": "2001:67c:21d8::/48",
-    "asn": "41701",
-    "country_code": "FI",
-    "name": "CAP-FIN-AS",
-    "org": "Capgemini Finland Oy",
-    "domain": "capgemini.com"
+    "name": "NESTE",
+    "org": "Neste Oyj",
+    "domain": "neste.com"
   },
   {
     "network": "138.216.0.0/16",
@@ -12390,6 +12350,62 @@
     "name": "Mednet",
     "org": "2M-IT Oy",
     "domain": "medbit.fi"
+  },
+  {
+    "network": "145.247.0.0/16",
+    "asn": "41701",
+    "country_code": "FI",
+    "name": "CAP-FIN-AS",
+    "org": "Capgemini Finland Oy",
+    "domain": "capgemini.com"
+  },
+  {
+    "network": "145.247.254.0/24",
+    "asn": "41701",
+    "country_code": "FI",
+    "name": "CAP-FIN-AS",
+    "org": "Capgemini Finland Oy",
+    "domain": "capgemini.com"
+  },
+  {
+    "network": "145.247.255.0/24",
+    "asn": "41701",
+    "country_code": "FI",
+    "name": "CAP-FIN-AS",
+    "org": "Capgemini Finland Oy",
+    "domain": "capgemini.com"
+  },
+  {
+    "network": "157.129.0.0/16",
+    "asn": "41701",
+    "country_code": "FI",
+    "name": "CAP-FIN-AS",
+    "org": "Capgemini Finland Oy",
+    "domain": "capgemini.com"
+  },
+  {
+    "network": "192.165.244.0/24",
+    "asn": "41701",
+    "country_code": "FI",
+    "name": "CAP-FIN-AS",
+    "org": "Capgemini Finland Oy",
+    "domain": "capgemini.com"
+  },
+  {
+    "network": "194.103.234.0/23",
+    "asn": "41701",
+    "country_code": "FI",
+    "name": "CAP-FIN-AS",
+    "org": "Capgemini Finland Oy",
+    "domain": "capgemini.com"
+  },
+  {
+    "network": "2001:67c:21d8::/48",
+    "asn": "41701",
+    "country_code": "FI",
+    "name": "CAP-FIN-AS",
+    "org": "Capgemini Finland Oy",
+    "domain": "capgemini.com"
   },
   {
     "network": "146.66.28.0/22",
@@ -13742,14 +13758,6 @@
     "name": "noste-as",
     "org": "Kuhmon kylaverkko-osuuskunta",
     "domain": "nettinoste.fi"
-  },
-  {
-    "network": "185.123.132.0/22",
-    "asn": "205709",
-    "country_code": "FI",
-    "name": "DATABROS-FI",
-    "org": "Tietokeskus Finland Oy",
-    "domain": "tietokeskus.fi"
   },
   {
     "network": "185.128.160.0/22",

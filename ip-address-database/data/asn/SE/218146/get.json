@@ -1,6 +1,6 @@
 [
   {
-    "network": "185.113.176.0/22",
+    "network": "185.105.60.0/22",
     "asn": "218146",
     "country_code": "SE",
     "name": "CLOUDSSON-AS",
@@ -121,6 +121,14 @@
   },
   {
     "network": "2a02:160::/32",
+    "asn": "218146",
+    "country_code": "SE",
+    "name": "CLOUDSSON-AS",
+    "org": "Cloudsson AB",
+    "domain": "cloudsson.se"
+  },
+  {
+    "network": "2a02:160:1::/48",
     "asn": "218146",
     "country_code": "SE",
     "name": "CLOUDSSON-AS",

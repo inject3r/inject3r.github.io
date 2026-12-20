@@ -114,7 +114,13 @@
     "country_name": "New Caledonia"
   },
   {
-    "network": "103.29.152.0/22",
+    "network": "103.29.152.0/23",
+    "continent_code": "OC",
+    "country_code": "NC",
+    "country_name": "New Caledonia"
+  },
+  {
+    "network": "103.29.154.0/24",
     "continent_code": "OC",
     "country_code": "NC",
     "country_name": "New Caledonia"
@@ -240,7 +246,31 @@
     "country_name": "New Caledonia"
   },
   {
-    "network": "113.20.52.0/22",
+    "network": "113.20.54.80/29",
+    "continent_code": "OC",
+    "country_code": "NC",
+    "country_name": "New Caledonia"
+  },
+  {
+    "network": "113.20.54.88/31",
+    "continent_code": "OC",
+    "country_code": "NC",
+    "country_name": "New Caledonia"
+  },
+  {
+    "network": "113.20.54.90/32",
+    "continent_code": "OC",
+    "country_code": "NC",
+    "country_name": "New Caledonia"
+  },
+  {
+    "network": "113.20.54.92/30",
+    "continent_code": "OC",
+    "country_code": "NC",
+    "country_name": "New Caledonia"
+  },
+  {
+    "network": "113.20.54.96/29",
     "continent_code": "OC",
     "country_code": "NC",
     "country_name": "New Caledonia"
@@ -300,18 +330,6 @@
     "country_name": "New Caledonia"
   },
   {
-    "network": "140.248.57.160/32",
-    "continent_code": "OC",
-    "country_code": "NC",
-    "country_name": "New Caledonia"
-  },
-  {
-    "network": "140.248.58.160/32",
-    "continent_code": "OC",
-    "country_code": "NC",
-    "country_name": "New Caledonia"
-  },
-  {
     "network": "140.248.59.160/32",
     "continent_code": "OC",
     "country_code": "NC",
@@ -331,12 +349,6 @@
   },
   {
     "network": "140.248.62.160/32",
-    "continent_code": "OC",
-    "country_code": "NC",
-    "country_name": "New Caledonia"
-  },
-  {
-    "network": "140.248.63.160/32",
     "continent_code": "OC",
     "country_code": "NC",
     "country_name": "New Caledonia"
@@ -391,18 +403,6 @@
   },
   {
     "network": "163.47.248.0/22",
-    "continent_code": "OC",
-    "country_code": "NC",
-    "country_name": "New Caledonia"
-  },
-  {
-    "network": "163.116.192.191/32",
-    "continent_code": "OC",
-    "country_code": "NC",
-    "country_name": "New Caledonia"
-  },
-  {
-    "network": "163.116.192.192/32",
     "continent_code": "OC",
     "country_code": "NC",
     "country_name": "New Caledonia"
@@ -481,6 +481,12 @@
   },
   {
     "network": "185.112.134.15/32",
+    "continent_code": "OC",
+    "country_code": "NC",
+    "country_name": "New Caledonia"
+  },
+  {
+    "network": "195.221.84.4/32",
     "continent_code": "OC",
     "country_code": "NC",
     "country_name": "New Caledonia"
@@ -589,12 +595,6 @@
   },
   {
     "network": "220.156.160.0/20",
-    "continent_code": "OC",
-    "country_code": "NC",
-    "country_name": "New Caledonia"
-  },
-  {
-    "network": "223.29.136.0/22",
     "continent_code": "OC",
     "country_code": "NC",
     "country_name": "New Caledonia"
@@ -810,12 +810,6 @@
     "country_name": "New Caledonia"
   },
   {
-    "network": "2a0a:6044:6608::/45",
-    "continent_code": "OC",
-    "country_code": "NC",
-    "country_name": "New Caledonia"
-  },
-  {
     "network": "2a0a:6044:f608::/45",
     "continent_code": "OC",
     "country_code": "NC",
@@ -828,19 +822,7 @@
     "country_name": "New Caledonia"
   },
   {
-    "network": "2a0a:6044:6604::/46",
-    "continent_code": "OC",
-    "country_code": "NC",
-    "country_name": "New Caledonia"
-  },
-  {
     "network": "2a0a:6044:f604::/46",
-    "continent_code": "OC",
-    "country_code": "NC",
-    "country_name": "New Caledonia"
-  },
-  {
-    "network": "2a0a:6044:6602::/47",
     "continent_code": "OC",
     "country_code": "NC",
     "country_name": "New Caledonia"
@@ -973,12 +955,6 @@
   },
   {
     "network": "2a06:9f81:569f::/48",
-    "continent_code": "OC",
-    "country_code": "NC",
-    "country_name": "New Caledonia"
-  },
-  {
-    "network": "2a0a:6044:6601::/48",
     "continent_code": "OC",
     "country_code": "NC",
     "country_name": "New Caledonia"
@@ -1140,6 +1116,30 @@
     "country_name": "New Caledonia"
   },
   {
+    "network": "2a09:bac1:5280::/56",
+    "continent_code": "OC",
+    "country_code": "NC",
+    "country_name": "New Caledonia"
+  },
+  {
+    "network": "2a09:bac1:52a0::/56",
+    "continent_code": "OC",
+    "country_code": "NC",
+    "country_name": "New Caledonia"
+  },
+  {
+    "network": "2a09:bac1:52c0::/56",
+    "continent_code": "OC",
+    "country_code": "NC",
+    "country_name": "New Caledonia"
+  },
+  {
+    "network": "2a09:bac1:52e0::/56",
+    "continent_code": "OC",
+    "country_code": "NC",
+    "country_name": "New Caledonia"
+  },
+  {
     "network": "2a13:a5c7:25ff:a000::/56",
     "continent_code": "OC",
     "country_code": "NC",
@@ -1165,6 +1165,30 @@
   },
   {
     "network": "2a14:c380:2b:9b00::/56",
+    "continent_code": "OC",
+    "country_code": "NC",
+    "country_name": "New Caledonia"
+  },
+  {
+    "network": "2a09:bac1:5280:100::/59",
+    "continent_code": "OC",
+    "country_code": "NC",
+    "country_name": "New Caledonia"
+  },
+  {
+    "network": "2a09:bac1:52a0:100::/59",
+    "continent_code": "OC",
+    "country_code": "NC",
+    "country_name": "New Caledonia"
+  },
+  {
+    "network": "2a09:bac1:52c0:100::/59",
+    "continent_code": "OC",
+    "country_code": "NC",
+    "country_name": "New Caledonia"
+  },
+  {
+    "network": "2a09:bac1:52e0:100::/59",
     "continent_code": "OC",
     "country_code": "NC",
     "country_name": "New Caledonia"
@@ -1362,19 +1386,7 @@
     "country_name": "New Caledonia"
   },
   {
-    "network": "2a09:bac1:5280::/64",
-    "continent_code": "OC",
-    "country_code": "NC",
-    "country_name": "New Caledonia"
-  },
-  {
     "network": "2a09:bac1:5280:120::/64",
-    "continent_code": "OC",
-    "country_code": "NC",
-    "country_name": "New Caledonia"
-  },
-  {
-    "network": "2a09:bac1:52a0::/64",
     "continent_code": "OC",
     "country_code": "NC",
     "country_name": "New Caledonia"
@@ -1386,19 +1398,7 @@
     "country_name": "New Caledonia"
   },
   {
-    "network": "2a09:bac1:52c0::/64",
-    "continent_code": "OC",
-    "country_code": "NC",
-    "country_name": "New Caledonia"
-  },
-  {
     "network": "2a09:bac1:52c0:120::/64",
-    "continent_code": "OC",
-    "country_code": "NC",
-    "country_name": "New Caledonia"
-  },
-  {
-    "network": "2a09:bac1:52e0::/64",
     "continent_code": "OC",
     "country_code": "NC",
     "country_name": "New Caledonia"

@@ -696,7 +696,15 @@
     "domain": "vodafone.com"
   },
   {
-    "network": "176.25.64.0/18",
+    "network": "176.25.64.0/19",
+    "asn": "1273",
+    "country_code": "EU",
+    "name": "CW",
+    "org": "Vodafone Group PLC",
+    "domain": "vodafone.com"
+  },
+  {
+    "network": "176.25.96.0/19",
     "asn": "1273",
     "country_code": "EU",
     "name": "CW",
@@ -4408,14 +4416,6 @@
     "domain": "sunet.se"
   },
   {
-    "network": "145.98.16.0/24",
-    "asn": "1653",
-    "country_code": "EU",
-    "name": "SUNET",
-    "org": "Vetenskapsradet / SUNET",
-    "domain": "sunet.se"
-  },
-  {
     "network": "188.211.240.0/21",
     "asn": "1653",
     "country_code": "EU",
@@ -4576,78 +4576,6 @@
     "domain": "sunet.se"
   },
   {
-    "network": "77.72.40.0/21",
-    "asn": "2259",
-    "country_code": "EU",
-    "name": "FR-RAREST",
-    "org": "RENATER",
-    "domain": "unistra.fr"
-  },
-  {
-    "network": "130.79.0.0/16",
-    "asn": "2259",
-    "country_code": "EU",
-    "name": "FR-RAREST",
-    "org": "RENATER",
-    "domain": "unistra.fr"
-  },
-  {
-    "network": "185.155.92.0/22",
-    "asn": "2259",
-    "country_code": "EU",
-    "name": "FR-RAREST",
-    "org": "RENATER",
-    "domain": "unistra.fr"
-  },
-  {
-    "network": "192.93.19.0/24",
-    "asn": "2259",
-    "country_code": "EU",
-    "name": "FR-RAREST",
-    "org": "RENATER",
-    "domain": "unistra.fr"
-  },
-  {
-    "network": "192.93.248.0/24",
-    "asn": "2259",
-    "country_code": "EU",
-    "name": "FR-RAREST",
-    "org": "RENATER",
-    "domain": "unistra.fr"
-  },
-  {
-    "network": "129.175.0.0/16",
-    "asn": "2269",
-    "country_code": "EU",
-    "name": "FR-U-PARISSUD-ORSAY",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "138.231.0.0/16",
-    "asn": "2269",
-    "country_code": "EU",
-    "name": "FR-U-PARISSUD-ORSAY",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "192.44.78.0/24",
-    "asn": "2269",
-    "country_code": "EU",
-    "name": "FR-U-PARISSUD-ORSAY",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "192.70.36.0/24",
-    "asn": "2269",
-    "country_code": "EU",
-    "name": "FR-U-PARISSUD-ORSAY",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
     "network": "130.225.0.0/16",
     "asn": "1835",
     "country_code": "EU",
@@ -4741,14 +4669,6 @@
     "country_code": "EU",
     "name": "AS2578",
     "org": "AS2578",
-    "domain": ""
-  },
-  {
-    "network": "132.149.0.0/16",
-    "asn": "2450",
-    "country_code": "EU",
-    "name": "UNSPECIFIED",
-    "org": "RENATER",
     "domain": ""
   },
   {
@@ -5192,38 +5112,6 @@
     "domain": "in2p3.fr"
   },
   {
-    "network": "137.121.0.0/16",
-    "asn": "2439",
-    "country_code": "EU",
-    "name": "FR-REMUS",
-    "org": "RENATER",
-    "domain": "univ-eiffel.fr"
-  },
-  {
-    "network": "147.215.0.0/16",
-    "asn": "2439",
-    "country_code": "EU",
-    "name": "FR-REMUS",
-    "org": "RENATER",
-    "domain": "univ-eiffel.fr"
-  },
-  {
-    "network": "139.124.0.0/16",
-    "asn": "2457",
-    "country_code": "EU",
-    "name": "FR-RAIMU-2",
-    "org": "RENATER",
-    "domain": "univ-amu.fr"
-  },
-  {
-    "network": "147.94.0.0/16",
-    "asn": "2457",
-    "country_code": "EU",
-    "name": "FR-RAIMU-2",
-    "org": "RENATER",
-    "domain": "univ-amu.fr"
-  },
-  {
     "network": "141.192.0.0/16",
     "asn": "1342",
     "country_code": "EU",
@@ -5448,174 +5336,6 @@
     "domain": "uva.nl"
   },
   {
-    "network": "147.99.88.0/21",
-    "asn": "2471",
-    "country_code": "EU",
-    "name": "FR-DOM-GUADELOUPE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "193.51.134.0/24",
-    "asn": "2471",
-    "country_code": "EU",
-    "name": "FR-DOM-GUADELOUPE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "193.51.135.0/24",
-    "asn": "2471",
-    "country_code": "EU",
-    "name": "FR-DOM-GUADELOUPE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "193.52.35.0/24",
-    "asn": "2471",
-    "country_code": "EU",
-    "name": "FR-DOM-GUADELOUPE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "193.54.56.0/24",
-    "asn": "2471",
-    "country_code": "EU",
-    "name": "FR-DOM-GUADELOUPE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.57.236.0/24",
-    "asn": "2471",
-    "country_code": "EU",
-    "name": "FR-DOM-GUADELOUPE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.57.237.0/24",
-    "asn": "2471",
-    "country_code": "EU",
-    "name": "FR-DOM-GUADELOUPE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.199.93.0/24",
-    "asn": "2471",
-    "country_code": "EU",
-    "name": "FR-DOM-GUADELOUPE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.199.94.0/24",
-    "asn": "2471",
-    "country_code": "EU",
-    "name": "FR-DOM-GUADELOUPE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.199.96.0/24",
-    "asn": "2471",
-    "country_code": "EU",
-    "name": "FR-DOM-GUADELOUPE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.254.98.0/24",
-    "asn": "2471",
-    "country_code": "EU",
-    "name": "FR-DOM-GUADELOUPE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.254.197.0/24",
-    "asn": "2471",
-    "country_code": "EU",
-    "name": "FR-DOM-GUADELOUPE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "195.83.189.0/24",
-    "asn": "2471",
-    "country_code": "EU",
-    "name": "FR-DOM-GUADELOUPE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "195.221.169.0/24",
-    "asn": "2471",
-    "country_code": "EU",
-    "name": "FR-DOM-GUADELOUPE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "195.221.172.0/24",
-    "asn": "2471",
-    "country_code": "EU",
-    "name": "FR-DOM-GUADELOUPE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "147.210.0.0/16",
-    "asn": "2202",
-    "country_code": "EU",
-    "name": "FR-RENATER-REAUMUR",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "193.56.108.0/24",
-    "asn": "2202",
-    "country_code": "EU",
-    "name": "FR-RENATER-REAUMUR",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "193.56.109.0/24",
-    "asn": "2202",
-    "country_code": "EU",
-    "name": "FR-RENATER-REAUMUR",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "193.56.110.0/24",
-    "asn": "2202",
-    "country_code": "EU",
-    "name": "FR-RENATER-REAUMUR",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "193.56.111.0/24",
-    "asn": "2202",
-    "country_code": "EU",
-    "name": "FR-RENATER-REAUMUR",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "193.56.230.0/24",
-    "asn": "2202",
-    "country_code": "EU",
-    "name": "FR-RENATER-REAUMUR",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
     "network": "148.106.128.0/24",
     "asn": "19178",
     "country_code": "EU",
@@ -5678,38 +5398,6 @@
     "name": "BGC-International",
     "org": "BGC Partners",
     "domain": "bgcpartners.com"
-  },
-  {
-    "network": "157.159.248.0/24",
-    "asn": "2263",
-    "country_code": "EU",
-    "name": "FR-RENATER-IMTA-RENNES",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "192.33.155.0/24",
-    "asn": "2263",
-    "country_code": "EU",
-    "name": "FR-RENATER-IMTA-RENNES",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "192.44.77.0/24",
-    "asn": "2263",
-    "country_code": "EU",
-    "name": "FR-RENATER-IMTA-RENNES",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "192.108.119.0/24",
-    "asn": "2263",
-    "country_code": "EU",
-    "name": "FR-RENATER-IMTA-RENNES",
-    "org": "RENATER",
-    "domain": "renater.fr"
   },
   {
     "network": "163.62.72.0/21",
@@ -5822,22 +5510,6 @@
     "name": "PACKETSTAR",
     "org": "European Network",
     "domain": "peter.com"
-  },
-  {
-    "network": "192.33.156.0/24",
-    "asn": "2445",
-    "country_code": "EU",
-    "name": "FR-JTM-93",
-    "org": "RENATER",
-    "domain": "univ-paris13.fr"
-  },
-  {
-    "network": "192.33.182.0/24",
-    "asn": "2445",
-    "country_code": "EU",
-    "name": "FR-JTM-93",
-    "org": "RENATER",
-    "domain": "univ-paris13.fr"
   },
   {
     "network": "192.41.140.0/24",
@@ -6096,38 +5768,6 @@
     "domain": "comdyn.com"
   },
   {
-    "network": "192.93.101.0/24",
-    "asn": "2187",
-    "country_code": "EU",
-    "name": "FR-SYVIK",
-    "org": "RENATER",
-    "domain": "criann.fr"
-  },
-  {
-    "network": "192.93.170.0/24",
-    "asn": "2187",
-    "country_code": "EU",
-    "name": "FR-SYVIK",
-    "org": "RENATER",
-    "domain": "criann.fr"
-  },
-  {
-    "network": "192.93.212.0/24",
-    "asn": "2187",
-    "country_code": "EU",
-    "name": "FR-SYVIK",
-    "org": "RENATER",
-    "domain": "criann.fr"
-  },
-  {
-    "network": "192.93.219.0/24",
-    "asn": "2462",
-    "country_code": "EU",
-    "name": "FR-U-ANGERS",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
     "network": "192.166.48.0/24",
     "asn": "1271",
     "country_code": "EU",
@@ -6216,374 +5856,6 @@
     "domain": "ibmmail.com"
   },
   {
-    "network": "193.48.161.0/24",
-    "asn": "2472",
-    "country_code": "EU",
-    "name": "FR-DOM-GUYANE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "193.48.162.0/24",
-    "asn": "2472",
-    "country_code": "EU",
-    "name": "FR-DOM-GUYANE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "193.49.230.0/24",
-    "asn": "2472",
-    "country_code": "EU",
-    "name": "FR-DOM-GUYANE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "193.50.134.0/24",
-    "asn": "2472",
-    "country_code": "EU",
-    "name": "FR-DOM-GUYANE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "193.51.118.0/24",
-    "asn": "2472",
-    "country_code": "EU",
-    "name": "FR-DOM-GUYANE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "193.55.4.0/24",
-    "asn": "2472",
-    "country_code": "EU",
-    "name": "FR-DOM-GUYANE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.214.214.0/24",
-    "asn": "2472",
-    "country_code": "EU",
-    "name": "FR-DOM-GUYANE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.254.208.0/24",
-    "asn": "2472",
-    "country_code": "EU",
-    "name": "FR-DOM-GUYANE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "195.98.226.0/24",
-    "asn": "2472",
-    "country_code": "EU",
-    "name": "FR-DOM-GUYANE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "195.98.227.0/24",
-    "asn": "2472",
-    "country_code": "EU",
-    "name": "FR-DOM-GUYANE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "2001:661:4000::/35",
-    "asn": "2472",
-    "country_code": "EU",
-    "name": "FR-DOM-GUYANE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "193.50.206.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "193.51.11.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "193.51.113.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "193.51.115.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "194.167.103.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "194.167.142.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "194.199.66.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "194.199.67.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "194.199.68.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "194.199.69.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "194.199.70.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "194.199.71.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "194.199.72.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "194.199.73.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "194.199.78.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "195.83.188.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "195.98.231.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "195.98.232.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "195.220.149.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "195.220.150.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "195.220.151.0/24",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "2001:661:8000::/35",
-    "asn": "2470",
-    "country_code": "EU",
-    "name": "FR-LAREUNION",
-    "org": "RENATER",
-    "domain": "renater.fr"
-  },
-  {
-    "network": "193.54.136.0/24",
-    "asn": "2199",
-    "country_code": "EU",
-    "name": "FR-DOM-MARTINIQUE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.57.170.0/24",
-    "asn": "2199",
-    "country_code": "EU",
-    "name": "FR-DOM-MARTINIQUE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.199.12.0/24",
-    "asn": "2199",
-    "country_code": "EU",
-    "name": "FR-DOM-MARTINIQUE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.199.74.0/24",
-    "asn": "2199",
-    "country_code": "EU",
-    "name": "FR-DOM-MARTINIQUE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.199.95.0/24",
-    "asn": "2199",
-    "country_code": "EU",
-    "name": "FR-DOM-MARTINIQUE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.199.97.0/24",
-    "asn": "2199",
-    "country_code": "EU",
-    "name": "FR-DOM-MARTINIQUE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.199.98.0/24",
-    "asn": "2199",
-    "country_code": "EU",
-    "name": "FR-DOM-MARTINIQUE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.254.97.0/24",
-    "asn": "2199",
-    "country_code": "EU",
-    "name": "FR-DOM-MARTINIQUE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "195.83.190.0/24",
-    "asn": "2199",
-    "country_code": "EU",
-    "name": "FR-DOM-MARTINIQUE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "195.83.214.0/24",
-    "asn": "2199",
-    "country_code": "EU",
-    "name": "FR-DOM-MARTINIQUE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "195.83.254.0/24",
-    "asn": "2199",
-    "country_code": "EU",
-    "name": "FR-DOM-MARTINIQUE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "195.83.255.0/24",
-    "asn": "2199",
-    "country_code": "EU",
-    "name": "FR-DOM-MARTINIQUE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "2001:661:2000::/35",
-    "asn": "2199",
-    "country_code": "EU",
-    "name": "FR-DOM-MARTINIQUE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
     "network": "193.227.234.0/23",
     "asn": "250",
     "country_code": "EU",
@@ -6622,30 +5894,6 @@
     "name": "SACREDCHAO-AS",
     "org": "AS250.net Foundation",
     "domain": "as250.net"
-  },
-  {
-    "network": "194.214.55.0/24",
-    "asn": "2198",
-    "country_code": "EU",
-    "name": "FR-TOM-NOUVELLE-CALEDONIE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "194.254.189.0/24",
-    "asn": "2198",
-    "country_code": "EU",
-    "name": "FR-TOM-NOUVELLE-CALEDONIE",
-    "org": "RENATER",
-    "domain": ""
-  },
-  {
-    "network": "195.221.84.0/24",
-    "asn": "2198",
-    "country_code": "EU",
-    "name": "FR-TOM-NOUVELLE-CALEDONIE",
-    "org": "RENATER",
-    "domain": ""
   },
   {
     "network": "195.177.202.0/23",

@@ -3736,12 +3736,12 @@
     "domain": "supernet-telecom.com.ve"
   },
   {
-    "network": "38.41.188.0/24",
-    "asn": "271907",
+    "network": "2803:5ed0::/32",
+    "asn": "274117",
     "country_code": "VE",
-    "name": "COLNETWORK C.A.",
-    "org": "COLNETWORK C.A.",
-    "domain": "col-network.com"
+    "name": "SUPER-NET TELECOM C.A",
+    "org": "SUPER-NET TELECOM C.A",
+    "domain": "supernet-telecom.com.ve"
   },
   {
     "network": "38.41.189.0/24",
@@ -16296,6 +16296,38 @@
     "domain": "inter.com.ve"
   },
   {
+    "network": "38.86.16.0/23",
+    "asn": "263701",
+    "country_code": "VE",
+    "name": "RGO SOMOS CABLE, C.A.",
+    "org": "RGO SOMOS CABLE, C.A.",
+    "domain": "rgo.com.ve"
+  },
+  {
+    "network": "131.221.112.0/22",
+    "asn": "263701",
+    "country_code": "VE",
+    "name": "RGO SOMOS CABLE, C.A.",
+    "org": "RGO SOMOS CABLE, C.A.",
+    "domain": "rgo.com.ve"
+  },
+  {
+    "network": "143.0.96.0/22",
+    "asn": "263701",
+    "country_code": "VE",
+    "name": "RGO SOMOS CABLE, C.A.",
+    "org": "RGO SOMOS CABLE, C.A.",
+    "domain": "rgo.com.ve"
+  },
+  {
+    "network": "2803:bb80::/32",
+    "asn": "263701",
+    "country_code": "VE",
+    "name": "RGO SOMOS CABLE, C.A.",
+    "org": "RGO SOMOS CABLE, C.A.",
+    "domain": "rgo.com.ve"
+  },
+  {
     "network": "38.89.88.0/24",
     "asn": "274960",
     "country_code": "VE",
@@ -16502,6 +16534,22 @@
     "name": "SURNET TELECOM C.A.",
     "org": "SURNET TELECOM C.A.",
     "domain": "surnet.io"
+  },
+  {
+    "network": "38.92.168.0/24",
+    "asn": "275070",
+    "country_code": "VE",
+    "name": "KINGDOM NETWORK, C.A.",
+    "org": "KINGDOM NETWORK, C.A.",
+    "domain": ""
+  },
+  {
+    "network": "2803:c0b0::/32",
+    "asn": "275070",
+    "country_code": "VE",
+    "name": "KINGDOM NETWORK, C.A.",
+    "org": "KINGDOM NETWORK, C.A.",
+    "domain": ""
   },
   {
     "network": "38.108.119.0/24",
@@ -19168,14 +19216,6 @@
     "domain": "cablepar.com"
   },
   {
-    "network": "38.236.112.0/24",
-    "asn": "274288",
-    "country_code": "VE",
-    "name": "SERVIWI 22, C.A",
-    "org": "SERVIWI 22, C.A",
-    "domain": "serviwi22.com"
-  },
-  {
     "network": "38.246.179.0/24",
     "asn": "273931",
     "country_code": "VE",
@@ -19585,6 +19625,14 @@
   },
   {
     "network": "2803:3650::/48",
+    "asn": "273208",
+    "country_code": "VE",
+    "name": "INTERSAT LOS ANDES C.A",
+    "org": "INTERSAT LOS ANDES C.A",
+    "domain": "intersatlosandes.com"
+  },
+  {
+    "network": "2803:3650:1::/48",
     "asn": "273208",
     "country_code": "VE",
     "name": "INTERSAT LOS ANDES C.A",
@@ -20097,6 +20145,14 @@
   },
   {
     "network": "201.222.6.0/24",
+    "asn": "27648",
+    "country_code": "VE",
+    "name": "TELECOMUNICACIONES BANTEL, C.A.",
+    "org": "TELECOMUNICACIONES BANTEL, C.A.",
+    "domain": "bantel.net.ve"
+  },
+  {
+    "network": "201.222.11.0/24",
     "asn": "27648",
     "country_code": "VE",
     "name": "TELECOMUNICACIONES BANTEL, C.A.",
@@ -24424,30 +24480,6 @@
     "domain": "telcorplatam.com"
   },
   {
-    "network": "131.221.112.0/22",
-    "asn": "263701",
-    "country_code": "VE",
-    "name": "RGO SOMOS CABLE, C.A.",
-    "org": "RGO SOMOS CABLE, C.A.",
-    "domain": "rgo.com.ve"
-  },
-  {
-    "network": "143.0.96.0/22",
-    "asn": "263701",
-    "country_code": "VE",
-    "name": "RGO SOMOS CABLE, C.A.",
-    "org": "RGO SOMOS CABLE, C.A.",
-    "domain": "rgo.com.ve"
-  },
-  {
-    "network": "2803:bb80::/32",
-    "asn": "263701",
-    "country_code": "VE",
-    "name": "RGO SOMOS CABLE, C.A.",
-    "org": "RGO SOMOS CABLE, C.A.",
-    "domain": "rgo.com.ve"
-  },
-  {
     "network": "138.59.116.0/24",
     "asn": "11562",
     "country_code": "VE",
@@ -24761,6 +24793,14 @@
   },
   {
     "network": "190.6.33.0/24",
+    "asn": "11562",
+    "country_code": "VE",
+    "name": "Net Uno, C.A.",
+    "org": "Net Uno, C.A.",
+    "domain": "netuno.net"
+  },
+  {
+    "network": "190.6.34.0/24",
     "asn": "11562",
     "country_code": "VE",
     "name": "Net Uno, C.A.",
@@ -27625,14 +27665,6 @@
   },
   {
     "network": "206.62.164.0/22",
-    "asn": "269984",
-    "country_code": "VE",
-    "name": "CORPORACION MATRIX TV, C.A.",
-    "org": "CORPORACION MATRIX TV, C.A.",
-    "domain": "airtek.com.ve"
-  },
-  {
-    "network": "2803:aee0::/32",
     "asn": "269984",
     "country_code": "VE",
     "name": "CORPORACION MATRIX TV, C.A.",
@@ -34593,14 +34625,6 @@
   },
   {
     "network": "2800:937:2200::/40",
-    "asn": "264731",
-    "country_code": "VE",
-    "name": "Corporacion Digitel C.A.",
-    "org": "Corporacion Digitel C.A.",
-    "domain": "digitel.com.ve"
-  },
-  {
-    "network": "2800:937:2f00::/40",
     "asn": "264731",
     "country_code": "VE",
     "name": "Corporacion Digitel C.A.",
