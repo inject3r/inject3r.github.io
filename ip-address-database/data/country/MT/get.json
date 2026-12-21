@@ -1530,7 +1530,13 @@
     "country_name": "Malta"
   },
   {
-    "network": "187.15.150.40/30",
+    "network": "187.15.150.40/31",
+    "continent_code": "EU",
+    "country_code": "MT",
+    "country_name": "Malta"
+  },
+  {
+    "network": "187.15.150.43/32",
     "continent_code": "EU",
     "country_code": "MT",
     "country_name": "Malta"
@@ -3078,6 +3084,12 @@
     "country_name": "Malta"
   },
   {
+    "network": "2a10:fa81:31a5::/48",
+    "continent_code": "EU",
+    "country_code": "MT",
+    "country_name": "Malta"
+  },
+  {
     "network": "2a13:7705:ff74::/48",
     "continent_code": "EU",
     "country_code": "MT",
@@ -3373,12 +3385,6 @@
   },
   {
     "network": "2001:470:28:1146::/64",
-    "continent_code": "EU",
-    "country_code": "MT",
-    "country_name": "Malta"
-  },
-  {
-    "network": "2001:470:28:1238::/64",
     "continent_code": "EU",
     "country_code": "MT",
     "country_name": "Malta"

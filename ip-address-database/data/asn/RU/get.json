@@ -53096,14 +53096,6 @@
     "domain": "beeline.ru"
   },
   {
-    "network": "95.30.100.0/24",
-    "asn": "3216",
-    "country_code": "RU",
-    "name": "SOVAM-AS",
-    "org": "PJSC \"Vimpelcom\"",
-    "domain": "beeline.ru"
-  },
-  {
     "network": "95.30.196.0/22",
     "asn": "3216",
     "country_code": "RU",
@@ -87232,14 +87224,6 @@
     "domain": "maxnet.ru"
   },
   {
-    "network": "195.112.97.0/24",
-    "asn": "8636",
-    "country_code": "RU",
-    "name": "MAXNET",
-    "org": "MAXnet Systems Ltd.",
-    "domain": "maxnet.ru"
-  },
-  {
     "network": "195.112.104.0/24",
     "asn": "8636",
     "country_code": "RU",
@@ -103825,6 +103809,22 @@
   },
   {
     "network": "193.33.26.0/23",
+    "asn": "8369",
+    "country_code": "RU",
+    "name": "INTERSVYAZ-AS",
+    "org": "Intersvyaz-2 JSC",
+    "domain": "is74.ru"
+  },
+  {
+    "network": "193.105.156.0/24",
+    "asn": "8369",
+    "country_code": "RU",
+    "name": "INTERSVYAZ-AS",
+    "org": "Intersvyaz-2 JSC",
+    "domain": "is74.ru"
+  },
+  {
+    "network": "195.114.122.0/24",
     "asn": "8369",
     "country_code": "RU",
     "name": "INTERSVYAZ-AS",
@@ -159264,14 +159264,6 @@
     "domain": "kmvtelecom.ru"
   },
   {
-    "network": "93.90.214.0/24",
-    "asn": "44963",
-    "country_code": "RU",
-    "name": "KMVTELECOM-AS",
-    "org": "Stavtelecom LLC",
-    "domain": "kmvtelecom.ru"
-  },
-  {
     "network": "93.90.215.0/24",
     "asn": "44963",
     "country_code": "RU",
@@ -198704,6 +198696,14 @@
     "domain": "levokumka.net"
   },
   {
+    "network": "45.146.41.0/24",
+    "asn": "207698",
+    "country_code": "RU",
+    "name": "ROSTURNER",
+    "org": "The Turner scientific research institute for children's orthopedics",
+    "domain": "comfortel.pro"
+  },
+  {
     "network": "45.146.42.0/24",
     "asn": "56810",
     "country_code": "RU",
@@ -204345,27 +204345,99 @@
   },
   {
     "network": "46.16.33.0/24",
-    "asn": "208890",
+    "asn": "43201",
     "country_code": "RU",
-    "name": "RCK",
-    "org": "STATE UNITARY ENTERPRISE OF THE LUGANSK PEOPLE'S REPUBLIC \"LUGANSK COMMUNICATIONS\"",
-    "domain": "lugacom.com"
+    "name": "TELEMATIKA-AS",
+    "org": "Telematika LLC",
+    "domain": "tele-matika.com"
+  },
+  {
+    "network": "91.247.77.0/24",
+    "asn": "43201",
+    "country_code": "RU",
+    "name": "TELEMATIKA-AS",
+    "org": "Telematika LLC",
+    "domain": "tele-matika.com"
+  },
+  {
+    "network": "91.247.79.0/24",
+    "asn": "43201",
+    "country_code": "RU",
+    "name": "TELEMATIKA-AS",
+    "org": "Telematika LLC",
+    "domain": "tele-matika.com"
+  },
+  {
+    "network": "193.228.160.0/22",
+    "asn": "43201",
+    "country_code": "RU",
+    "name": "TELEMATIKA-AS",
+    "org": "Telematika LLC",
+    "domain": "tele-matika.com"
+  },
+  {
+    "network": "193.228.160.0/23",
+    "asn": "43201",
+    "country_code": "RU",
+    "name": "TELEMATIKA-AS",
+    "org": "Telematika LLC",
+    "domain": "tele-matika.com"
+  },
+  {
+    "network": "193.228.162.0/23",
+    "asn": "43201",
+    "country_code": "RU",
+    "name": "TELEMATIKA-AS",
+    "org": "Telematika LLC",
+    "domain": "tele-matika.com"
   },
   {
     "network": "193.228.162.0/24",
-    "asn": "208890",
+    "asn": "43201",
     "country_code": "RU",
-    "name": "RCK",
-    "org": "STATE UNITARY ENTERPRISE OF THE LUGANSK PEOPLE'S REPUBLIC \"LUGANSK COMMUNICATIONS\"",
-    "domain": "lugacom.com"
+    "name": "TELEMATIKA-AS",
+    "org": "Telematika LLC",
+    "domain": "tele-matika.com"
   },
   {
     "network": "193.228.163.0/24",
-    "asn": "208890",
+    "asn": "43201",
     "country_code": "RU",
-    "name": "RCK",
-    "org": "STATE UNITARY ENTERPRISE OF THE LUGANSK PEOPLE'S REPUBLIC \"LUGANSK COMMUNICATIONS\"",
-    "domain": "lugacom.com"
+    "name": "TELEMATIKA-AS",
+    "org": "Telematika LLC",
+    "domain": "tele-matika.com"
+  },
+  {
+    "network": "195.60.236.0/24",
+    "asn": "43201",
+    "country_code": "RU",
+    "name": "TELEMATIKA-AS",
+    "org": "Telematika LLC",
+    "domain": "tele-matika.com"
+  },
+  {
+    "network": "195.158.220.0/22",
+    "asn": "43201",
+    "country_code": "RU",
+    "name": "TELEMATIKA-AS",
+    "org": "Telematika LLC",
+    "domain": "tele-matika.com"
+  },
+  {
+    "network": "195.158.220.0/23",
+    "asn": "43201",
+    "country_code": "RU",
+    "name": "TELEMATIKA-AS",
+    "org": "Telematika LLC",
+    "domain": "tele-matika.com"
+  },
+  {
+    "network": "195.158.222.0/23",
+    "asn": "43201",
+    "country_code": "RU",
+    "name": "TELEMATIKA-AS",
+    "org": "Telematika LLC",
+    "domain": "tele-matika.com"
   },
   {
     "network": "46.16.224.0/24",
@@ -233104,14 +233176,6 @@
     "domain": "hypernet.ru"
   },
   {
-    "network": "185.190.0.0/22",
-    "asn": "39775",
-    "country_code": "RU",
-    "name": "HYPERNET-AS",
-    "org": "Limited Liability Company HyperNet",
-    "domain": "hypernet.ru"
-  },
-  {
     "network": "62.204.57.0/24",
     "asn": "21030",
     "country_code": "RU",
@@ -252425,6 +252489,14 @@
   },
   {
     "network": "185.214.76.0/22",
+    "asn": "58067",
+    "country_code": "RU",
+    "name": "ASCHITATEH",
+    "org": "JOINT-STOCK COMPANY \"MOSCOW ENERGY COMMUNICATION NODE\"",
+    "domain": "eesnet.ru"
+  },
+  {
+    "network": "2a0b:97c0::/29",
     "asn": "58067",
     "country_code": "RU",
     "name": "ASCHITATEH",
@@ -272728,6 +272800,14 @@
     "domain": "sknt.ru"
   },
   {
+    "network": "2a05:3580:e100::/40",
+    "asn": "35807",
+    "country_code": "RU",
+    "name": "AS-SKYNET-SPB",
+    "org": "SkyNet Ltd.",
+    "domain": "sknt.ru"
+  },
+  {
     "network": "2a05:3580:e200::/40",
     "asn": "35807",
     "country_code": "RU",
@@ -288328,6 +288408,14 @@
     "domain": "perm.ru"
   },
   {
+    "network": "91.206.243.0/24",
+    "asn": "47854",
+    "country_code": "RU",
+    "name": "QWERTY-AS",
+    "org": "Qwerty Ltd.",
+    "domain": "perm.ru"
+  },
+  {
     "network": "91.206.248.0/23",
     "asn": "47955",
     "country_code": "RU",
@@ -301240,78 +301328,6 @@
     "domain": ""
   },
   {
-    "network": "91.247.77.0/24",
-    "asn": "43201",
-    "country_code": "RU",
-    "name": "TELEMATIKA-AS",
-    "org": "Telematika LLC",
-    "domain": "tele-matika.com"
-  },
-  {
-    "network": "91.247.79.0/24",
-    "asn": "43201",
-    "country_code": "RU",
-    "name": "TELEMATIKA-AS",
-    "org": "Telematika LLC",
-    "domain": "tele-matika.com"
-  },
-  {
-    "network": "193.228.160.0/22",
-    "asn": "43201",
-    "country_code": "RU",
-    "name": "TELEMATIKA-AS",
-    "org": "Telematika LLC",
-    "domain": "tele-matika.com"
-  },
-  {
-    "network": "193.228.160.0/23",
-    "asn": "43201",
-    "country_code": "RU",
-    "name": "TELEMATIKA-AS",
-    "org": "Telematika LLC",
-    "domain": "tele-matika.com"
-  },
-  {
-    "network": "193.228.162.0/23",
-    "asn": "43201",
-    "country_code": "RU",
-    "name": "TELEMATIKA-AS",
-    "org": "Telematika LLC",
-    "domain": "tele-matika.com"
-  },
-  {
-    "network": "195.60.236.0/24",
-    "asn": "43201",
-    "country_code": "RU",
-    "name": "TELEMATIKA-AS",
-    "org": "Telematika LLC",
-    "domain": "tele-matika.com"
-  },
-  {
-    "network": "195.158.220.0/22",
-    "asn": "43201",
-    "country_code": "RU",
-    "name": "TELEMATIKA-AS",
-    "org": "Telematika LLC",
-    "domain": "tele-matika.com"
-  },
-  {
-    "network": "195.158.220.0/23",
-    "asn": "43201",
-    "country_code": "RU",
-    "name": "TELEMATIKA-AS",
-    "org": "Telematika LLC",
-    "domain": "tele-matika.com"
-  },
-  {
-    "network": "195.158.222.0/23",
-    "asn": "43201",
-    "country_code": "RU",
-    "name": "TELEMATIKA-AS",
-    "org": "Telematika LLC",
-    "domain": "tele-matika.com"
-  },
-  {
     "network": "91.247.120.0/23",
     "asn": "210078",
     "country_code": "RU",
@@ -310152,6 +310168,30 @@
     "domain": "mtt.ru"
   },
   {
+    "network": "95.170.96.0/24",
+    "asn": "219305",
+    "country_code": "RU",
+    "name": "elenahost",
+    "org": "Center of Hosting Network Elena Hosting LLC",
+    "domain": "tomica.ru"
+  },
+  {
+    "network": "95.170.97.0/24",
+    "asn": "219305",
+    "country_code": "RU",
+    "name": "elenahost",
+    "org": "Center of Hosting Network Elena Hosting LLC",
+    "domain": "tomica.ru"
+  },
+  {
+    "network": "95.170.127.0/24",
+    "asn": "219305",
+    "country_code": "RU",
+    "name": "elenahost",
+    "org": "Center of Hosting Network Elena Hosting LLC",
+    "domain": "tomica.ru"
+  },
+  {
     "network": "95.170.112.0/21",
     "asn": "49293",
     "country_code": "RU",
@@ -310222,14 +310262,6 @@
     "name": "ALLIANCE-AS",
     "org": "Digital Tehnology Ltd",
     "domain": "a-tc.net"
-  },
-  {
-    "network": "95.170.127.0/24",
-    "asn": "219305",
-    "country_code": "RU",
-    "name": "elenahost",
-    "org": "Center of Hosting Network Elena Hosting LLC",
-    "domain": "tomica.ru"
   },
   {
     "network": "95.170.139.0/24",
@@ -325456,6 +325488,14 @@
     "domain": "tih.ru"
   },
   {
+    "network": "185.46.16.0/24",
+    "asn": "199782",
+    "country_code": "RU",
+    "name": "TTNET-AS",
+    "org": "Teletime Ltd.",
+    "domain": "tih.ru"
+  },
+  {
     "network": "185.46.17.0/24",
     "asn": "199782",
     "country_code": "RU",
@@ -332310,6 +332350,14 @@
     "name": "RDPTERM-AS",
     "org": "Lisitsina Elena Yurievna",
     "domain": "rdpterm.ru"
+  },
+  {
+    "network": "187.13.71.0/24",
+    "asn": "218952",
+    "country_code": "RU",
+    "name": "HR-LINK-AS",
+    "org": "Innovatsii v upravlenii kadrami LLC",
+    "domain": "hr-link.ru"
   },
   {
     "network": "188.0.0.0/19",
@@ -345129,6 +345177,14 @@
   },
   {
     "network": "195.211.217.0/24",
+    "asn": "50105",
+    "country_code": "RU",
+    "name": "SKTNET",
+    "org": "OOO \"Sestroretskoe Cable Television\"",
+    "domain": "sctv.ru"
+  },
+  {
+    "network": "195.211.218.0/24",
     "asn": "50105",
     "country_code": "RU",
     "name": "SKTNET",

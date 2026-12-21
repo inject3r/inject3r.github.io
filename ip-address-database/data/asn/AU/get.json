@@ -108744,6 +108744,14 @@
     "domain": "parsun.com"
   },
   {
+    "network": "85.133.216.0/24",
+    "asn": "58232",
+    "country_code": "AU",
+    "name": "haderan",
+    "org": "Parsun Network Solutions PTY LTD",
+    "domain": "parsun.com"
+  },
+  {
     "network": "94.184.37.0/24",
     "asn": "58232",
     "country_code": "AU",
@@ -108801,14 +108809,6 @@
   },
   {
     "network": "213.189.26.0/24",
-    "asn": "58232",
-    "country_code": "AU",
-    "name": "haderan",
-    "org": "Parsun Network Solutions PTY LTD",
-    "domain": "parsun.com"
-  },
-  {
-    "network": "2a05:9080:5::/48",
     "asn": "58232",
     "country_code": "AU",
     "name": "haderan",
@@ -116696,22 +116696,6 @@
     "domain": "vodafone.com.au"
   },
   {
-    "network": "120.16.176.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.16.184.0/21",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
     "network": "120.16.192.0/20",
     "asn": "133612",
     "country_code": "AU",
@@ -116744,7 +116728,23 @@
     "domain": "vodafone.com.au"
   },
   {
+    "network": "120.16.232.0/21",
+    "asn": "133612",
+    "country_code": "AU",
+    "name": "VODAFONE-AS-AP",
+    "org": "Vodafone Australia Pty Ltd",
+    "domain": "vodafone.com.au"
+  },
+  {
     "network": "120.16.240.0/20",
+    "asn": "133612",
+    "country_code": "AU",
+    "name": "VODAFONE-AS-AP",
+    "org": "Vodafone Australia Pty Ltd",
+    "domain": "vodafone.com.au"
+  },
+  {
+    "network": "120.16.240.0/21",
     "asn": "133612",
     "country_code": "AU",
     "name": "VODAFONE-AS-AP",
@@ -122872,7 +122872,7 @@
     "domain": ""
   },
   {
-    "network": "103.0.104.0/24",
+    "network": "103.0.107.0/24",
     "asn": "131074",
     "country_code": "AU",
     "name": "APNIC-JP-RD",
@@ -171888,6 +171888,46 @@
     "domain": "graphica.com.au"
   },
   {
+    "network": "203.11.167.0/24",
+    "asn": "132581",
+    "country_code": "AU",
+    "name": "VICTRACK-AS-AP",
+    "org": "VICTORIAN RAIL TRACK",
+    "domain": "victrack.com.au"
+  },
+  {
+    "network": "203.27.24.0/24",
+    "asn": "132581",
+    "country_code": "AU",
+    "name": "VICTRACK-AS-AP",
+    "org": "VICTORIAN RAIL TRACK",
+    "domain": "victrack.com.au"
+  },
+  {
+    "network": "203.27.25.0/24",
+    "asn": "132581",
+    "country_code": "AU",
+    "name": "VICTRACK-AS-AP",
+    "org": "VICTORIAN RAIL TRACK",
+    "domain": "victrack.com.au"
+  },
+  {
+    "network": "203.149.89.0/24",
+    "asn": "132581",
+    "country_code": "AU",
+    "name": "VICTRACK-AS-AP",
+    "org": "VICTORIAN RAIL TRACK",
+    "domain": "victrack.com.au"
+  },
+  {
+    "network": "203.149.91.0/24",
+    "asn": "132581",
+    "country_code": "AU",
+    "name": "VICTRACK-AS-AP",
+    "org": "VICTORIAN RAIL TRACK",
+    "domain": "victrack.com.au"
+  },
+  {
     "network": "203.11.224.0/21",
     "asn": "17906",
     "country_code": "AU",
@@ -173766,38 +173806,6 @@
     "name": "SYDCS-AS-AP",
     "org": "Sydney Catholic Schools",
     "domain": "syd.catholic.edu.au"
-  },
-  {
-    "network": "203.27.24.0/24",
-    "asn": "132581",
-    "country_code": "AU",
-    "name": "VICTRACK-AS-AP",
-    "org": "VICTORIAN RAIL TRACK",
-    "domain": "victrack.com.au"
-  },
-  {
-    "network": "203.27.25.0/24",
-    "asn": "132581",
-    "country_code": "AU",
-    "name": "VICTRACK-AS-AP",
-    "org": "VICTORIAN RAIL TRACK",
-    "domain": "victrack.com.au"
-  },
-  {
-    "network": "203.149.89.0/24",
-    "asn": "132581",
-    "country_code": "AU",
-    "name": "VICTRACK-AS-AP",
-    "org": "VICTORIAN RAIL TRACK",
-    "domain": "victrack.com.au"
-  },
-  {
-    "network": "203.149.91.0/24",
-    "asn": "132581",
-    "country_code": "AU",
-    "name": "VICTRACK-AS-AP",
-    "org": "VICTORIAN RAIL TRACK",
-    "domain": "victrack.com.au"
   },
   {
     "network": "203.27.38.0/24",
@@ -175792,6 +175800,14 @@
     "domain": "teamriverbubbles.com"
   },
   {
+    "network": "2a06:9801:15bf::/48",
+    "asn": "218295",
+    "country_code": "AU",
+    "name": "CHRISSSS-COM",
+    "org": "Christian Clark",
+    "domain": "chrissss.com"
+  },
+  {
     "network": "2a0a:6044:6a00::/40",
     "asn": "214501",
     "country_code": "AU",
@@ -175966,6 +175982,14 @@
     "name": "ASN-DEANM",
     "org": "Dean Morel",
     "domain": "gocode.it"
+  },
+  {
+    "network": "2a11:f2c0:ffe4::/47",
+    "asn": "197245",
+    "country_code": "AU",
+    "name": "patrick-fennell",
+    "org": "Patrick Fennell",
+    "domain": "zelenyy.info"
   },
   {
     "network": "2a12:e6c0:c::/48",

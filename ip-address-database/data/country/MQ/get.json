@@ -96,7 +96,7 @@
     "country_name": "Martinique"
   },
   {
-    "network": "46.238.188.0/22",
+    "network": "46.238.188.0/24",
     "continent_code": "NA",
     "country_code": "MQ",
     "country_name": "Martinique"
@@ -480,24 +480,6 @@
     "country_name": "Martinique"
   },
   {
-    "network": "93.176.20.0/24",
-    "continent_code": "NA",
-    "country_code": "MQ",
-    "country_name": "Martinique"
-  },
-  {
-    "network": "93.176.21.0/25",
-    "continent_code": "NA",
-    "country_code": "MQ",
-    "country_name": "Martinique"
-  },
-  {
-    "network": "93.176.21.128/26",
-    "continent_code": "NA",
-    "country_code": "MQ",
-    "country_name": "Martinique"
-  },
-  {
     "network": "93.176.22.0/23",
     "continent_code": "NA",
     "country_code": "MQ",
@@ -564,7 +546,31 @@
     "country_name": "Martinique"
   },
   {
-    "network": "93.176.56.0/21",
+    "network": "93.176.56.0/24",
+    "continent_code": "NA",
+    "country_code": "MQ",
+    "country_name": "Martinique"
+  },
+  {
+    "network": "93.176.57.0/25",
+    "continent_code": "NA",
+    "country_code": "MQ",
+    "country_name": "Martinique"
+  },
+  {
+    "network": "93.176.57.128/26",
+    "continent_code": "NA",
+    "country_code": "MQ",
+    "country_name": "Martinique"
+  },
+  {
+    "network": "93.176.58.0/23",
+    "continent_code": "NA",
+    "country_code": "MQ",
+    "country_name": "Martinique"
+  },
+  {
+    "network": "93.176.60.0/22",
     "continent_code": "NA",
     "country_code": "MQ",
     "country_name": "Martinique"
@@ -738,7 +744,7 @@
     "country_name": "Martinique"
   },
   {
-    "network": "109.62.40.0/22",
+    "network": "109.62.40.0/23",
     "continent_code": "NA",
     "country_code": "MQ",
     "country_name": "Martinique"
@@ -1158,13 +1164,7 @@
     "country_name": "Martinique"
   },
   {
-    "network": "188.115.120.0/22",
-    "continent_code": "NA",
-    "country_code": "MQ",
-    "country_name": "Martinique"
-  },
-  {
-    "network": "188.115.124.0/23",
+    "network": "188.115.120.0/21",
     "continent_code": "NA",
     "country_code": "MQ",
     "country_name": "Martinique"
@@ -1452,6 +1452,12 @@
     "country_name": "Martinique"
   },
   {
+    "network": "2a01:cb20::/44",
+    "continent_code": "NA",
+    "country_code": "MQ",
+    "country_name": "Martinique"
+  },
+  {
     "network": "2a01:cb20:50::/44",
     "continent_code": "NA",
     "country_code": "MQ",
@@ -1477,6 +1483,12 @@
   },
   {
     "network": "2a01:cb20:1f0::/44",
+    "continent_code": "NA",
+    "country_code": "MQ",
+    "country_name": "Martinique"
+  },
+  {
+    "network": "2a01:cb20:800::/44",
     "continent_code": "NA",
     "country_code": "MQ",
     "country_name": "Martinique"
@@ -1513,12 +1525,6 @@
   },
   {
     "network": "2606:54c0:48b8::/45",
-    "continent_code": "NA",
-    "country_code": "MQ",
-    "country_name": "Martinique"
-  },
-  {
-    "network": "2a01:cb20:8::/45",
     "continent_code": "NA",
     "country_code": "MQ",
     "country_name": "Martinique"
@@ -1596,12 +1602,6 @@
     "country_name": "Martinique"
   },
   {
-    "network": "2a01:cb20:800::/45",
-    "continent_code": "NA",
-    "country_code": "MQ",
-    "country_name": "Martinique"
-  },
-  {
     "network": "2a01:cb20:810::/45",
     "continent_code": "NA",
     "country_code": "MQ",
@@ -1662,12 +1662,6 @@
     "country_name": "Martinique"
   },
   {
-    "network": "2a01:cb20:4::/46",
-    "continent_code": "NA",
-    "country_code": "MQ",
-    "country_name": "Martinique"
-  },
-  {
     "network": "2a01:cb20:1c::/46",
     "continent_code": "NA",
     "country_code": "MQ",
@@ -1675,12 +1669,6 @@
   },
   {
     "network": "2a01:cb20:100::/46",
-    "continent_code": "NA",
-    "country_code": "MQ",
-    "country_name": "Martinique"
-  },
-  {
-    "network": "2a01:cb20:134::/46",
     "continent_code": "NA",
     "country_code": "MQ",
     "country_name": "Martinique"
@@ -1722,12 +1710,6 @@
     "country_name": "Martinique"
   },
   {
-    "network": "2a01:cb20:80c::/46",
-    "continent_code": "NA",
-    "country_code": "MQ",
-    "country_name": "Martinique"
-  },
-  {
     "network": "2a01:cb20:844::/46",
     "continent_code": "NA",
     "country_code": "MQ",
@@ -1753,12 +1735,6 @@
   },
   {
     "network": "2a01:cb20:46::/47",
-    "continent_code": "NA",
-    "country_code": "MQ",
-    "country_name": "Martinique"
-  },
-  {
-    "network": "2a01:cb20:130::/47",
     "continent_code": "NA",
     "country_code": "MQ",
     "country_name": "Martinique"
@@ -1830,12 +1806,6 @@
     "country_name": "Martinique"
   },
   {
-    "network": "2a01:cb20:80a::/47",
-    "continent_code": "NA",
-    "country_code": "MQ",
-    "country_name": "Martinique"
-  },
-  {
     "network": "2a01:cb20:818::/47",
     "continent_code": "NA",
     "country_code": "MQ",
@@ -1891,12 +1861,6 @@
   },
   {
     "network": "2a01:cb20:45::/48",
-    "continent_code": "NA",
-    "country_code": "MQ",
-    "country_name": "Martinique"
-  },
-  {
-    "network": "2a01:cb20:132::/48",
     "continent_code": "NA",
     "country_code": "MQ",
     "country_name": "Martinique"

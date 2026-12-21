@@ -7744,6 +7744,62 @@
     "domain": "syneticservers.com"
   },
   {
+    "network": "5.253.64.0/24",
+    "asn": "218269",
+    "country_code": "IL",
+    "name": "QFiber-AS",
+    "org": "QFiber Ltd",
+    "domain": "qfiber.co.il"
+  },
+  {
+    "network": "45.14.166.0/24",
+    "asn": "218269",
+    "country_code": "IL",
+    "name": "QFiber-AS",
+    "org": "QFiber Ltd",
+    "domain": "qfiber.co.il"
+  },
+  {
+    "network": "45.14.167.0/24",
+    "asn": "218269",
+    "country_code": "IL",
+    "name": "QFiber-AS",
+    "org": "QFiber Ltd",
+    "domain": "qfiber.co.il"
+  },
+  {
+    "network": "87.120.69.0/24",
+    "asn": "218269",
+    "country_code": "IL",
+    "name": "QFiber-AS",
+    "org": "QFiber Ltd",
+    "domain": "qfiber.co.il"
+  },
+  {
+    "network": "93.123.78.0/24",
+    "asn": "218269",
+    "country_code": "IL",
+    "name": "QFiber-AS",
+    "org": "QFiber Ltd",
+    "domain": "qfiber.co.il"
+  },
+  {
+    "network": "93.123.118.0/24",
+    "asn": "218269",
+    "country_code": "IL",
+    "name": "QFiber-AS",
+    "org": "QFiber Ltd",
+    "domain": "qfiber.co.il"
+  },
+  {
+    "network": "194.55.225.0/24",
+    "asn": "218269",
+    "country_code": "IL",
+    "name": "QFiber-AS",
+    "org": "QFiber Ltd",
+    "domain": "qfiber.co.il"
+  },
+  {
     "network": "23.46.164.0/22",
     "asn": "1680",
     "country_code": "IL",
@@ -10992,14 +11048,6 @@
     "domain": "bezeqint.net"
   },
   {
-    "network": "79.179.64.0/24",
-    "asn": "8551",
-    "country_code": "IL",
-    "name": "BEZEQ-INTERNATIONAL-AS",
-    "org": "Bezeq International Ltd.",
-    "domain": "bezeqint.net"
-  },
-  {
     "network": "79.179.65.0/24",
     "asn": "8551",
     "country_code": "IL",
@@ -11729,6 +11777,22 @@
   },
   {
     "network": "79.179.192.0/24",
+    "asn": "8551",
+    "country_code": "IL",
+    "name": "BEZEQ-INTERNATIONAL-AS",
+    "org": "Bezeq International Ltd.",
+    "domain": "bezeqint.net"
+  },
+  {
+    "network": "79.179.193.0/24",
+    "asn": "8551",
+    "country_code": "IL",
+    "name": "BEZEQ-INTERNATIONAL-AS",
+    "org": "Bezeq International Ltd.",
+    "domain": "bezeqint.net"
+  },
+  {
+    "network": "79.179.194.0/24",
     "asn": "8551",
     "country_code": "IL",
     "name": "BEZEQ-INTERNATIONAL-AS",
@@ -17144,14 +17208,6 @@
     "domain": "pelephone.co.il"
   },
   {
-    "network": "2a02:6680:111b::/48",
-    "asn": "16116",
-    "country_code": "IL",
-    "name": "UNSPECIFIED",
-    "org": "Pelephone Communications Ltd.",
-    "domain": "pelephone.co.il"
-  },
-  {
     "network": "2a02:6680:1162::/48",
     "asn": "16116",
     "country_code": "IL",
@@ -20849,22 +20905,6 @@
   },
   {
     "network": "95.36.192.0/24",
-    "asn": "198949",
-    "country_code": "IL",
-    "name": "Radware",
-    "org": "Radware Ltd",
-    "domain": "radware.com"
-  },
-  {
-    "network": "103.3.197.0/24",
-    "asn": "198949",
-    "country_code": "IL",
-    "name": "Radware",
-    "org": "Radware Ltd",
-    "domain": "radware.com"
-  },
-  {
-    "network": "103.3.199.0/24",
     "asn": "198949",
     "country_code": "IL",
     "name": "Radware",
@@ -27688,14 +27728,6 @@
     "domain": "gilat.net"
   },
   {
-    "network": "81.199.84.0/24",
-    "asn": "12491",
-    "country_code": "IL",
-    "name": "GILAT-TELECOM-LTD",
-    "org": "Gilat Telecom Ltd.",
-    "domain": "gilat.net"
-  },
-  {
     "network": "81.199.85.0/24",
     "asn": "12491",
     "country_code": "IL",
@@ -32080,6 +32112,14 @@
     "domain": "binat.net.il"
   },
   {
+    "network": "94.188.176.0/23",
+    "asn": "25003",
+    "country_code": "IL",
+    "name": "Internet_Binat",
+    "org": "Internet Binat Ltd",
+    "domain": "binat.net.il"
+  },
+  {
     "network": "94.188.178.0/23",
     "asn": "25003",
     "country_code": "IL",
@@ -33336,7 +33376,7 @@
     "domain": "it-c.co.il"
   },
   {
-    "network": "89.208.128.0/21",
+    "network": "89.208.129.0/24",
     "asn": "202940",
     "country_code": "IL",
     "name": "ITCNG",
@@ -33344,7 +33384,15 @@
     "domain": "it-c.co.il"
   },
   {
-    "network": "89.208.128.0/22",
+    "network": "89.208.130.0/24",
+    "asn": "202940",
+    "country_code": "IL",
+    "name": "ITCNG",
+    "org": "ITC NG ltd",
+    "domain": "it-c.co.il"
+  },
+  {
+    "network": "89.208.131.0/24",
     "asn": "202940",
     "country_code": "IL",
     "name": "ITCNG",
@@ -35294,6 +35342,14 @@
     "name": "AYALON-HIGHWAYS",
     "org": "Hevrat Netivey Ayalon Ltd",
     "domain": "ayalonhw.co.il"
+  },
+  {
+    "network": "91.212.114.0/24",
+    "asn": "49076",
+    "country_code": "IL",
+    "name": "COMPASS-EOS",
+    "org": "EXAWARE ROUTING LTD",
+    "domain": "compass-eos.com"
   },
   {
     "network": "91.212.189.0/24",
@@ -41225,6 +41281,14 @@
   },
   {
     "network": "2a0e:4001:300::/40",
+    "asn": "197324",
+    "country_code": "IL",
+    "name": "BGP43",
+    "org": "Vladyslav Koba",
+    "domain": "hop179.net"
+  },
+  {
+    "network": "2a0e:4002:4003::/48",
     "asn": "197324",
     "country_code": "IL",
     "name": "BGP43",

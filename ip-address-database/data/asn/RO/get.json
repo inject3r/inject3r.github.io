@@ -344,14 +344,6 @@
     "domain": "digi.ro"
   },
   {
-    "network": "82.79.119.0/24",
-    "asn": "8708",
-    "country_code": "RO",
-    "name": "DIGI-RO",
-    "org": "DIGI ROMANIA S.A.",
-    "domain": "digi.ro"
-  },
-  {
     "network": "82.137.0.0/18",
     "asn": "8708",
     "country_code": "RO",
@@ -1065,6 +1057,14 @@
   },
   {
     "network": "2a02:2f01:10::/48",
+    "asn": "8708",
+    "country_code": "RO",
+    "name": "DIGI-RO",
+    "org": "DIGI ROMANIA S.A.",
+    "domain": "digi.ro"
+  },
+  {
+    "network": "2a02:2f0f:309::/48",
     "asn": "8708",
     "country_code": "RO",
     "name": "DIGI-RO",
@@ -46488,6 +46488,14 @@
     "domain": "as205941.com"
   },
   {
+    "network": "2602:f50c:c00::/48",
+    "asn": "205941",
+    "country_code": "RO",
+    "name": "LSG",
+    "org": "Lungu Stefan Gabriel",
+    "domain": "as205941.com"
+  },
+  {
     "network": "2a0a:79c7:f900::/40",
     "asn": "205941",
     "country_code": "RO",
@@ -55832,6 +55840,14 @@
     "domain": "zeces.net"
   },
   {
+    "network": "44.32.77.0/24",
+    "asn": "206788",
+    "country_code": "RO",
+    "name": "Razvan-Zeces",
+    "org": "Razvan Zeces",
+    "domain": "zeces.net"
+  },
+  {
     "network": "44.32.133.0/24",
     "asn": "206788",
     "country_code": "RO",
@@ -56897,6 +56913,14 @@
   },
   {
     "network": "82.39.141.0/24",
+    "asn": "25198",
+    "country_code": "RO",
+    "name": "ZetServers",
+    "org": "INTERKVM HOST SRL",
+    "domain": "zet.net"
+  },
+  {
+    "network": "82.40.14.0/24",
     "asn": "25198",
     "country_code": "RO",
     "name": "ZetServers",
@@ -74664,14 +74688,6 @@
     "domain": "mondoplast.net"
   },
   {
-    "network": "91.206.82.0/23",
-    "asn": "47511",
-    "country_code": "RO",
-    "name": "IT-SIX-AS",
-    "org": "QUEST GLOBAL ENGINEERING SERVICES SRL",
-    "domain": "arobs.com"
-  },
-  {
     "network": "91.206.160.0/23",
     "asn": "64441",
     "country_code": "RO",
@@ -81168,6 +81184,70 @@
     "domain": "intersensor.ro"
   },
   {
+    "network": "2602:fa86:ffc::/48",
+    "asn": "217795",
+    "country_code": "RO",
+    "name": "ludeon",
+    "org": "Matei-Virgil Grigore-Toda",
+    "domain": "xmatei69.com"
+  },
+  {
+    "network": "2a12:5842:fe04::/46",
+    "asn": "217795",
+    "country_code": "RO",
+    "name": "ludeon",
+    "org": "Matei-Virgil Grigore-Toda",
+    "domain": "xmatei69.com"
+  },
+  {
+    "network": "2a12:5842:fe08::/46",
+    "asn": "217795",
+    "country_code": "RO",
+    "name": "ludeon",
+    "org": "Matei-Virgil Grigore-Toda",
+    "domain": "xmatei69.com"
+  },
+  {
+    "network": "2a12:5842:fe14::/46",
+    "asn": "217795",
+    "country_code": "RO",
+    "name": "ludeon",
+    "org": "Matei-Virgil Grigore-Toda",
+    "domain": "xmatei69.com"
+  },
+  {
+    "network": "2a12:5842:fe20::/46",
+    "asn": "217795",
+    "country_code": "RO",
+    "name": "ludeon",
+    "org": "Matei-Virgil Grigore-Toda",
+    "domain": "xmatei69.com"
+  },
+  {
+    "network": "2a12:5842:fe24::/46",
+    "asn": "217795",
+    "country_code": "RO",
+    "name": "ludeon",
+    "org": "Matei-Virgil Grigore-Toda",
+    "domain": "xmatei69.com"
+  },
+  {
+    "network": "2a12:5842:fe28::/46",
+    "asn": "217795",
+    "country_code": "RO",
+    "name": "ludeon",
+    "org": "Matei-Virgil Grigore-Toda",
+    "domain": "xmatei69.com"
+  },
+  {
+    "network": "2a12:5842:fe2c::/46",
+    "asn": "217795",
+    "country_code": "RO",
+    "name": "ludeon",
+    "org": "Matei-Virgil Grigore-Toda",
+    "domain": "xmatei69.com"
+  },
+  {
     "network": "2602:fa86:ffd::/48",
     "asn": "218995",
     "country_code": "RO",
@@ -81358,14 +81438,6 @@
     "name": "BMD3-AS",
     "org": "Bobeica Mihaita David",
     "domain": "bobeicadavid.eu"
-  },
-  {
-    "network": "2a01:e901:10::/48",
-    "asn": "214341",
-    "country_code": "RO",
-    "name": "Synoticus",
-    "org": "Stefan Mincu",
-    "domain": "stefanmincu.ro"
   },
   {
     "network": "2a05:91c2::/48",
@@ -81574,46 +81646,6 @@
     "name": "PURPURSYSTEMS",
     "org": "Vlad-Stefan Sas",
     "domain": "purpur.systems"
-  },
-  {
-    "network": "2a12:5842:fe0c::/46",
-    "asn": "217795",
-    "country_code": "RO",
-    "name": "ludeon",
-    "org": "Matei-Virgil Grigore-Toda",
-    "domain": "xmatei69.com"
-  },
-  {
-    "network": "2a12:5842:fe14::/46",
-    "asn": "217795",
-    "country_code": "RO",
-    "name": "ludeon",
-    "org": "Matei-Virgil Grigore-Toda",
-    "domain": "xmatei69.com"
-  },
-  {
-    "network": "2a12:5842:fe20::/46",
-    "asn": "217795",
-    "country_code": "RO",
-    "name": "ludeon",
-    "org": "Matei-Virgil Grigore-Toda",
-    "domain": "xmatei69.com"
-  },
-  {
-    "network": "2a12:5842:fe24::/46",
-    "asn": "217795",
-    "country_code": "RO",
-    "name": "ludeon",
-    "org": "Matei-Virgil Grigore-Toda",
-    "domain": "xmatei69.com"
-  },
-  {
-    "network": "2a12:5842:fe28::/46",
-    "asn": "217795",
-    "country_code": "RO",
-    "name": "ludeon",
-    "org": "Matei-Virgil Grigore-Toda",
-    "domain": "xmatei69.com"
   },
   {
     "network": "2a14:37c1::/48",

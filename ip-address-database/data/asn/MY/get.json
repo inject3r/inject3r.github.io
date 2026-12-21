@@ -17864,6 +17864,14 @@
     "domain": "gitn.com.my"
   },
   {
+    "network": "192.82.80.0/21",
+    "asn": "141201",
+    "country_code": "MY",
+    "name": "JDN-AS-MY",
+    "org": "Jabatan Digital Negara (JDN)",
+    "domain": "gitn.com.my"
+  },
+  {
     "network": "192.82.80.0/23",
     "asn": "141201",
     "country_code": "MY",
@@ -24552,38 +24560,6 @@
     "domain": "ixtelecom.net"
   },
   {
-    "network": "85.137.16.0/23",
-    "asn": "132625",
-    "country_code": "MY",
-    "name": "SDECB-AS-AP",
-    "org": "SDEC",
-    "domain": "sdec.com.my"
-  },
-  {
-    "network": "103.186.160.0/23",
-    "asn": "132625",
-    "country_code": "MY",
-    "name": "SDECB-AS-AP",
-    "org": "SDEC",
-    "domain": "sdec.com.my"
-  },
-  {
-    "network": "103.186.160.0/24",
-    "asn": "132625",
-    "country_code": "MY",
-    "name": "SDECB-AS-AP",
-    "org": "SDEC",
-    "domain": "sdec.com.my"
-  },
-  {
-    "network": "2001:df0:abc0::/48",
-    "asn": "132625",
-    "country_code": "MY",
-    "name": "SDECB-AS-AP",
-    "org": "SDEC",
-    "domain": "sdec.com.my"
-  },
-  {
     "network": "87.76.160.0/24",
     "asn": "219206",
     "country_code": "MY",
@@ -26352,7 +26328,7 @@
     "domain": "my-cts.com"
   },
   {
-    "network": "103.15.138.0/24",
+    "network": "103.15.136.0/24",
     "asn": "132376",
     "country_code": "MY",
     "name": "BASKETASIA-AS-AP",
@@ -26360,7 +26336,15 @@
     "domain": "basketasia.com"
   },
   {
-    "network": "103.15.139.0/24",
+    "network": "103.15.137.0/24",
+    "asn": "132376",
+    "country_code": "MY",
+    "name": "BASKETASIA-AS-AP",
+    "org": "Basketasia Sdn. Bhd.",
+    "domain": "basketasia.com"
+  },
+  {
+    "network": "103.15.138.0/24",
     "asn": "132376",
     "country_code": "MY",
     "name": "BASKETASIA-AS-AP",
@@ -30598,6 +30582,22 @@
     "name": "CSB-AS-AP",
     "org": "Curtin (Malaysia) Sdn Bhd",
     "domain": "curtin.edu.my"
+  },
+  {
+    "network": "103.186.160.0/23",
+    "asn": "132625",
+    "country_code": "MY",
+    "name": "SDECB-AS-AP",
+    "org": "SDEC",
+    "domain": "sdec.com.my"
+  },
+  {
+    "network": "2001:df0:abc0::/48",
+    "asn": "132625",
+    "country_code": "MY",
+    "name": "SDECB-AS-AP",
+    "org": "SDEC",
+    "domain": "sdec.com.my"
   },
   {
     "network": "103.188.88.0/24",
