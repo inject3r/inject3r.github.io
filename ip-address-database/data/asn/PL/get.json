@@ -5856,6 +5856,22 @@
     "domain": "inetia.pl"
   },
   {
+    "network": "95.173.42.0/23",
+    "asn": "12741",
+    "country_code": "PL",
+    "name": "AS-NETIA",
+    "org": "Netia SA",
+    "domain": "inetia.pl"
+  },
+  {
+    "network": "95.173.44.0/23",
+    "asn": "12741",
+    "country_code": "PL",
+    "name": "AS-NETIA",
+    "org": "Netia SA",
+    "domain": "inetia.pl"
+  },
+  {
     "network": "96.62.232.0/22",
     "asn": "12741",
     "country_code": "PL",
@@ -6017,6 +6033,14 @@
   },
   {
     "network": "185.18.176.0/22",
+    "asn": "12741",
+    "country_code": "PL",
+    "name": "AS-NETIA",
+    "org": "Netia SA",
+    "domain": "inetia.pl"
+  },
+  {
+    "network": "185.54.12.0/23",
     "asn": "12741",
     "country_code": "PL",
     "name": "AS-NETIA",
@@ -18284,7 +18308,7 @@
     "asn": "208732",
     "country_code": "PL",
     "name": "AIZON-AS",
-    "org": "ABDUL PATRYK trading as \"ANETCONNECT ABDUL PATRYK SPOLKA KOMANDYTOWA\"",
+    "org": "ADULOWICZ PATRYK trading as \"ANETCONNECT ADULOWICZ PATRYK SPOLKA KOMANDYTOWA\"",
     "domain": "anetconnect.net"
   },
   {
@@ -18292,7 +18316,7 @@
     "asn": "208732",
     "country_code": "PL",
     "name": "AIZON-AS",
-    "org": "ABDUL PATRYK trading as \"ANETCONNECT ABDUL PATRYK SPOLKA KOMANDYTOWA\"",
+    "org": "ADULOWICZ PATRYK trading as \"ANETCONNECT ADULOWICZ PATRYK SPOLKA KOMANDYTOWA\"",
     "domain": "anetconnect.net"
   },
   {
@@ -18446,30 +18470,6 @@
     "name": "NETUS",
     "org": "NETUS Renata Gieruszczak-Fikus",
     "domain": "netusinternet.pl"
-  },
-  {
-    "network": "45.90.43.0/24",
-    "asn": "201990",
-    "country_code": "PL",
-    "name": "Techgroup_NET",
-    "org": "Jakub Bartlomiej Osuch trading as Techgroup",
-    "domain": "techgroup.pl"
-  },
-  {
-    "network": "185.205.84.0/22",
-    "asn": "201990",
-    "country_code": "PL",
-    "name": "Techgroup_NET",
-    "org": "Jakub Bartlomiej Osuch trading as Techgroup",
-    "domain": "techgroup.pl"
-  },
-  {
-    "network": "193.218.203.0/24",
-    "asn": "201990",
-    "country_code": "PL",
-    "name": "Techgroup_NET",
-    "org": "Jakub Bartlomiej Osuch trading as Techgroup",
-    "domain": "techgroup.pl"
   },
   {
     "network": "45.90.164.0/22",
@@ -28288,14 +28288,6 @@
     "domain": "trifonov.beer"
   },
   {
-    "network": "2a0d:d940:9009::/48",
-    "asn": "219498",
-    "country_code": "PL",
-    "name": "TRIFONOV-AS",
-    "org": "Artem Kovalchuk",
-    "domain": "trifonov.beer"
-  },
-  {
     "network": "79.98.144.0/21",
     "asn": "39310",
     "country_code": "PL",
@@ -32433,14 +32425,6 @@
   },
   {
     "network": "217.173.170.0/23",
-    "asn": "30851",
-    "country_code": "PL",
-    "name": "SILEMAN-RUDASL-AS",
-    "org": "Sileman Sp. z o.o.",
-    "domain": "sileman.pl"
-  },
-  {
-    "network": "217.173.172.0/22",
     "asn": "30851",
     "country_code": "PL",
     "name": "SILEMAN-RUDASL-AS",
@@ -45113,6 +45097,14 @@
   },
   {
     "network": "91.222.145.0/24",
+    "asn": "197479",
+    "country_code": "PL",
+    "name": "GREFNET-AS",
+    "org": "\"GREFNET\" Miroslaw Grefkowicz",
+    "domain": "grefnet.pl"
+  },
+  {
+    "network": "91.222.147.0/24",
     "asn": "197479",
     "country_code": "PL",
     "name": "GREFNET-AS",
@@ -58272,6 +58264,22 @@
     "domain": "polnet24.pl"
   },
   {
+    "network": "185.205.84.0/22",
+    "asn": "201990",
+    "country_code": "PL",
+    "name": "Techgroup_NET",
+    "org": "Jakub Bartlomiej Osuch trading as Techgroup",
+    "domain": "techgroup.pl"
+  },
+  {
+    "network": "193.218.203.0/24",
+    "asn": "201990",
+    "country_code": "PL",
+    "name": "Techgroup_NET",
+    "org": "Jakub Bartlomiej Osuch trading as Techgroup",
+    "domain": "techgroup.pl"
+  },
+  {
     "network": "185.205.152.0/22",
     "asn": "205706",
     "country_code": "PL",
@@ -60344,7 +60352,7 @@
     "domain": "nask.pl"
   },
   {
-    "network": "195.164.169.0/24",
+    "network": "195.164.132.0/24",
     "asn": "204679",
     "country_code": "PL",
     "name": "OSE",
@@ -60352,7 +60360,7 @@
     "domain": "nask.pl"
   },
   {
-    "network": "195.164.172.0/24",
+    "network": "195.164.135.0/24",
     "asn": "204679",
     "country_code": "PL",
     "name": "OSE",
@@ -60360,7 +60368,7 @@
     "domain": "nask.pl"
   },
   {
-    "network": "195.164.178.0/24",
+    "network": "195.164.167.0/24",
     "asn": "204679",
     "country_code": "PL",
     "name": "OSE",
@@ -62473,6 +62481,14 @@
   },
   {
     "network": "194.41.12.0/22",
+    "asn": "25495",
+    "country_code": "PL",
+    "name": "SEJM-AS",
+    "org": "Kancelaria Sejmu",
+    "domain": "sejm.gov.pl"
+  },
+  {
+    "network": "194.41.15.0/24",
     "asn": "25495",
     "country_code": "PL",
     "name": "SEJM-AS",
@@ -65832,6 +65848,38 @@
     "domain": "jkc.pl"
   },
   {
+    "network": "2a06:9801:8e::/48",
+    "asn": "200625",
+    "country_code": "PL",
+    "name": "MA-P-NET",
+    "org": "Maciej Peczyk",
+    "domain": "as200625.net"
+  },
+  {
+    "network": "2a0e:97c3::/40",
+    "asn": "200625",
+    "country_code": "PL",
+    "name": "MA-P-NET",
+    "org": "Maciej Peczyk",
+    "domain": "as200625.net"
+  },
+  {
+    "network": "2a14:67c3:670::/44",
+    "asn": "200625",
+    "country_code": "PL",
+    "name": "MA-P-NET",
+    "org": "Maciej Peczyk",
+    "domain": "as200625.net"
+  },
+  {
+    "network": "2a14:c380:1c0::/44",
+    "asn": "200625",
+    "country_code": "PL",
+    "name": "MA-P-NET",
+    "org": "Maciej Peczyk",
+    "domain": "as200625.net"
+  },
+  {
     "network": "2a06:9801:27b::/48",
     "asn": "198826",
     "country_code": "PL",
@@ -66190,22 +66238,6 @@
     "name": "KOLOSOWSCY",
     "org": "Jerzy Kolosowski",
     "domain": "kolosowscy.pl"
-  },
-  {
-    "network": "2a0e:97c3::/48",
-    "asn": "200625",
-    "country_code": "PL",
-    "name": "MA-P-NET",
-    "org": "Maciej Peczyk",
-    "domain": "as200625.net"
-  },
-  {
-    "network": "2a14:c380:1c0::/48",
-    "asn": "200625",
-    "country_code": "PL",
-    "name": "MA-P-NET",
-    "org": "Maciej Peczyk",
-    "domain": "as200625.net"
   },
   {
     "network": "2a0e:ca40::/29",

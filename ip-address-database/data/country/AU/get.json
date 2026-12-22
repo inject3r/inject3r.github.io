@@ -5970,18 +5970,6 @@
     "country_name": "Australia"
   },
   {
-    "network": "38.240.41.0/24",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "38.240.42.0/23",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
     "network": "38.253.74.0/23",
     "continent_code": "OC",
     "country_code": "AU",
@@ -13644,61 +13632,55 @@
     "country_name": "Australia"
   },
   {
-    "network": "82.24.160.0/23",
+    "network": "82.24.160.0/24",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
   },
   {
-    "network": "82.24.162.0/24",
+    "network": "82.24.161.0/25",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
   },
   {
-    "network": "82.24.163.0/25",
+    "network": "82.24.161.128/29",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
   },
   {
-    "network": "82.24.163.128/29",
+    "network": "82.24.161.136/32",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
   },
   {
-    "network": "82.24.163.136/31",
+    "network": "82.24.161.138/31",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
   },
   {
-    "network": "82.24.163.138/32",
+    "network": "82.24.161.140/30",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
   },
   {
-    "network": "82.24.163.140/30",
+    "network": "82.24.161.144/28",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
   },
   {
-    "network": "82.24.163.144/28",
+    "network": "82.24.161.160/27",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
   },
   {
-    "network": "82.24.163.160/27",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "82.24.163.192/26",
+    "network": "82.24.161.192/26",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -13746,19 +13728,7 @@
     "country_name": "Australia"
   },
   {
-    "network": "82.40.26.0/24",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
     "network": "82.41.57.0/24",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "82.41.74.0/24",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -24750,49 +24720,7 @@
     "country_name": "Australia"
   },
   {
-    "network": "103.150.20.0/31",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "103.150.20.3/32",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "103.150.20.4/30",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "103.150.20.8/29",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "103.150.20.16/28",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "103.150.20.32/27",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "103.150.20.64/26",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "103.150.20.128/25",
+    "network": "103.150.20.0/24",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -40002,13 +39930,7 @@
     "country_name": "Australia"
   },
   {
-    "network": "120.138.33.96/28",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "120.138.33.112/29",
+    "network": "120.138.33.120/29",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -40033,12 +39955,6 @@
   },
   {
     "network": "120.138.34.80/28",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "120.138.34.104/29",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -40080,7 +39996,37 @@
     "country_name": "Australia"
   },
   {
-    "network": "120.138.39.0/24",
+    "network": "120.138.39.0/28",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "120.138.39.24/29",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "120.138.39.32/27",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "120.138.39.80/28",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "120.138.39.96/27",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "120.138.39.128/25",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -40170,7 +40116,19 @@
     "country_name": "Australia"
   },
   {
-    "network": "120.138.44.128/25",
+    "network": "120.138.44.144/28",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "120.138.44.160/27",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "120.138.44.192/26",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -48420,19 +48378,7 @@
     "country_name": "Australia"
   },
   {
-    "network": "154.18.96.96/29",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "154.18.96.104/31",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "154.18.96.108/30",
+    "network": "154.18.96.96/28",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -48564,7 +48510,7 @@
     "country_name": "Australia"
   },
   {
-    "network": "154.18.98.160/28",
+    "network": "154.18.98.160/29",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -48643,12 +48589,6 @@
   },
   {
     "network": "154.18.112.32/29",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "154.30.8.0/24",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -50310,6 +50250,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "159.234.217.0/24",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "159.254.103.0/24",
     "continent_code": "OC",
     "country_code": "AU",
@@ -51169,12 +51115,6 @@
   },
   {
     "network": "160.225.226.125/32",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "160.225.229.152/32",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -52650,31 +52590,7 @@
     "country_name": "Australia"
   },
   {
-    "network": "163.116.192.64/28",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "163.116.192.80/29",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "163.116.192.88/30",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "163.116.192.92/32",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "163.116.192.94/32",
+    "network": "163.116.192.64/27",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -56365,6 +56281,12 @@
   },
   {
     "network": "178.237.171.0/24",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "179.1.72.0/24",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -79950,13 +79872,37 @@
     "country_name": "Australia"
   },
   {
-    "network": "203.98.192.0/24",
+    "network": "203.98.192.0/25",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
   },
   {
-    "network": "203.98.193.0/26",
+    "network": "203.98.192.128/29",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.98.192.144/28",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.98.192.160/27",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.98.192.192/26",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.98.193.0/27",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -80094,7 +80040,7 @@
     "country_name": "Australia"
   },
   {
-    "network": "203.98.205.160/27",
+    "network": "203.98.205.160/28",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -81042,7 +80988,25 @@
     "country_name": "Australia"
   },
   {
-    "network": "203.185.185.128/25",
+    "network": "203.185.185.136/29",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.185.185.144/28",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.185.185.160/27",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.185.185.192/26",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -81588,7 +81552,115 @@
     "country_name": "Australia"
   },
   {
-    "network": "203.222.32.0/21",
+    "network": "203.222.32.0/23",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.34.0/24",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.35.0/28",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.35.24/29",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.35.32/27",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.35.64/26",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.35.128/27",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.35.160/28",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.35.184/29",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.35.192/26",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.36.0/24",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.37.0/26",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.37.64/30",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.37.76/30",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.37.84/30",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.37.88/29",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.37.96/27",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.37.128/25",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.38.0/23",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -81606,37 +81678,73 @@
     "country_name": "Australia"
   },
   {
-    "network": "203.222.43.0/25",
+    "network": "203.222.43.32/27",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
   },
   {
-    "network": "203.222.43.192/26",
+    "network": "203.222.43.64/26",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
   },
   {
-    "network": "203.222.44.0/23",
+    "network": "203.222.43.192/29",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
   },
   {
-    "network": "203.222.46.0/29",
+    "network": "203.222.43.208/28",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.43.224/27",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.44.0/25",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.44.128/26",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.44.192/27",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.44.232/29",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.44.240/28",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.45.0/24",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
   },
   {
     "network": "203.222.46.16/28",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "203.222.46.56/29",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -81660,7 +81768,25 @@
     "country_name": "Australia"
   },
   {
-    "network": "203.222.50.0/24",
+    "network": "203.222.50.16/28",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.50.32/27",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.50.64/26",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.50.128/25",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -81702,7 +81828,37 @@
     "country_name": "Australia"
   },
   {
-    "network": "203.222.62.0/23",
+    "network": "203.222.62.0/24",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.63.0/25",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.63.128/29",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.63.144/28",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.63.160/27",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.63.192/26",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -81828,7 +81984,31 @@
     "country_name": "Australia"
   },
   {
-    "network": "203.222.162.0/23",
+    "network": "203.222.162.0/25",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.162.128/28",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.162.160/27",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.162.192/26",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.163.0/24",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -81853,12 +82033,6 @@
   },
   {
     "network": "203.222.164.64/28",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "203.222.164.80/29",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -81924,7 +82098,7 @@
     "country_name": "Australia"
   },
   {
-    "network": "203.222.167.0/27",
+    "network": "203.222.167.0/28",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -81972,7 +82146,37 @@
     "country_name": "Australia"
   },
   {
-    "network": "203.222.172.0/23",
+    "network": "203.222.172.0/25",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.172.128/26",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.172.192/29",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.172.208/28",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.172.224/27",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "203.222.173.0/24",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -82938,18 +83142,6 @@
     "country_name": "Australia"
   },
   {
-    "network": "204.217.133.0/24",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "204.217.137.0/24",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
     "network": "205.134.25.0/24",
     "continent_code": "OC",
     "country_code": "AU",
@@ -83251,18 +83443,6 @@
   },
   {
     "network": "206.225.235.0/24",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "206.232.15.0/24",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "206.232.55.0/24",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -84810,6 +84990,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "216.157.42.0/26",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "216.157.42.64/31",
     "continent_code": "OC",
     "country_code": "AU",
@@ -84847,6 +85033,18 @@
   },
   {
     "network": "216.157.42.80/28",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "216.157.42.96/27",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "216.157.42.128/25",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -421386,6 +421584,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2600:70ff:c0a2::/48",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2600:70ff:c0a9::/48",
     "continent_code": "OC",
     "country_code": "AU",
@@ -425622,6 +425826,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2a02:26f7:eecc:8000::/49",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2a02:26f7:f6fd:8000::/49",
     "continent_code": "OC",
     "country_code": "AU",
@@ -427231,6 +427441,12 @@
   },
   {
     "network": "2a02:26f7:eec4::/50",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc::/50",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -428988,6 +429204,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2a02:26f7:eecc:6000::/51",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2a02:26f7:f140:6000::/51",
     "continent_code": "OC",
     "country_code": "AU",
@@ -429175,12 +429397,6 @@
   },
   {
     "network": "2a04:4e41:4ca1:2000::/51",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "2a09:bac1:820::/51",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -430831,6 +431047,12 @@
   },
   {
     "network": "2a02:26f7:ec50:e000::/52",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc:5000::/52",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -432763,6 +432985,12 @@
   },
   {
     "network": "2a02:26f7:ec50:f000::/53",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc:4800::/53",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -437016,6 +437244,18 @@
     "country_name": "Australia"
   },
   {
+    "network": "2a02:26f7:eecc:4200::/55",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc:4600::/55",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2a02:26f7:f140:4200::/55",
     "continent_code": "OC",
     "country_code": "AU",
@@ -439183,6 +439423,18 @@
   },
   {
     "network": "2a02:26f7:ec50:fd00::/56",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc:4100::/56",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc:4500::/56",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -441468,6 +441720,18 @@
     "country_name": "Australia"
   },
   {
+    "network": "2a02:26f7:eecc:4080::/57",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc:4480::/57",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2a02:26f7:f140:4080::/57",
     "continent_code": "OC",
     "country_code": "AU",
@@ -443694,6 +443958,18 @@
     "country_name": "Australia"
   },
   {
+    "network": "2a02:26f7:eecc:4040::/58",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc:4400::/58",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2a02:26f7:f140:4040::/58",
     "continent_code": "OC",
     "country_code": "AU",
@@ -445896,6 +446172,18 @@
     "country_name": "Australia"
   },
   {
+    "network": "2a02:26f7:eecc:4020::/59",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc:4460::/59",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2a02:26f7:f140:4020::/59",
     "continent_code": "OC",
     "country_code": "AU",
@@ -448087,6 +448375,18 @@
   },
   {
     "network": "2a02:26f7:eb82:c030::/60",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc:4010::/60",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc:4450::/60",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -450348,6 +450648,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2a02:26f7:eecc:4008::/61",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2a02:26f7:f140:4008::/61",
     "continent_code": "OC",
     "country_code": "AU",
@@ -452593,6 +452899,12 @@
   },
   {
     "network": "2a02:26f7:eb82:c024::/62",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc:4004::/62",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -455209,6 +455521,24 @@
   },
   {
     "network": "2a02:26f7:eb82:c022::/63",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc:4002::/63",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc:4444::/63",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc:444e::/63",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -458473,12 +458803,6 @@
   },
   {
     "network": "2402:4480:8000::/64",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "2402:4480:8002::/64",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -462330,6 +462654,24 @@
     "country_name": "Australia"
   },
   {
+    "network": "2a02:26f7:eecc:4001::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc:4441::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a02:26f7:eecc:4442::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2a02:26f7:f140:4001::/64",
     "continent_code": "OC",
     "country_code": "AU",
@@ -465048,6 +465390,276 @@
     "country_name": "Australia"
   },
   {
+    "network": "2a09:bac1:820::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:8::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:10::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:18::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:20::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:28::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:30::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:38::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:40::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:48::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:50::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:58::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:60::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:68::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:70::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:78::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:80::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:88::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:90::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:98::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:a0::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:a8::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:b0::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:b8::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:c0::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:c8::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:1a0::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:2c8::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:3f0::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:480::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:678::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:870::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:bc8::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:f80::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:fb0::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:1608::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:1730::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:18d0::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:1ac8::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:1c68::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:1d68::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:1e28::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:1e80::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:1e90::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2a09:bac1:820:1eb8::/64",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2a09:bac1:820:20a8::/64",
     "continent_code": "OC",
     "country_code": "AU",
@@ -467202,6 +467814,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002:0:8000::/65",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400:0:8000::/65",
     "continent_code": "OC",
     "country_code": "AU",
@@ -468061,6 +468679,12 @@
   },
   {
     "network": "2402:3f40:0:0:4000::/66",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002:0:4000::/66",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -468930,6 +469554,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002:0:2000::/67",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400:0:2000::/67",
     "continent_code": "OC",
     "country_code": "AU",
@@ -469789,6 +470419,12 @@
   },
   {
     "network": "2402:3f40:0:0:1000::/68",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002:0:1000::/68",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -470658,6 +471294,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002:0:800::/69",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400:0:800::/69",
     "continent_code": "OC",
     "country_code": "AU",
@@ -471517,6 +472159,12 @@
   },
   {
     "network": "2402:3f40:0:0:400::/70",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002:0:400::/70",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -472386,6 +473034,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002:0:200::/71",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400:0:200::/71",
     "continent_code": "OC",
     "country_code": "AU",
@@ -473245,6 +473899,12 @@
   },
   {
     "network": "2402:3f40:0:0:100::/72",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002:0:100::/72",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -474114,6 +474774,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002:0:80::/73",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400:0:80::/73",
     "continent_code": "OC",
     "country_code": "AU",
@@ -474973,6 +475639,12 @@
   },
   {
     "network": "2402:3f40:0:0:40::/74",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002:0:40::/74",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -475842,6 +476514,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002:0:20::/75",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400:0:20::/75",
     "continent_code": "OC",
     "country_code": "AU",
@@ -476701,6 +477379,12 @@
   },
   {
     "network": "2402:3f40:0:0:10::/76",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002:0:10::/76",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -477570,6 +478254,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002:0:8::/77",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400:0:8::/77",
     "continent_code": "OC",
     "country_code": "AU",
@@ -478429,6 +479119,12 @@
   },
   {
     "network": "2402:3f40:0:0:4::/78",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002:0:4::/78",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -479298,6 +479994,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002:0:2::/79",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400:0:2::/79",
     "continent_code": "OC",
     "country_code": "AU",
@@ -480157,6 +480859,12 @@
   },
   {
     "network": "2402:3f40:0:0:1::/80",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002:0:1::/80",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -481032,6 +481740,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::8000:0:0/81",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::8000:0:0/81",
     "continent_code": "OC",
     "country_code": "AU",
@@ -481897,6 +482611,12 @@
   },
   {
     "network": "2402:3f40::4000:0:0/82",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::4000:0:0/82",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -482772,6 +483492,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::2000:0:0/83",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::2000:0:0/83",
     "continent_code": "OC",
     "country_code": "AU",
@@ -483637,6 +484363,12 @@
   },
   {
     "network": "2402:3f40::1000:0:0/84",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::1000:0:0/84",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -484512,6 +485244,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::800:0:0/85",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::800:0:0/85",
     "continent_code": "OC",
     "country_code": "AU",
@@ -485377,6 +486115,12 @@
   },
   {
     "network": "2402:3f40::400:0:0/86",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::400:0:0/86",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -486252,6 +486996,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::200:0:0/87",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::200:0:0/87",
     "continent_code": "OC",
     "country_code": "AU",
@@ -487117,6 +487867,12 @@
   },
   {
     "network": "2402:3f40::100:0:0/88",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::100:0:0/88",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -487992,6 +488748,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::80:0:0/89",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::80:0:0/89",
     "continent_code": "OC",
     "country_code": "AU",
@@ -488857,6 +489619,12 @@
   },
   {
     "network": "2402:3f40::40:0:0/90",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::40:0:0/90",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -489732,6 +490500,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::20:0:0/91",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::20:0:0/91",
     "continent_code": "OC",
     "country_code": "AU",
@@ -490597,6 +491371,12 @@
   },
   {
     "network": "2402:3f40::10:0:0/92",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::10:0:0/92",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -491472,6 +492252,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::8:0:0/93",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::8:0:0/93",
     "continent_code": "OC",
     "country_code": "AU",
@@ -492342,6 +493128,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::4:0:0/94",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::4:0:0/94",
     "continent_code": "OC",
     "country_code": "AU",
@@ -493201,6 +493993,12 @@
   },
   {
     "network": "2402:3f40::2:0:0/95",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::2:0:0/95",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -494076,6 +494874,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::1:0:0/96",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2000:100::/96",
     "continent_code": "OC",
     "country_code": "AU",
@@ -494941,6 +495745,12 @@
   },
   {
     "network": "2402:3f40::8000:0/97",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::8000:0/97",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -495846,6 +496656,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::4000:0/98",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::4000:0/98",
     "continent_code": "OC",
     "country_code": "AU",
@@ -496741,6 +497557,12 @@
   },
   {
     "network": "2402:3f40::2000:0/99",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::2000:0/99",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -497646,6 +498468,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::1000:0/100",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::1000:0/100",
     "continent_code": "OC",
     "country_code": "AU",
@@ -498541,6 +499369,12 @@
   },
   {
     "network": "2402:3f40::800:0/101",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::800:0/101",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -499446,6 +500280,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::400:0/102",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::400:0/102",
     "continent_code": "OC",
     "country_code": "AU",
@@ -500341,6 +501181,12 @@
   },
   {
     "network": "2402:3f40::200:0/103",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::200:0/103",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -501246,6 +502092,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::100:0/104",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::100:0/104",
     "continent_code": "OC",
     "country_code": "AU",
@@ -502146,6 +502998,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::80:0/105",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::80:0/105",
     "continent_code": "OC",
     "country_code": "AU",
@@ -503041,6 +503899,12 @@
   },
   {
     "network": "2402:3f40::40:0/106",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::40:0/106",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -504846,6 +505710,18 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::10:0/108",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::30:0/108",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::10:0/108",
     "continent_code": "OC",
     "country_code": "AU",
@@ -505746,6 +506622,18 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::8:0/109",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::20:0/109",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::8:0/109",
     "continent_code": "OC",
     "country_code": "AU",
@@ -506605,6 +507493,18 @@
   },
   {
     "network": "2402:3f40::4:0/110",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::4:0/110",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::2c:0/110",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -507505,6 +508405,18 @@
   },
   {
     "network": "2402:3f40::2:0/111",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::/111",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::2a:0/111",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -508422,6 +509334,18 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::3:0/112",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::28:0/112",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2402:4480:8002:1::2:0/112",
     "continent_code": "OC",
     "country_code": "AU",
@@ -509316,6 +510240,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::2:8000/113",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::8000/113",
     "continent_code": "OC",
     "country_code": "AU",
@@ -510175,6 +511105,12 @@
   },
   {
     "network": "2402:3f40::4000/114",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::2:4000/114",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -511044,6 +511980,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::2:2000/115",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::2000/115",
     "continent_code": "OC",
     "country_code": "AU",
@@ -511903,6 +512845,12 @@
   },
   {
     "network": "2402:3f40::1000/116",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::2:1000/116",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -512772,6 +513720,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::2:800/117",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::800/117",
     "continent_code": "OC",
     "country_code": "AU",
@@ -513625,6 +514579,12 @@
   },
   {
     "network": "2402:3f40::400/118",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::2:400/118",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -514489,6 +515449,12 @@
   },
   {
     "network": "2402:3f40::200/119",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::2:200/119",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -515370,6 +516336,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::2:100/120",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::100/120",
     "continent_code": "OC",
     "country_code": "AU",
@@ -516246,6 +517218,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::2:80/121",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::80/121",
     "continent_code": "OC",
     "country_code": "AU",
@@ -517111,6 +518089,12 @@
   },
   {
     "network": "2402:3f40::40/122",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::2:40/122",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -517986,6 +518970,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::2:0/123",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2405:2002:400::20/123",
     "continent_code": "OC",
     "country_code": "AU",
@@ -518851,6 +519841,18 @@
   },
   {
     "network": "2402:3f40::10/124",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002::2:30/124",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002:2::10/124",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -519726,7 +520728,25 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::2:28/125",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2402:4480:8002:1::3:0/125",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002:2::8/125",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002:2::20/125",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -520632,6 +521652,12 @@
     "country_name": "Australia"
   },
   {
+    "network": "2402:4480:8002::2:20/126",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
     "network": "2402:4480:8002:1::3:8/126",
     "continent_code": "OC",
     "country_code": "AU",
@@ -520639,18 +521665,6 @@
   },
   {
     "network": "2402:4480:8002:2::4/126",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "2402:4480:8002:2::14/126",
-    "continent_code": "OC",
-    "country_code": "AU",
-    "country_name": "Australia"
-  },
-  {
-    "network": "2402:4480:8002:2::18/126",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
@@ -521568,7 +522582,13 @@
     "country_name": "Australia"
   },
   {
-    "network": "2402:4480:8002:2::1c/127",
+    "network": "2402:4480:8002::2:26/127",
+    "continent_code": "OC",
+    "country_code": "AU",
+    "country_name": "Australia"
+  },
+  {
+    "network": "2402:4480:8002:2::/127",
     "continent_code": "OC",
     "country_code": "AU",
     "country_name": "Australia"
