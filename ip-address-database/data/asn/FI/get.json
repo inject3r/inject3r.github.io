@@ -272,6 +272,14 @@
     "domain": "web1.fi"
   },
   {
+    "network": "2a03:5840:3a2::/48",
+    "asn": "207003",
+    "country_code": "FI",
+    "name": "WEB1-AS",
+    "org": "Web1 Oy",
+    "domain": "web1.fi"
+  },
+  {
     "network": "2a0b:a700::/29",
     "asn": "207003",
     "country_code": "FI",
@@ -1673,6 +1681,14 @@
   },
   {
     "network": "185.145.172.0/22",
+    "asn": "41369",
+    "country_code": "FI",
+    "name": "DATACENTER-AS",
+    "org": "Advania Finland Oy",
+    "domain": "datacenter.fi"
+  },
+  {
+    "network": "193.143.116.0/23",
     "asn": "41369",
     "country_code": "FI",
     "name": "DATACENTER-AS",
@@ -5488,55 +5504,7 @@
     "domain": "telia.fi"
   },
   {
-    "network": "193.143.101.0/24",
-    "asn": "1759",
-    "country_code": "FI",
-    "name": "TSF-IP-Core",
-    "org": "Telia Finland Oyj",
-    "domain": "telia.fi"
-  },
-  {
-    "network": "193.143.102.0/23",
-    "asn": "1759",
-    "country_code": "FI",
-    "name": "TSF-IP-Core",
-    "org": "Telia Finland Oyj",
-    "domain": "telia.fi"
-  },
-  {
-    "network": "193.143.104.0/21",
-    "asn": "1759",
-    "country_code": "FI",
-    "name": "TSF-IP-Core",
-    "org": "Telia Finland Oyj",
-    "domain": "telia.fi"
-  },
-  {
-    "network": "193.143.112.0/23",
-    "asn": "1759",
-    "country_code": "FI",
-    "name": "TSF-IP-Core",
-    "org": "Telia Finland Oyj",
-    "domain": "telia.fi"
-  },
-  {
-    "network": "193.143.114.0/24",
-    "asn": "1759",
-    "country_code": "FI",
-    "name": "TSF-IP-Core",
-    "org": "Telia Finland Oyj",
-    "domain": "telia.fi"
-  },
-  {
     "network": "193.143.115.0/24",
-    "asn": "1759",
-    "country_code": "FI",
-    "name": "TSF-IP-Core",
-    "org": "Telia Finland Oyj",
-    "domain": "telia.fi"
-  },
-  {
-    "network": "193.143.116.0/23",
     "asn": "1759",
     "country_code": "FI",
     "name": "TSF-IP-Core",

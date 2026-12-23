@@ -1720,14 +1720,6 @@
     "domain": "moldtelecom.md"
   },
   {
-    "network": "92.114.179.0/24",
-    "asn": "8926",
-    "country_code": "MD",
-    "name": "MOLDTELECOM-AS",
-    "org": "Moldtelecom SA",
-    "domain": "moldtelecom.md"
-  },
-  {
     "network": "92.115.0.0/16",
     "asn": "8926",
     "country_code": "MD",
@@ -1873,6 +1865,14 @@
   },
   {
     "network": "93.117.160.0/21",
+    "asn": "8926",
+    "country_code": "MD",
+    "name": "MOLDTELECOM-AS",
+    "org": "Moldtelecom SA",
+    "domain": "moldtelecom.md"
+  },
+  {
+    "network": "93.117.168.0/22",
     "asn": "8926",
     "country_code": "MD",
     "name": "MOLDTELECOM-AS",
@@ -5168,6 +5168,14 @@
     "domain": "clickcom.md"
   },
   {
+    "network": "45.67.118.0/24",
+    "asn": "62013",
+    "country_code": "MD",
+    "name": "CLICK-COM-AS",
+    "org": "Societatea Comerciala Click-COM SRL",
+    "domain": "clickcom.md"
+  },
+  {
     "network": "45.67.119.0/24",
     "asn": "62013",
     "country_code": "MD",
@@ -5633,6 +5641,14 @@
   },
   {
     "network": "46.55.24.0/24",
+    "asn": "41221",
+    "country_code": "MD",
+    "name": "MD-AS",
+    "org": "Moldtelecom SA",
+    "domain": "moldtelecom.md"
+  },
+  {
+    "network": "92.114.179.0/24",
     "asn": "41221",
     "country_code": "MD",
     "name": "MD-AS",
@@ -6904,14 +6920,6 @@
     "domain": ""
   },
   {
-    "network": "89.38.67.0/24",
-    "asn": "213705",
-    "country_code": "MD",
-    "name": "DIGITAL-NETWORK-SRL",
-    "org": "DIGITAL NETWORK S.R.L.",
-    "domain": ""
-  },
-  {
     "network": "89.38.76.0/24",
     "asn": "213705",
     "country_code": "MD",
@@ -7073,14 +7081,6 @@
   },
   {
     "network": "93.113.82.0/24",
-    "asn": "213705",
-    "country_code": "MD",
-    "name": "DIGITAL-NETWORK-SRL",
-    "org": "DIGITAL NETWORK S.R.L.",
-    "domain": ""
-  },
-  {
-    "network": "93.113.83.0/24",
     "asn": "213705",
     "country_code": "MD",
     "name": "DIGITAL-NETWORK-SRL",
@@ -7465,14 +7465,6 @@
   },
   {
     "network": "206.15.53.0/24",
-    "asn": "213705",
-    "country_code": "MD",
-    "name": "DIGITAL-NETWORK-SRL",
-    "org": "DIGITAL NETWORK S.R.L.",
-    "domain": ""
-  },
-  {
-    "network": "211.149.36.0/22",
     "asn": "213705",
     "country_code": "MD",
     "name": "DIGITAL-NETWORK-SRL",
@@ -10625,6 +10617,22 @@
   },
   {
     "network": "2a10:fa81:3310::/44",
+    "asn": "217870",
+    "country_code": "MD",
+    "name": "BGPNest",
+    "org": "Catalin Rusu",
+    "domain": ""
+  },
+  {
+    "network": "2a10:fa81:3320::/44",
+    "asn": "217870",
+    "country_code": "MD",
+    "name": "BGPNest",
+    "org": "Catalin Rusu",
+    "domain": ""
+  },
+  {
+    "network": "2a10:fa81:3330::/44",
     "asn": "217870",
     "country_code": "MD",
     "name": "BGPNest",

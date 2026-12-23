@@ -8824,14 +8824,6 @@
     "domain": "xserver.cloud"
   },
   {
-    "network": "153.80.171.0/24",
-    "asn": "202656",
-    "country_code": "UA",
-    "name": "XServerCloud",
-    "org": "XServer OU",
-    "domain": "xserver.cloud"
-  },
-  {
     "network": "154.200.227.0/24",
     "asn": "202656",
     "country_code": "UA",
@@ -15785,14 +15777,6 @@
   },
   {
     "network": "5.180.128.0/22",
-    "asn": "43633",
-    "country_code": "UA",
-    "name": "UA-GIGABIT",
-    "org": "Gigabit-Online LLC",
-    "domain": "gigabit.ua"
-  },
-  {
-    "network": "5.180.128.0/23",
     "asn": "43633",
     "country_code": "UA",
     "name": "UA-GIGABIT",
@@ -22944,6 +22928,14 @@
     "domain": "syndicate.net.ua"
   },
   {
+    "network": "31.129.228.0/24",
+    "asn": "50130",
+    "country_code": "UA",
+    "name": "SYNDICATE-AS",
+    "org": "FOP Samoilenko Igor Olegovich",
+    "domain": "syndicate.net.ua"
+  },
+  {
     "network": "31.129.230.0/24",
     "asn": "50130",
     "country_code": "UA",
@@ -22968,6 +22960,14 @@
     "domain": "syndicate.net.ua"
   },
   {
+    "network": "31.129.249.0/24",
+    "asn": "50130",
+    "country_code": "UA",
+    "name": "SYNDICATE-AS",
+    "org": "FOP Samoilenko Igor Olegovich",
+    "domain": "syndicate.net.ua"
+  },
+  {
     "network": "31.129.250.0/24",
     "asn": "50130",
     "country_code": "UA",
@@ -22977,6 +22977,22 @@
   },
   {
     "network": "31.129.252.0/22",
+    "asn": "50130",
+    "country_code": "UA",
+    "name": "SYNDICATE-AS",
+    "org": "FOP Samoilenko Igor Olegovich",
+    "domain": "syndicate.net.ua"
+  },
+  {
+    "network": "31.129.252.0/24",
+    "asn": "50130",
+    "country_code": "UA",
+    "name": "SYNDICATE-AS",
+    "org": "FOP Samoilenko Igor Olegovich",
+    "domain": "syndicate.net.ua"
+  },
+  {
+    "network": "31.129.255.0/24",
     "asn": "50130",
     "country_code": "UA",
     "name": "SYNDICATE-AS",
@@ -25134,6 +25150,334 @@
     "name": "ADVAIXUA-AS",
     "org": "ADVAIX TELECOM LLC",
     "domain": "advaix.net"
+  },
+  {
+    "network": "31.193.80.0/21",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "31.193.88.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "31.193.89.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "31.193.92.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "31.193.93.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "31.193.94.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "31.193.95.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "91.195.184.0/23",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "91.204.60.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "91.204.61.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "91.204.62.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "91.204.63.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "93.175.208.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "93.175.209.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "93.175.210.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "93.175.211.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "93.175.212.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "93.175.213.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "93.175.214.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "93.175.215.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "93.175.216.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "93.175.217.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "93.175.218.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "93.175.219.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "93.175.220.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "93.175.221.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "93.175.222.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "93.175.223.0/24",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "178.210.192.0/19",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "185.5.104.0/22",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "195.211.148.0/22",
+    "asn": "47359",
+    "country_code": "UA",
+    "name": "CITYNET-ZP-AS",
+    "org": "\"Tvoi Net\" Ltd.",
+    "domain": "cn.zp.ua"
+  },
+  {
+    "network": "31.193.91.0/24",
+    "asn": "44695",
+    "country_code": "UA",
+    "name": "ZP-16X-AS",
+    "org": "FOP Markovskiy Denis Vadimovich",
+    "domain": "16x.zp.ua"
+  },
+  {
+    "network": "46.175.248.0/24",
+    "asn": "44695",
+    "country_code": "UA",
+    "name": "ZP-16X-AS",
+    "org": "FOP Markovskiy Denis Vadimovich",
+    "domain": "16x.zp.ua"
+  },
+  {
+    "network": "46.175.249.0/24",
+    "asn": "44695",
+    "country_code": "UA",
+    "name": "ZP-16X-AS",
+    "org": "FOP Markovskiy Denis Vadimovich",
+    "domain": "16x.zp.ua"
+  },
+  {
+    "network": "46.175.250.0/24",
+    "asn": "44695",
+    "country_code": "UA",
+    "name": "ZP-16X-AS",
+    "org": "FOP Markovskiy Denis Vadimovich",
+    "domain": "16x.zp.ua"
+  },
+  {
+    "network": "46.175.251.0/24",
+    "asn": "44695",
+    "country_code": "UA",
+    "name": "ZP-16X-AS",
+    "org": "FOP Markovskiy Denis Vadimovich",
+    "domain": "16x.zp.ua"
+  },
+  {
+    "network": "91.236.184.0/24",
+    "asn": "44695",
+    "country_code": "UA",
+    "name": "ZP-16X-AS",
+    "org": "FOP Markovskiy Denis Vadimovich",
+    "domain": "16x.zp.ua"
+  },
+  {
+    "network": "91.236.185.0/24",
+    "asn": "44695",
+    "country_code": "UA",
+    "name": "ZP-16X-AS",
+    "org": "FOP Markovskiy Denis Vadimovich",
+    "domain": "16x.zp.ua"
+  },
+  {
+    "network": "194.28.180.0/22",
+    "asn": "44695",
+    "country_code": "UA",
+    "name": "ZP-16X-AS",
+    "org": "FOP Markovskiy Denis Vadimovich",
+    "domain": "16x.zp.ua"
+  },
+  {
+    "network": "194.28.180.0/23",
+    "asn": "44695",
+    "country_code": "UA",
+    "name": "ZP-16X-AS",
+    "org": "FOP Markovskiy Denis Vadimovich",
+    "domain": "16x.zp.ua"
+  },
+  {
+    "network": "194.28.182.0/23",
+    "asn": "44695",
+    "country_code": "UA",
+    "name": "ZP-16X-AS",
+    "org": "FOP Markovskiy Denis Vadimovich",
+    "domain": "16x.zp.ua"
   },
   {
     "network": "31.193.184.0/24",
@@ -46120,6 +46464,22 @@
     "domain": "breezein.net"
   },
   {
+    "network": "153.70.192.0/20",
+    "asn": "34661",
+    "country_code": "UA",
+    "name": "BREEZE-NETWORK",
+    "org": "TOV TRK \"Briz\"",
+    "domain": "breezein.net"
+  },
+  {
+    "network": "153.70.208.0/21",
+    "asn": "34661",
+    "country_code": "UA",
+    "name": "BREEZE-NETWORK",
+    "org": "TOV TRK \"Briz\"",
+    "domain": "breezein.net"
+  },
+  {
     "network": "178.159.108.0/22",
     "asn": "34661",
     "country_code": "UA",
@@ -52672,6 +53032,14 @@
     "domain": "cn.zp.ua"
   },
   {
+    "network": "46.175.252.0/23",
+    "asn": "56386",
+    "country_code": "UA",
+    "name": "StarInet",
+    "org": "LLC \"GREEN-NET\"",
+    "domain": "cn.zp.ua"
+  },
+  {
     "network": "46.175.247.0/24",
     "asn": "49327",
     "country_code": "UA",
@@ -53648,14 +54016,6 @@
     "domain": "vegatele.com"
   },
   {
-    "network": "46.219.127.0/24",
-    "asn": "31148",
-    "country_code": "UA",
-    "name": "FREENET_LLC",
-    "org": "PRIVATE JOINT-STOCK COMPANY \"FARLEP-INVEST\"",
-    "domain": "vegatele.com"
-  },
-  {
     "network": "46.219.130.0/24",
     "asn": "31148",
     "country_code": "UA",
@@ -54417,6 +54777,14 @@
   },
   {
     "network": "109.251.120.0/24",
+    "asn": "31148",
+    "country_code": "UA",
+    "name": "FREENET_LLC",
+    "org": "PRIVATE JOINT-STOCK COMPANY \"FARLEP-INVEST\"",
+    "domain": "vegatele.com"
+  },
+  {
+    "network": "109.251.127.0/24",
     "asn": "31148",
     "country_code": "UA",
     "name": "FREENET_LLC",
@@ -57880,23 +58248,7 @@
     "domain": "people.net.ua"
   },
   {
-    "network": "77.109.12.0/22",
-    "asn": "42396",
-    "country_code": "UA",
-    "name": "PPLNETUA-AS",
-    "org": "PJSC Telesystems of Ukraine",
-    "domain": "people.net.ua"
-  },
-  {
     "network": "77.109.16.0/23",
-    "asn": "42396",
-    "country_code": "UA",
-    "name": "PPLNETUA-AS",
-    "org": "PJSC Telesystems of Ukraine",
-    "domain": "people.net.ua"
-  },
-  {
-    "network": "77.109.18.0/24",
     "asn": "42396",
     "country_code": "UA",
     "name": "PPLNETUA-AS",
@@ -58032,14 +58384,6 @@
     "domain": "people.net.ua"
   },
   {
-    "network": "77.109.40.0/21",
-    "asn": "42396",
-    "country_code": "UA",
-    "name": "PPLNETUA-AS",
-    "org": "PJSC Telesystems of Ukraine",
-    "domain": "people.net.ua"
-  },
-  {
     "network": "77.109.48.0/20",
     "asn": "42396",
     "country_code": "UA",
@@ -58089,14 +58433,6 @@
   },
   {
     "network": "94.248.0.0/20",
-    "asn": "42396",
-    "country_code": "UA",
-    "name": "PPLNETUA-AS",
-    "org": "PJSC Telesystems of Ukraine",
-    "domain": "people.net.ua"
-  },
-  {
-    "network": "94.248.0.0/21",
     "asn": "42396",
     "country_code": "UA",
     "name": "PPLNETUA-AS",
@@ -59905,6 +60241,14 @@
   },
   {
     "network": "80.90.224.0/24",
+    "asn": "43103",
+    "country_code": "UA",
+    "name": "ONETELECOM-AS",
+    "org": "ONE TELECOM ltd",
+    "domain": "onetelecom.od.ua"
+  },
+  {
+    "network": "80.90.227.0/24",
     "asn": "43103",
     "country_code": "UA",
     "name": "ONETELECOM-AS",
@@ -73544,14 +73888,6 @@
     "domain": "dianet.online"
   },
   {
-    "network": "146.158.58.0/23",
-    "asn": "60754",
-    "country_code": "UA",
-    "name": "DIANET-NET",
-    "org": "Dianet Ltd.",
-    "domain": "dianet.online"
-  },
-  {
     "network": "146.158.58.0/24",
     "asn": "60754",
     "country_code": "UA",
@@ -74606,6 +74942,14 @@
     "name": "OREE-AS",
     "org": "JSC \"OPERATOR RYNKU\"",
     "domain": "oree.com.ua"
+  },
+  {
+    "network": "94.45.150.0/24",
+    "asn": "201104",
+    "country_code": "UA",
+    "name": "CQGI",
+    "org": "CQGI Ukraine LLC",
+    "domain": "cqg.com"
   },
   {
     "network": "94.45.151.0/24",
@@ -75694,6 +76038,22 @@
     "name": "ASHOTLAN",
     "org": "LLC HOTLAN",
     "domain": "hotlan.net.ua"
+  },
+  {
+    "network": "104.164.76.0/24",
+    "asn": "56610",
+    "country_code": "UA",
+    "name": "GLOBAL-UA-AS",
+    "org": "TOV \"Global-NET\"",
+    "domain": "globalnet.zp.ua"
+  },
+  {
+    "network": "192.162.140.0/22",
+    "asn": "56610",
+    "country_code": "UA",
+    "name": "GLOBAL-UA-AS",
+    "org": "TOV \"Global-NET\"",
+    "domain": "globalnet.zp.ua"
   },
   {
     "network": "109.65.1.0/24",
@@ -83104,6 +83464,14 @@
     "domain": "sinsoft.net.ua"
   },
   {
+    "network": "193.138.93.0/24",
+    "asn": "28830",
+    "country_code": "UA",
+    "name": "BTSAU-ISP-AS",
+    "org": "Bilotcerkivskiy National Agrarian University",
+    "domain": "btsau.net.ua"
+  },
+  {
     "network": "193.138.244.0/24",
     "asn": "200337",
     "country_code": "UA",
@@ -85328,22 +85696,6 @@
     "domain": "ndu.gov.ua"
   },
   {
-    "network": "195.8.200.0/24",
-    "asn": "8647",
-    "country_code": "UA",
-    "name": "VTEL",
-    "org": "VIRTUAL TELECOM LLC",
-    "domain": "vtel.net.ua"
-  },
-  {
-    "network": "213.109.154.0/24",
-    "asn": "8647",
-    "country_code": "UA",
-    "name": "VTEL",
-    "org": "VIRTUAL TELECOM LLC",
-    "domain": "vtel.net.ua"
-  },
-  {
     "network": "195.16.76.0/22",
     "asn": "35067",
     "country_code": "UA",
@@ -85622,6 +85974,14 @@
     "name": "USB-AS",
     "org": "JSC \"UKRSIBBANK\"",
     "domain": "ukrsibbank.com"
+  },
+  {
+    "network": "195.60.224.0/24",
+    "asn": "39528",
+    "country_code": "UA",
+    "name": "SANCITY",
+    "org": "Video Internet Technologies LTD.",
+    "domain": "as6723.net"
   },
   {
     "network": "195.62.24.0/24",
@@ -86062,14 +86422,6 @@
     "name": "FCSH",
     "org": "PJSC \"Football Club \"Shakhtar\" (Donetsk)\"",
     "domain": "shakhtar.com"
-  },
-  {
-    "network": "195.95.159.0/24",
-    "asn": "48759",
-    "country_code": "UA",
-    "name": "POLYPROM-GROUP-AS",
-    "org": "OOO NPP POLYPROM",
-    "domain": "polyprom.com"
   },
   {
     "network": "195.95.222.0/23",
@@ -87544,14 +87896,6 @@
     "domain": "ipmac.com.ua"
   },
   {
-    "network": "212.86.224.0/24",
-    "asn": "204370",
-    "country_code": "UA",
-    "name": "EVRAZ-AS",
-    "org": "PRIVAT JOINT-STOK COMPANY \"EVRAZ - DNEPR METALLURGICAL PLANT\"",
-    "domain": "vegatele.com"
-  },
-  {
     "network": "212.110.133.0/24",
     "asn": "212730",
     "country_code": "UA",
@@ -88584,6 +88928,14 @@
     "domain": "as215887.net"
   },
   {
+    "network": "2a06:de06:e66a::/48",
+    "asn": "215887",
+    "country_code": "UA",
+    "name": "BARAGOON",
+    "org": "Serhiy Bobrov",
+    "domain": "as215887.net"
+  },
+  {
     "network": "2a06:de06:e66b::/48",
     "asn": "215887",
     "country_code": "UA",
@@ -89030,13 +89382,5 @@
     "name": "Lynqia",
     "org": "Daniil Koval",
     "domain": "lynqia.dev"
-  },
-  {
-    "network": "2a14:7581:9f30::/44",
-    "asn": "216386",
-    "country_code": "UA",
-    "name": "CARIBIAN-AS",
-    "org": "Aleksandr Kuznetsov",
-    "domain": "firefox.com"
   }
 ]
