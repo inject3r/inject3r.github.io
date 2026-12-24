@@ -4832,6 +4832,14 @@
     "domain": "ttnetdc.com"
   },
   {
+    "network": "2a00:4260::/32",
+    "asn": "199366",
+    "country_code": "TR",
+    "name": "TTNETDC",
+    "org": "Yesilbir Bilisim Teknolojileri Bilgisayar Yayincilik Sanayi ve Ticaret Ltd. Sti.",
+    "domain": "ttnetdc.com"
+  },
+  {
     "network": "2.56.63.0/24",
     "asn": "213637",
     "country_code": "TR",
@@ -18464,7 +18472,15 @@
     "domain": "turkcell.com.tr"
   },
   {
-    "network": "92.44.42.0/23",
+    "network": "92.44.42.0/24",
+    "asn": "34984",
+    "country_code": "TR",
+    "name": "TELLCOM-AS",
+    "org": "Superonline Iletisim Hizmetleri A.S.",
+    "domain": "turkcell.com.tr"
+  },
+  {
+    "network": "92.44.43.0/24",
     "asn": "34984",
     "country_code": "TR",
     "name": "TELLCOM-AS",
@@ -19857,14 +19873,6 @@
   },
   {
     "network": "131.222.251.0/24",
-    "asn": "34984",
-    "country_code": "TR",
-    "name": "TELLCOM-AS",
-    "org": "Superonline Iletisim Hizmetleri A.S.",
-    "domain": "turkcell.com.tr"
-  },
-  {
-    "network": "131.222.252.0/24",
     "asn": "34984",
     "country_code": "TR",
     "name": "TELLCOM-AS",
@@ -40296,14 +40304,6 @@
     "domain": "vodafone.com"
   },
   {
-    "network": "46.106.4.0/22",
-    "asn": "15897",
-    "country_code": "TR",
-    "name": "VodafoneTurkey",
-    "org": "Vodafone Telekomunikasyon A.S.",
-    "domain": "vodafone.com"
-  },
-  {
     "network": "46.106.8.0/22",
     "asn": "15897",
     "country_code": "TR",
@@ -40441,22 +40441,6 @@
   },
   {
     "network": "46.106.84.0/22",
-    "asn": "15897",
-    "country_code": "TR",
-    "name": "VodafoneTurkey",
-    "org": "Vodafone Telekomunikasyon A.S.",
-    "domain": "vodafone.com"
-  },
-  {
-    "network": "46.106.88.0/22",
-    "asn": "15897",
-    "country_code": "TR",
-    "name": "VodafoneTurkey",
-    "org": "Vodafone Telekomunikasyon A.S.",
-    "domain": "vodafone.com"
-  },
-  {
-    "network": "46.106.92.0/22",
     "asn": "15897",
     "country_code": "TR",
     "name": "VodafoneTurkey",
@@ -41392,14 +41376,6 @@
     "domain": "vodafone.com"
   },
   {
-    "network": "46.155.92.0/22",
-    "asn": "15897",
-    "country_code": "TR",
-    "name": "VodafoneTurkey",
-    "org": "Vodafone Telekomunikasyon A.S.",
-    "domain": "vodafone.com"
-  },
-  {
     "network": "46.155.100.0/22",
     "asn": "15897",
     "country_code": "TR",
@@ -41489,14 +41465,6 @@
   },
   {
     "network": "46.155.240.0/22",
-    "asn": "15897",
-    "country_code": "TR",
-    "name": "VodafoneTurkey",
-    "org": "Vodafone Telekomunikasyon A.S.",
-    "domain": "vodafone.com"
-  },
-  {
-    "network": "46.155.244.0/22",
     "asn": "15897",
     "country_code": "TR",
     "name": "VodafoneTurkey",
@@ -41816,14 +41784,6 @@
     "domain": "vodafone.com"
   },
   {
-    "network": "46.221.228.0/22",
-    "asn": "15897",
-    "country_code": "TR",
-    "name": "VodafoneTurkey",
-    "org": "Vodafone Telekomunikasyon A.S.",
-    "domain": "vodafone.com"
-  },
-  {
     "network": "46.221.232.0/22",
     "asn": "15897",
     "country_code": "TR",
@@ -41833,14 +41793,6 @@
   },
   {
     "network": "46.221.236.0/22",
-    "asn": "15897",
-    "country_code": "TR",
-    "name": "VodafoneTurkey",
-    "org": "Vodafone Telekomunikasyon A.S.",
-    "domain": "vodafone.com"
-  },
-  {
-    "network": "46.221.240.0/22",
     "asn": "15897",
     "country_code": "TR",
     "name": "VodafoneTurkey",
@@ -42088,22 +42040,6 @@
     "domain": "vodafone.com"
   },
   {
-    "network": "149.140.96.0/22",
-    "asn": "15897",
-    "country_code": "TR",
-    "name": "VodafoneTurkey",
-    "org": "Vodafone Telekomunikasyon A.S.",
-    "domain": "vodafone.com"
-  },
-  {
-    "network": "149.140.100.0/22",
-    "asn": "15897",
-    "country_code": "TR",
-    "name": "VodafoneTurkey",
-    "org": "Vodafone Telekomunikasyon A.S.",
-    "domain": "vodafone.com"
-  },
-  {
     "network": "149.140.104.0/22",
     "asn": "15897",
     "country_code": "TR",
@@ -42121,14 +42057,6 @@
   },
   {
     "network": "149.140.112.0/22",
-    "asn": "15897",
-    "country_code": "TR",
-    "name": "VodafoneTurkey",
-    "org": "Vodafone Telekomunikasyon A.S.",
-    "domain": "vodafone.com"
-  },
-  {
-    "network": "149.140.116.0/22",
     "asn": "15897",
     "country_code": "TR",
     "name": "VodafoneTurkey",
@@ -43496,22 +43424,6 @@
     "domain": "vodafone.com"
   },
   {
-    "network": "176.216.48.0/22",
-    "asn": "15897",
-    "country_code": "TR",
-    "name": "VodafoneTurkey",
-    "org": "Vodafone Telekomunikasyon A.S.",
-    "domain": "vodafone.com"
-  },
-  {
-    "network": "176.216.52.0/22",
-    "asn": "15897",
-    "country_code": "TR",
-    "name": "VodafoneTurkey",
-    "org": "Vodafone Telekomunikasyon A.S.",
-    "domain": "vodafone.com"
-  },
-  {
     "network": "176.216.56.0/22",
     "asn": "15897",
     "country_code": "TR",
@@ -43545,22 +43457,6 @@
   },
   {
     "network": "176.216.72.0/22",
-    "asn": "15897",
-    "country_code": "TR",
-    "name": "VodafoneTurkey",
-    "org": "Vodafone Telekomunikasyon A.S.",
-    "domain": "vodafone.com"
-  },
-  {
-    "network": "176.216.76.0/22",
-    "asn": "15897",
-    "country_code": "TR",
-    "name": "VodafoneTurkey",
-    "org": "Vodafone Telekomunikasyon A.S.",
-    "domain": "vodafone.com"
-  },
-  {
-    "network": "176.216.80.0/22",
     "asn": "15897",
     "country_code": "TR",
     "name": "VodafoneTurkey",
@@ -43888,14 +43784,6 @@
     "domain": "vodafone.com"
   },
   {
-    "network": "176.219.0.0/22",
-    "asn": "15897",
-    "country_code": "TR",
-    "name": "VodafoneTurkey",
-    "org": "Vodafone Telekomunikasyon A.S.",
-    "domain": "vodafone.com"
-  },
-  {
     "network": "176.219.4.0/22",
     "asn": "15897",
     "country_code": "TR",
@@ -43905,14 +43793,6 @@
   },
   {
     "network": "176.219.8.0/22",
-    "asn": "15897",
-    "country_code": "TR",
-    "name": "VodafoneTurkey",
-    "org": "Vodafone Telekomunikasyon A.S.",
-    "domain": "vodafone.com"
-  },
-  {
-    "network": "176.219.12.0/22",
     "asn": "15897",
     "country_code": "TR",
     "name": "VodafoneTurkey",
@@ -56448,22 +56328,6 @@
     "domain": "pixoof.com"
   },
   {
-    "network": "87.192.85.0/24",
-    "asn": "51722",
-    "country_code": "TR",
-    "name": "AS-PIXOOF",
-    "org": "PIXOOF TEKNOLOJI ANONIM SIRKETI",
-    "domain": "pixoof.com"
-  },
-  {
-    "network": "135.126.73.0/24",
-    "asn": "51722",
-    "country_code": "TR",
-    "name": "AS-PIXOOF",
-    "org": "PIXOOF TEKNOLOJI ANONIM SIRKETI",
-    "domain": "pixoof.com"
-  },
-  {
     "network": "153.52.129.0/24",
     "asn": "51722",
     "country_code": "TR",
@@ -56496,22 +56360,6 @@
     "domain": "pixoof.com"
   },
   {
-    "network": "191.222.248.0/24",
-    "asn": "51722",
-    "country_code": "TR",
-    "name": "AS-PIXOOF",
-    "org": "PIXOOF TEKNOLOJI ANONIM SIRKETI",
-    "domain": "pixoof.com"
-  },
-  {
-    "network": "191.222.254.0/24",
-    "asn": "51722",
-    "country_code": "TR",
-    "name": "AS-PIXOOF",
-    "org": "PIXOOF TEKNOLOJI ANONIM SIRKETI",
-    "domain": "pixoof.com"
-  },
-  {
     "network": "193.46.56.0/24",
     "asn": "51722",
     "country_code": "TR",
@@ -56521,46 +56369,6 @@
   },
   {
     "network": "194.55.136.0/24",
-    "asn": "51722",
-    "country_code": "TR",
-    "name": "AS-PIXOOF",
-    "org": "PIXOOF TEKNOLOJI ANONIM SIRKETI",
-    "domain": "pixoof.com"
-  },
-  {
-    "network": "200.181.91.0/24",
-    "asn": "51722",
-    "country_code": "TR",
-    "name": "AS-PIXOOF",
-    "org": "PIXOOF TEKNOLOJI ANONIM SIRKETI",
-    "domain": "pixoof.com"
-  },
-  {
-    "network": "201.11.235.0/24",
-    "asn": "51722",
-    "country_code": "TR",
-    "name": "AS-PIXOOF",
-    "org": "PIXOOF TEKNOLOJI ANONIM SIRKETI",
-    "domain": "pixoof.com"
-  },
-  {
-    "network": "201.24.192.0/24",
-    "asn": "51722",
-    "country_code": "TR",
-    "name": "AS-PIXOOF",
-    "org": "PIXOOF TEKNOLOJI ANONIM SIRKETI",
-    "domain": "pixoof.com"
-  },
-  {
-    "network": "201.24.199.0/24",
-    "asn": "51722",
-    "country_code": "TR",
-    "name": "AS-PIXOOF",
-    "org": "PIXOOF TEKNOLOJI ANONIM SIRKETI",
-    "domain": "pixoof.com"
-  },
-  {
-    "network": "222.167.217.0/24",
     "asn": "51722",
     "country_code": "TR",
     "name": "AS-PIXOOF",
@@ -77360,6 +77168,14 @@
     "domain": "netmax.com.tr"
   },
   {
+    "network": "185.225.198.0/24",
+    "asn": "209275",
+    "country_code": "TR",
+    "name": "NetMax",
+    "org": "NETMAX TELEKOMUNIKASYON ILETISIM HIZMETLERI TICARET LIMITED SIRKETI",
+    "domain": "netmax.com.tr"
+  },
+  {
     "network": "193.162.135.0/24",
     "asn": "209275",
     "country_code": "TR",
@@ -96928,14 +96744,6 @@
     "domain": "nethouse.net"
   },
   {
-    "network": "46.252.100.0/24",
-    "asn": "44558",
-    "country_code": "TR",
-    "name": "NETONLINE",
-    "org": "Netonline Bilisim Sirketi LTD",
-    "domain": "nethouse.net"
-  },
-  {
     "network": "46.252.101.0/24",
     "asn": "44558",
     "country_code": "TR",
@@ -96945,30 +96753,6 @@
   },
   {
     "network": "46.252.102.0/24",
-    "asn": "44558",
-    "country_code": "TR",
-    "name": "NETONLINE",
-    "org": "Netonline Bilisim Sirketi LTD",
-    "domain": "nethouse.net"
-  },
-  {
-    "network": "46.252.103.0/24",
-    "asn": "44558",
-    "country_code": "TR",
-    "name": "NETONLINE",
-    "org": "Netonline Bilisim Sirketi LTD",
-    "domain": "nethouse.net"
-  },
-  {
-    "network": "46.252.104.0/24",
-    "asn": "44558",
-    "country_code": "TR",
-    "name": "NETONLINE",
-    "org": "Netonline Bilisim Sirketi LTD",
-    "domain": "nethouse.net"
-  },
-  {
-    "network": "46.252.105.0/24",
     "asn": "44558",
     "country_code": "TR",
     "name": "NETONLINE",
@@ -97001,14 +96785,6 @@
   },
   {
     "network": "46.252.109.0/24",
-    "asn": "44558",
-    "country_code": "TR",
-    "name": "NETONLINE",
-    "org": "Netonline Bilisim Sirketi LTD",
-    "domain": "nethouse.net"
-  },
-  {
-    "network": "46.252.110.0/24",
     "asn": "44558",
     "country_code": "TR",
     "name": "NETONLINE",
@@ -98408,30 +98184,6 @@
     "domain": "nethouse.net"
   },
   {
-    "network": "185.24.125.0/24",
-    "asn": "44558",
-    "country_code": "TR",
-    "name": "NETONLINE",
-    "org": "Netonline Bilisim Sirketi LTD",
-    "domain": "nethouse.net"
-  },
-  {
-    "network": "185.24.126.0/24",
-    "asn": "44558",
-    "country_code": "TR",
-    "name": "NETONLINE",
-    "org": "Netonline Bilisim Sirketi LTD",
-    "domain": "nethouse.net"
-  },
-  {
-    "network": "185.24.127.0/24",
-    "asn": "44558",
-    "country_code": "TR",
-    "name": "NETONLINE",
-    "org": "Netonline Bilisim Sirketi LTD",
-    "domain": "nethouse.net"
-  },
-  {
     "network": "185.37.184.0/22",
     "asn": "44558",
     "country_code": "TR",
@@ -98481,38 +98233,6 @@
   },
   {
     "network": "185.152.91.0/24",
-    "asn": "44558",
-    "country_code": "TR",
-    "name": "NETONLINE",
-    "org": "Netonline Bilisim Sirketi LTD",
-    "domain": "nethouse.net"
-  },
-  {
-    "network": "185.205.92.0/24",
-    "asn": "44558",
-    "country_code": "TR",
-    "name": "NETONLINE",
-    "org": "Netonline Bilisim Sirketi LTD",
-    "domain": "nethouse.net"
-  },
-  {
-    "network": "185.205.93.0/24",
-    "asn": "44558",
-    "country_code": "TR",
-    "name": "NETONLINE",
-    "org": "Netonline Bilisim Sirketi LTD",
-    "domain": "nethouse.net"
-  },
-  {
-    "network": "185.205.94.0/24",
-    "asn": "44558",
-    "country_code": "TR",
-    "name": "NETONLINE",
-    "org": "Netonline Bilisim Sirketi LTD",
-    "domain": "nethouse.net"
-  },
-  {
-    "network": "185.205.95.0/24",
     "asn": "44558",
     "country_code": "TR",
     "name": "NETONLINE",
@@ -118064,62 +117784,6 @@
     "domain": "oyak.com.tr"
   },
   {
-    "network": "83.98.210.0/24",
-    "asn": "203545",
-    "country_code": "TR",
-    "name": "NERZEN-BILISIM-TEKNOLOJILERI",
-    "org": "Savas Anac",
-    "domain": "nerzen.com"
-  },
-  {
-    "network": "141.98.50.0/24",
-    "asn": "203545",
-    "country_code": "TR",
-    "name": "NERZEN-BILISIM-TEKNOLOJILERI",
-    "org": "Savas Anac",
-    "domain": "nerzen.com"
-  },
-  {
-    "network": "144.225.64.0/24",
-    "asn": "203545",
-    "country_code": "TR",
-    "name": "NERZEN-BILISIM-TEKNOLOJILERI",
-    "org": "Savas Anac",
-    "domain": "nerzen.com"
-  },
-  {
-    "network": "156.233.71.0/24",
-    "asn": "203545",
-    "country_code": "TR",
-    "name": "NERZEN-BILISIM-TEKNOLOJILERI",
-    "org": "Savas Anac",
-    "domain": "nerzen.com"
-  },
-  {
-    "network": "166.1.5.0/24",
-    "asn": "203545",
-    "country_code": "TR",
-    "name": "NERZEN-BILISIM-TEKNOLOJILERI",
-    "org": "Savas Anac",
-    "domain": "nerzen.com"
-  },
-  {
-    "network": "185.73.125.0/24",
-    "asn": "203545",
-    "country_code": "TR",
-    "name": "NERZEN-BILISIM-TEKNOLOJILERI",
-    "org": "Savas Anac",
-    "domain": "nerzen.com"
-  },
-  {
-    "network": "2a0f:bf01::/48",
-    "asn": "203545",
-    "country_code": "TR",
-    "name": "NERZEN-BILISIM-TEKNOLOJILERI",
-    "org": "Savas Anac",
-    "domain": "nerzen.com"
-  },
-  {
     "network": "83.136.144.0/24",
     "asn": "202130",
     "country_code": "TR",
@@ -122560,14 +122224,6 @@
     "domain": "calik.com"
   },
   {
-    "network": "91.216.124.0/24",
-    "asn": "57302",
-    "country_code": "TR",
-    "name": "mernet",
-    "org": "mernet internet hizmetleri elektronik esya ithalat ihracat sanayi ve ticaret limited sirketi",
-    "domain": "mernet.com.tr"
-  },
-  {
     "network": "91.216.148.0/24",
     "asn": "197042",
     "country_code": "TR",
@@ -123377,14 +123033,6 @@
   },
   {
     "network": "93.94.192.0/24",
-    "asn": "29434",
-    "country_code": "TR",
-    "name": "Denizbank",
-    "org": "Denizbank A.S.",
-    "domain": "intertech.com.tr"
-  },
-  {
-    "network": "93.94.193.0/24",
     "asn": "29434",
     "country_code": "TR",
     "name": "Denizbank",
@@ -125128,6 +124776,14 @@
     "domain": "cloudbt.com"
   },
   {
+    "network": "131.222.252.0/24",
+    "asn": "217782",
+    "country_code": "TR",
+    "name": "CLOUDBT",
+    "org": "CloudBT Telekomunikasyon Anonim Sirketi",
+    "domain": "cloudbt.com"
+  },
+  {
     "network": "131.222.226.0/24",
     "asn": "200817",
     "country_code": "TR",
@@ -125400,6 +125056,54 @@
     "domain": "windowslive.com"
   },
   {
+    "network": "141.98.50.0/24",
+    "asn": "203545",
+    "country_code": "TR",
+    "name": "NERZEN-BILISIM-TEKNOLOJILERI",
+    "org": "Savas Anac",
+    "domain": "nerzen.com"
+  },
+  {
+    "network": "144.225.64.0/24",
+    "asn": "203545",
+    "country_code": "TR",
+    "name": "NERZEN-BILISIM-TEKNOLOJILERI",
+    "org": "Savas Anac",
+    "domain": "nerzen.com"
+  },
+  {
+    "network": "156.233.71.0/24",
+    "asn": "203545",
+    "country_code": "TR",
+    "name": "NERZEN-BILISIM-TEKNOLOJILERI",
+    "org": "Savas Anac",
+    "domain": "nerzen.com"
+  },
+  {
+    "network": "166.1.5.0/24",
+    "asn": "203545",
+    "country_code": "TR",
+    "name": "NERZEN-BILISIM-TEKNOLOJILERI",
+    "org": "Savas Anac",
+    "domain": "nerzen.com"
+  },
+  {
+    "network": "185.73.125.0/24",
+    "asn": "203545",
+    "country_code": "TR",
+    "name": "NERZEN-BILISIM-TEKNOLOJILERI",
+    "org": "Savas Anac",
+    "domain": "nerzen.com"
+  },
+  {
+    "network": "2a0f:bf01::/48",
+    "asn": "203545",
+    "country_code": "TR",
+    "name": "NERZEN-BILISIM-TEKNOLOJILERI",
+    "org": "Savas Anac",
+    "domain": "nerzen.com"
+  },
+  {
     "network": "143.20.20.0/24",
     "asn": "208394",
     "country_code": "TR",
@@ -125614,6 +125318,14 @@
     "name": "prientegroup",
     "org": "Priente Software Yazilim Anonim Sirketi",
     "domain": "priente.com"
+  },
+  {
+    "network": "153.56.212.0/24",
+    "asn": "218332",
+    "country_code": "TR",
+    "name": "BIMAS-AS",
+    "org": "BIM Birlesik Magazalar A.S",
+    "domain": "bim.com.tr"
   },
   {
     "network": "153.56.213.0/24",
@@ -133184,7 +132896,23 @@
     "domain": "root.web.tr"
   },
   {
+    "network": "2602:f86f:58::/48",
+    "asn": "218444",
+    "country_code": "TR",
+    "name": "AS218444",
+    "org": "Muhammet Eren Karaman",
+    "domain": "root.web.tr"
+  },
+  {
     "network": "2602:f86f:5b::/48",
+    "asn": "218444",
+    "country_code": "TR",
+    "name": "AS218444",
+    "org": "Muhammet Eren Karaman",
+    "domain": "root.web.tr"
+  },
+  {
+    "network": "2602:f86f:5d::/48",
     "asn": "218444",
     "country_code": "TR",
     "name": "AS218444",
@@ -134736,6 +134464,14 @@
     "domain": ""
   },
   {
+    "network": "2a06:9801:798::/48",
+    "asn": "219479",
+    "country_code": "TR",
+    "name": "MeGunes",
+    "org": "Mehmet Eren Gunes",
+    "domain": "megunes.com"
+  },
+  {
     "network": "2a06:9801:1567::/48",
     "asn": "218605",
     "country_code": "TR",
@@ -134774,6 +134510,14 @@
     "name": "ArdaDaglioglu",
     "org": "Arda Daglioglu",
     "domain": "as210880.net"
+  },
+  {
+    "network": "2a06:9801:35b4::/48",
+    "asn": "217747",
+    "country_code": "TR",
+    "name": "IBRAHIMOZDEMIR",
+    "org": "Ibrahim Ozdemir",
+    "domain": "ibrahimozdemir.net"
   },
   {
     "network": "2a06:a001:a0d0::/44",

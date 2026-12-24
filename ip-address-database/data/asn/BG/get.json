@@ -48,6 +48,14 @@
     "domain": "telehouse.bg"
   },
   {
+    "network": "77.76.8.0/24",
+    "asn": "57344",
+    "country_code": "BG",
+    "name": "TELEHOUSE-AS",
+    "org": "Telehouse AD",
+    "domain": "telehouse.bg"
+  },
+  {
     "network": "77.76.10.0/24",
     "asn": "57344",
     "country_code": "BG",
@@ -27321,14 +27329,6 @@
   },
   {
     "network": "91.132.60.0/24",
-    "asn": "44901",
-    "country_code": "BG",
-    "name": "belcloud",
-    "org": "Belcloud LTD",
-    "domain": "belcloud.net"
-  },
-  {
-    "network": "91.132.61.0/24",
     "asn": "44901",
     "country_code": "BG",
     "name": "belcloud",
@@ -61160,38 +61160,6 @@
     "domain": "jemmtec.com"
   },
   {
-    "network": "2a0f:b8c0::/33",
-    "asn": "218532",
-    "country_code": "BG",
-    "name": "jemmtec",
-    "org": "Jemmtec EAD",
-    "domain": "jemmtec.com"
-  },
-  {
-    "network": "2a0f:b8c0:8000::/33",
-    "asn": "218532",
-    "country_code": "BG",
-    "name": "jemmtec",
-    "org": "Jemmtec EAD",
-    "domain": "jemmtec.com"
-  },
-  {
-    "network": "2a0f:b8c1::/33",
-    "asn": "218532",
-    "country_code": "BG",
-    "name": "jemmtec",
-    "org": "Jemmtec EAD",
-    "domain": "jemmtec.com"
-  },
-  {
-    "network": "2a0f:b8c1:8000::/33",
-    "asn": "218532",
-    "country_code": "BG",
-    "name": "jemmtec",
-    "org": "Jemmtec EAD",
-    "domain": "jemmtec.com"
-  },
-  {
     "network": "150.40.98.0/24",
     "asn": "218219",
     "country_code": "BG",
@@ -62934,22 +62902,6 @@
     "name": "DELTASTOCK-AS",
     "org": "DeltaStock AD",
     "domain": "deltastock.bg"
-  },
-  {
-    "network": "193.29.55.0/24",
-    "asn": "28820",
-    "country_code": "BG",
-    "name": "INTERTEL-AS",
-    "org": "Eastern Telecommunication Company EAD",
-    "domain": "etcc.bg"
-  },
-  {
-    "network": "195.225.252.0/22",
-    "asn": "28820",
-    "country_code": "BG",
-    "name": "INTERTEL-AS",
-    "org": "Eastern Telecommunication Company EAD",
-    "domain": "etcc.bg"
   },
   {
     "network": "193.30.118.0/24",
