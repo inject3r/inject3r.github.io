@@ -64056,22 +64056,6 @@
     "domain": "xtom.com"
   },
   {
-    "network": "201.50.38.0/24",
-    "asn": "8888",
-    "country_code": "AU",
-    "name": "XTOM",
-    "org": "xTom Pty Ltd",
-    "domain": "xtom.com"
-  },
-  {
-    "network": "201.50.39.0/24",
-    "asn": "8888",
-    "country_code": "AU",
-    "name": "XTOM",
-    "org": "xTom Pty Ltd",
-    "domain": "xtom.com"
-  },
-  {
     "network": "203.55.176.0/24",
     "asn": "8888",
     "country_code": "AU",
@@ -64081,6 +64065,14 @@
   },
   {
     "network": "2403:2c81::/36",
+    "asn": "8888",
+    "country_code": "AU",
+    "name": "XTOM",
+    "org": "xTom Pty Ltd",
+    "domain": "xtom.com"
+  },
+  {
+    "network": "2403:2c81:100::/48",
     "asn": "8888",
     "country_code": "AU",
     "name": "XTOM",
@@ -83824,14 +83816,6 @@
     "domain": "aapt.com.au"
   },
   {
-    "network": "2404:bf40:a601::/48",
-    "asn": "2764",
-    "country_code": "AU",
-    "name": "AAPT",
-    "org": "AAPT Limited",
-    "domain": "aapt.com.au"
-  },
-  {
     "network": "2404:bf40:a640::/48",
     "asn": "2764",
     "country_code": "AU",
@@ -99712,14 +99696,6 @@
     "domain": "monash.edu"
   },
   {
-    "network": "118.138.240.0/20",
-    "asn": "56132",
-    "country_code": "AU",
-    "name": "MONASHUNI-AU-AS-AP",
-    "org": "Monash University",
-    "domain": "monash.edu"
-  },
-  {
     "network": "118.139.0.0/17",
     "asn": "56132",
     "country_code": "AU",
@@ -99729,14 +99705,6 @@
   },
   {
     "network": "130.194.0.0/16",
-    "asn": "56132",
-    "country_code": "AU",
-    "name": "MONASHUNI-AU-AS-AP",
-    "org": "Monash University",
-    "domain": "monash.edu"
-  },
-  {
-    "network": "130.194.248.0/21",
     "asn": "56132",
     "country_code": "AU",
     "name": "MONASHUNI-AU-AS-AP",
@@ -113840,31 +113808,7 @@
     "domain": "protonmail.com"
   },
   {
-    "network": "2a0f:6280:1061::/48",
-    "asn": "214344",
-    "country_code": "AU",
-    "name": "Hanxun-Xu",
-    "org": "Hanxun Xu",
-    "domain": "protonmail.com"
-  },
-  {
-    "network": "2a0f:6280:1062::/48",
-    "asn": "214344",
-    "country_code": "AU",
-    "name": "Hanxun-Xu",
-    "org": "Hanxun Xu",
-    "domain": "protonmail.com"
-  },
-  {
-    "network": "2a0f:6280:1063::/48",
-    "asn": "214344",
-    "country_code": "AU",
-    "name": "Hanxun-Xu",
-    "org": "Hanxun Xu",
-    "domain": "protonmail.com"
-  },
-  {
-    "network": "2a0f:6280:1064::/48",
+    "network": "2a0f:9400:611b::/48",
     "asn": "214344",
     "country_code": "AU",
     "name": "Hanxun-Xu",
@@ -116304,102 +116248,6 @@
     "domain": "vodafone.com.au"
   },
   {
-    "network": "101.119.64.0/19",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "101.119.64.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "101.119.80.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "101.119.96.0/19",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "101.119.96.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "101.119.112.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "101.119.128.0/19",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "101.119.128.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "101.119.144.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "101.119.160.0/19",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "101.119.160.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "101.119.176.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
     "network": "101.119.192.0/20",
     "asn": "133612",
     "country_code": "AU",
@@ -116409,62 +116257,6 @@
   },
   {
     "network": "101.119.239.0/24",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "117.102.128.0/19",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "117.102.128.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "117.102.128.0/21",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "117.102.136.0/21",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "117.102.144.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "117.102.144.0/21",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "117.102.152.0/21",
     "asn": "133612",
     "country_code": "AU",
     "name": "VODAFONE-AS-AP",
@@ -116489,14 +116281,6 @@
   },
   {
     "network": "119.11.24.0/21",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "119.11.32.0/21",
     "asn": "133612",
     "country_code": "AU",
     "name": "VODAFONE-AS-AP",
@@ -116728,78 +116512,6 @@
     "domain": "vodafone.com.au"
   },
   {
-    "network": "120.16.192.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.16.200.0/21",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.16.208.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.16.208.0/21",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.16.224.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.16.224.0/21",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.16.240.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.16.240.0/21",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.16.248.0/21",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
     "network": "120.17.0.0/17",
     "asn": "133612",
     "country_code": "AU",
@@ -116985,54 +116697,6 @@
   },
   {
     "network": "120.19.112.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.19.128.0/19",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.19.128.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.19.144.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.19.160.0/19",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.19.160.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.19.176.0/20",
     "asn": "133612",
     "country_code": "AU",
     "name": "VODAFONE-AS-AP",
@@ -121520,198 +121184,6 @@
     "domain": "vodafone.com.au"
   },
   {
-    "network": "2405:6e00:2860::/46",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:2860::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:2862::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:2864::/46",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:2864::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:2866::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:2868::/46",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:2868::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:286a::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:286c::/46",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:286c::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:286e::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:2870::/46",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:2870::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:2872::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:2874::/46",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:2874::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:2876::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:2878::/46",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:2878::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:287a::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:287c::/46",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:287c::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:287e::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
     "network": "2405:6e00:2880::/46",
     "asn": "133612",
     "country_code": "AU",
@@ -121793,22 +121265,6 @@
   },
   {
     "network": "2405:6e00:28ee::/47",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:28f0::/46",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "2405:6e00:28f0::/47",
     "asn": "133612",
     "country_code": "AU",
     "name": "VODAFONE-AS-AP",
@@ -121929,6 +121385,14 @@
   },
   {
     "network": "2405:6e00:f820::/48",
+    "asn": "18291",
+    "country_code": "AU",
+    "name": "VFAU-NET-AS",
+    "org": "Vodafone Australia Pty Ltd",
+    "domain": "vodafone.com.au"
+  },
+  {
+    "network": "2405:6e00:f82e::/48",
     "asn": "18291",
     "country_code": "AU",
     "name": "VFAU-NET-AS",
@@ -122912,7 +122376,7 @@
     "domain": ""
   },
   {
-    "network": "103.0.116.0/24",
+    "network": "103.0.119.0/24",
     "asn": "131074",
     "country_code": "AU",
     "name": "APNIC-JP-RD",
@@ -123785,14 +123249,6 @@
   },
   {
     "network": "103.50.13.0/24",
-    "asn": "131316",
-    "country_code": "AU",
-    "name": "ACSPL-AS-AP",
-    "org": "Australian Client Services Pty Ltd",
-    "domain": "aussieconsumer.com.au"
-  },
-  {
-    "network": "103.100.199.0/24",
     "asn": "131316",
     "country_code": "AU",
     "name": "ACSPL-AS-AP",
@@ -138200,14 +137656,6 @@
     "domain": "alphalayer.com.au"
   },
   {
-    "network": "2402:7340:5::/48",
-    "asn": "37988",
-    "country_code": "AU",
-    "name": "ALPHA-LAYER-AS-AP",
-    "org": "FlowVPS",
-    "domain": "alphalayer.com.au"
-  },
-  {
     "network": "2402:7340:4000::/34",
     "asn": "37988",
     "country_code": "AU",
@@ -140816,14 +140264,6 @@
     "domain": "workday.com"
   },
   {
-    "network": "2405:43c0:1000::/48",
-    "asn": "139636",
-    "country_code": "AU",
-    "name": "WORKDAY-AS-AP",
-    "org": "WORKDAY AUSTRALIA PTY LTD",
-    "domain": "workday.com"
-  },
-  {
     "network": "103.143.85.0/24",
     "asn": "139666",
     "country_code": "AU",
@@ -141158,6 +140598,14 @@
     "name": "HOST-AS-AP",
     "org": "Host Universal Pty Ltd",
     "domain": "hostuniversal.com.au"
+  },
+  {
+    "network": "103.146.248.0/24",
+    "asn": "139909",
+    "country_code": "AU",
+    "name": "COLLECTIVEGATEWAY-AS-AP",
+    "org": "COLLECTIVE GATEWAY",
+    "domain": "collectivegateway.net.au"
   },
   {
     "network": "103.147.44.0/24",
@@ -142662,6 +142110,14 @@
     "name": "GEEKNETWORKS-AS-AP",
     "org": "GEEK INSIDE NETWORKS",
     "domain": "geekinside.io"
+  },
+  {
+    "network": "103.153.158.0/24",
+    "asn": "45411",
+    "country_code": "AU",
+    "name": "APCSNET-AU",
+    "org": "Australia Power Control Systems",
+    "domain": "apcs.com.au"
   },
   {
     "network": "103.153.159.0/24",

@@ -1188,7 +1188,7 @@
     "country_name": "Dominican Republic"
   },
   {
-    "network": "38.188.160.0/20",
+    "network": "38.188.160.0/22",
     "continent_code": "NA",
     "country_code": "DO",
     "country_name": "Dominican Republic"
@@ -1207,6 +1207,18 @@
   },
   {
     "network": "38.189.128.0/20",
+    "continent_code": "NA",
+    "country_code": "DO",
+    "country_name": "Dominican Republic"
+  },
+  {
+    "network": "38.189.152.0/23",
+    "continent_code": "NA",
+    "country_code": "DO",
+    "country_name": "Dominican Republic"
+  },
+  {
+    "network": "38.189.156.0/22",
     "continent_code": "NA",
     "country_code": "DO",
     "country_name": "Dominican Republic"
@@ -1368,7 +1380,7 @@
     "country_name": "Dominican Republic"
   },
   {
-    "network": "38.236.126.0/24",
+    "network": "38.236.126.0/23",
     "continent_code": "NA",
     "country_code": "DO",
     "country_name": "Dominican Republic"
@@ -4038,7 +4050,7 @@
     "country_name": "Dominican Republic"
   },
   {
-    "network": "187.15.84.184/31",
+    "network": "187.15.84.185/32",
     "continent_code": "NA",
     "country_code": "DO",
     "country_name": "Dominican Republic"
@@ -8694,6 +8706,12 @@
     "country_name": "Dominican Republic"
   },
   {
+    "network": "2a02:26f7:be80::/48",
+    "continent_code": "NA",
+    "country_code": "DO",
+    "country_name": "Dominican Republic"
+  },
+  {
     "network": "2a02:5740:78::/48",
     "continent_code": "NA",
     "country_code": "DO",
@@ -8922,37 +8940,13 @@
     "country_name": "Dominican Republic"
   },
   {
-    "network": "2a02:26f7:be80:8000::/49",
-    "continent_code": "NA",
-    "country_code": "DO",
-    "country_name": "Dominican Republic"
-  },
-  {
     "network": "2a02:26f7:be8c:8000::/49",
     "continent_code": "NA",
     "country_code": "DO",
     "country_name": "Dominican Republic"
   },
   {
-    "network": "2a02:26f7:be80::/50",
-    "continent_code": "NA",
-    "country_code": "DO",
-    "country_name": "Dominican Republic"
-  },
-  {
-    "network": "2a02:26f7:be80:6000::/51",
-    "continent_code": "NA",
-    "country_code": "DO",
-    "country_name": "Dominican Republic"
-  },
-  {
     "network": "2a02:26f7:be8c:6000::/51",
-    "continent_code": "NA",
-    "country_code": "DO",
-    "country_name": "Dominican Republic"
-  },
-  {
-    "network": "2a02:26f7:be80:5000::/52",
     "continent_code": "NA",
     "country_code": "DO",
     "country_name": "Dominican Republic"
@@ -9036,12 +9030,6 @@
     "country_name": "Dominican Republic"
   },
   {
-    "network": "2a02:26f7:be80:4800::/53",
-    "continent_code": "NA",
-    "country_code": "DO",
-    "country_name": "Dominican Republic"
-  },
-  {
     "network": "2a02:26f7:be8c:4800::/53",
     "continent_code": "NA",
     "country_code": "DO",
@@ -9085,12 +9073,6 @@
   },
   {
     "network": "2606:40:2393:2c00::/54",
-    "continent_code": "NA",
-    "country_code": "DO",
-    "country_name": "Dominican Republic"
-  },
-  {
-    "network": "2a02:26f7:be80:4400::/54",
     "continent_code": "NA",
     "country_code": "DO",
     "country_name": "Dominican Republic"
@@ -9288,12 +9270,6 @@
     "country_name": "Dominican Republic"
   },
   {
-    "network": "2a02:26f7:be80:43c0::/60",
-    "continent_code": "NA",
-    "country_code": "DO",
-    "country_name": "Dominican Republic"
-  },
-  {
     "network": "2a02:26f7:be84:43c0::/60",
     "continent_code": "NA",
     "country_code": "DO",
@@ -9360,12 +9336,6 @@
     "country_name": "Dominican Republic"
   },
   {
-    "network": "2a02:26f7:be80:43d0::/61",
-    "continent_code": "NA",
-    "country_code": "DO",
-    "country_name": "Dominican Republic"
-  },
-  {
     "network": "2a02:26f7:be84:43d0::/61",
     "continent_code": "NA",
     "country_code": "DO",
@@ -9415,12 +9385,6 @@
   },
   {
     "network": "2a09:bac1:2060:150::/61",
-    "continent_code": "NA",
-    "country_code": "DO",
-    "country_name": "Dominican Republic"
-  },
-  {
-    "network": "2a02:26f7:be80:43d8::/62",
     "continent_code": "NA",
     "country_code": "DO",
     "country_name": "Dominican Republic"
@@ -9768,6 +9732,54 @@
     "country_name": "Dominican Republic"
   },
   {
+    "network": "2001:4860:7:307::/64",
+    "continent_code": "NA",
+    "country_code": "DO",
+    "country_name": "Dominican Republic"
+  },
+  {
+    "network": "2001:4860:7:707::/64",
+    "continent_code": "NA",
+    "country_code": "DO",
+    "country_name": "Dominican Republic"
+  },
+  {
+    "network": "2001:4860:7:e07::/64",
+    "continent_code": "NA",
+    "country_code": "DO",
+    "country_name": "Dominican Republic"
+  },
+  {
+    "network": "2001:4860:7:f07::/64",
+    "continent_code": "NA",
+    "country_code": "DO",
+    "country_name": "Dominican Republic"
+  },
+  {
+    "network": "2001:4860:7:1007::/64",
+    "continent_code": "NA",
+    "country_code": "DO",
+    "country_name": "Dominican Republic"
+  },
+  {
+    "network": "2001:4860:7:1107::/64",
+    "continent_code": "NA",
+    "country_code": "DO",
+    "country_name": "Dominican Republic"
+  },
+  {
+    "network": "2001:4860:7:1207::/64",
+    "continent_code": "NA",
+    "country_code": "DO",
+    "country_name": "Dominican Republic"
+  },
+  {
+    "network": "2001:4860:7:1307::/64",
+    "continent_code": "NA",
+    "country_code": "DO",
+    "country_name": "Dominican Republic"
+  },
+  {
     "network": "2401:3620:231:46::/64",
     "continent_code": "NA",
     "country_code": "DO",
@@ -9853,12 +9865,6 @@
   },
   {
     "network": "2606:54c3:0:12d6::/64",
-    "continent_code": "NA",
-    "country_code": "DO",
-    "country_name": "Dominican Republic"
-  },
-  {
-    "network": "2a02:26f7:be80:4000::/64",
     "continent_code": "NA",
     "country_code": "DO",
     "country_name": "Dominican Republic"
