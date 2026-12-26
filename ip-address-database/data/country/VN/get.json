@@ -14796,7 +14796,13 @@
     "country_name": "Vietnam"
   },
   {
-    "network": "187.40.224.96/30",
+    "network": "187.40.224.96/31",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
+    "network": "187.40.224.99/32",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"
@@ -32299,6 +32305,12 @@
   },
   {
     "network": "2602:ffe4:c1c::/48",
+    "continent_code": "AS",
+    "country_code": "VN",
+    "country_name": "Vietnam"
+  },
+  {
+    "network": "2602:ffe4:c34::/48",
     "continent_code": "AS",
     "country_code": "VN",
     "country_name": "Vietnam"

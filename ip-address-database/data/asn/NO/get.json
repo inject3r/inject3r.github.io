@@ -5896,6 +5896,22 @@
     "domain": "spanning.no"
   },
   {
+    "network": "2a01:ffc1::/32",
+    "asn": "212514",
+    "country_code": "NO",
+    "name": "SPANNINGNETWORKS-AS",
+    "org": "SpanningNetworks AS",
+    "domain": "spanning.no"
+  },
+  {
+    "network": "2a01:ffc2::/32",
+    "asn": "212514",
+    "country_code": "NO",
+    "name": "SPANNINGNETWORKS-AS",
+    "org": "SpanningNetworks AS",
+    "domain": "spanning.no"
+  },
+  {
     "network": "2a0e:b107:f0::/48",
     "asn": "212514",
     "country_code": "NO",
@@ -10913,14 +10929,6 @@
   },
   {
     "network": "80.173.230.0/23",
-    "asn": "34989",
-    "country_code": "NO",
-    "name": "SERVETHEWORLD-AS",
-    "org": "ServeTheWorld AS",
-    "domain": "servetheworld.net"
-  },
-  {
-    "network": "82.29.98.0/24",
     "asn": "34989",
     "country_code": "NO",
     "name": "SERVETHEWORLD-AS",
@@ -18182,6 +18190,14 @@
     "name": "Signal",
     "org": "Signal Bredband AS",
     "domain": "signal.no"
+  },
+  {
+    "network": "2a01:ffc6::/34",
+    "asn": "213988",
+    "country_code": "NO",
+    "name": "NEROX",
+    "org": "Lars Strandos",
+    "domain": "nerox.no"
   },
   {
     "network": "2a01:ffc6:8000::/34",
