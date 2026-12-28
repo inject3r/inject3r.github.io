@@ -25464,6 +25464,14 @@
     "domain": "kt.com"
   },
   {
+    "network": "2400:100:4000::/48",
+    "asn": "4766",
+    "country_code": "KR",
+    "name": "KIXS-AS-KR",
+    "org": "Korea Telecom",
+    "domain": "kt.com"
+  },
+  {
     "network": "2400:103:c009::/48",
     "asn": "4766",
     "country_code": "KR",
@@ -110376,14 +110384,6 @@
     "domain": "hanmail.net"
   },
   {
-    "network": "49.128.193.0/24",
-    "asn": "38705",
-    "country_code": "KR",
-    "name": "DACOM-AS-KR",
-    "org": "KOREA DATA",
-    "domain": "hanmail.net"
-  },
-  {
     "network": "49.128.195.0/24",
     "asn": "38705",
     "country_code": "KR",
@@ -110400,31 +110400,7 @@
     "domain": "hanmail.net"
   },
   {
-    "network": "49.128.199.0/24",
-    "asn": "38705",
-    "country_code": "KR",
-    "name": "DACOM-AS-KR",
-    "org": "KOREA DATA",
-    "domain": "hanmail.net"
-  },
-  {
-    "network": "49.128.207.0/24",
-    "asn": "38705",
-    "country_code": "KR",
-    "name": "DACOM-AS-KR",
-    "org": "KOREA DATA",
-    "domain": "hanmail.net"
-  },
-  {
     "network": "49.128.208.0/24",
-    "asn": "38705",
-    "country_code": "KR",
-    "name": "DACOM-AS-KR",
-    "org": "KOREA DATA",
-    "domain": "hanmail.net"
-  },
-  {
-    "network": "49.128.210.0/24",
     "asn": "38705",
     "country_code": "KR",
     "name": "DACOM-AS-KR",
@@ -110473,22 +110449,6 @@
   },
   {
     "network": "103.7.34.0/24",
-    "asn": "38705",
-    "country_code": "KR",
-    "name": "DACOM-AS-KR",
-    "org": "KOREA DATA",
-    "domain": "hanmail.net"
-  },
-  {
-    "network": "112.196.192.0/24",
-    "asn": "38705",
-    "country_code": "KR",
-    "name": "DACOM-AS-KR",
-    "org": "KOREA DATA",
-    "domain": "hanmail.net"
-  },
-  {
-    "network": "112.196.193.0/24",
     "asn": "38705",
     "country_code": "KR",
     "name": "DACOM-AS-KR",
@@ -190046,5 +190006,13 @@
     "name": "UNILAB-AS",
     "org": "Junseong Lee trading as UniLAB",
     "domain": "unilab.kr"
+  },
+  {
+    "network": "2a14:7583:efce::/48",
+    "asn": "218078",
+    "country_code": "KR",
+    "name": "HYEOKJUN-AS",
+    "org": "Hyeokjun Yang",
+    "domain": "dolphin-network.net"
   }
 ]

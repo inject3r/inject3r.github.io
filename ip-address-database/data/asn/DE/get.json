@@ -6088,14 +6088,6 @@
     "domain": "velia.net"
   },
   {
-    "network": "92.42.111.0/24",
-    "asn": "29066",
-    "country_code": "DE",
-    "name": "VELIANET-AS",
-    "org": "velia.net Internetdienste GmbH",
-    "domain": "velia.net"
-  },
-  {
     "network": "92.119.124.0/22",
     "asn": "29066",
     "country_code": "DE",
@@ -6249,14 +6241,6 @@
   },
   {
     "network": "92.204.176.0/22",
-    "asn": "29066",
-    "country_code": "DE",
-    "name": "VELIANET-AS",
-    "org": "velia.net Internetdienste GmbH",
-    "domain": "velia.net"
-  },
-  {
-    "network": "92.204.185.0/24",
     "asn": "29066",
     "country_code": "DE",
     "name": "VELIANET-AS",
@@ -42688,22 +42672,6 @@
     "domain": "ghostnet.de"
   },
   {
-    "network": "5.231.66.0/24",
-    "asn": "12586",
-    "country_code": "DE",
-    "name": "ASGHOSTNET",
-    "org": "GHOSTnet GmbH",
-    "domain": "ghostnet.de"
-  },
-  {
-    "network": "5.231.67.0/24",
-    "asn": "12586",
-    "country_code": "DE",
-    "name": "ASGHOSTNET",
-    "org": "GHOSTnet GmbH",
-    "domain": "ghostnet.de"
-  },
-  {
     "network": "5.231.68.0/24",
     "asn": "12586",
     "country_code": "DE",
@@ -43425,14 +43393,6 @@
   },
   {
     "network": "89.144.62.0/24",
-    "asn": "12586",
-    "country_code": "DE",
-    "name": "ASGHOSTNET",
-    "org": "GHOSTnet GmbH",
-    "domain": "ghostnet.de"
-  },
-  {
-    "network": "89.144.63.0/24",
     "asn": "12586",
     "country_code": "DE",
     "name": "ASGHOSTNET",
@@ -46008,6 +45968,14 @@
     "domain": "dataforest.net"
   },
   {
+    "network": "5.231.33.0/24",
+    "asn": "215607",
+    "country_code": "DE",
+    "name": "DF-Transit",
+    "org": "dataforest GmbH",
+    "domain": "dataforest.net"
+  },
+  {
     "network": "5.231.94.0/24",
     "asn": "215607",
     "country_code": "DE",
@@ -46033,14 +46001,6 @@
   },
   {
     "network": "37.202.201.0/24",
-    "asn": "215607",
-    "country_code": "DE",
-    "name": "DF-Transit",
-    "org": "dataforest GmbH",
-    "domain": "dataforest.net"
-  },
-  {
-    "network": "40.183.144.0/24",
     "asn": "215607",
     "country_code": "DE",
     "name": "DF-Transit",
@@ -46121,6 +46081,14 @@
   },
   {
     "network": "87.239.131.0/24",
+    "asn": "215607",
+    "country_code": "DE",
+    "name": "DF-Transit",
+    "org": "dataforest GmbH",
+    "domain": "dataforest.net"
+  },
+  {
+    "network": "89.106.79.0/24",
     "asn": "215607",
     "country_code": "DE",
     "name": "DF-Transit",
@@ -46641,14 +46609,6 @@
   },
   {
     "network": "2a09:54c3:600a::/48",
-    "asn": "207252",
-    "country_code": "DE",
-    "name": "Realtox-Media",
-    "org": "Felix Gassan",
-    "domain": "realtoxmedia.de"
-  },
-  {
-    "network": "2a09:54c3:a101::/48",
     "asn": "207252",
     "country_code": "DE",
     "name": "Realtox-Media",
@@ -53145,6 +53105,14 @@
   },
   {
     "network": "89.36.35.0/24",
+    "asn": "51202",
+    "country_code": "DE",
+    "name": "NUXOA",
+    "org": "NUXOA GmbH",
+    "domain": "nuxoa.de"
+  },
+  {
+    "network": "89.144.63.0/24",
     "asn": "51202",
     "country_code": "DE",
     "name": "NUXOA",
@@ -84424,14 +84392,6 @@
     "domain": "soprado.com"
   },
   {
-    "network": "194.147.207.0/24",
-    "asn": "20546",
-    "country_code": "DE",
-    "name": "SOPRADO-ANY",
-    "org": "SOPRADO GmbH",
-    "domain": "soprado.com"
-  },
-  {
     "network": "195.128.40.0/24",
     "asn": "20546",
     "country_code": "DE",
@@ -87096,6 +87056,22 @@
     "domain": "pio.hosting"
   },
   {
+    "network": "179.69.74.0/24",
+    "asn": "198584",
+    "country_code": "DE",
+    "name": "PIO-Hosting",
+    "org": "PIO-Hosting GmbH",
+    "domain": "pio.hosting"
+  },
+  {
+    "network": "179.253.60.0/24",
+    "asn": "198584",
+    "country_code": "DE",
+    "name": "PIO-Hosting",
+    "org": "PIO-Hosting GmbH",
+    "domain": "pio.hosting"
+  },
+  {
     "network": "185.105.236.0/24",
     "asn": "198584",
     "country_code": "DE",
@@ -87113,6 +87089,46 @@
   },
   {
     "network": "185.158.149.0/24",
+    "asn": "198584",
+    "country_code": "DE",
+    "name": "PIO-Hosting",
+    "org": "PIO-Hosting GmbH",
+    "domain": "pio.hosting"
+  },
+  {
+    "network": "187.14.190.0/24",
+    "asn": "198584",
+    "country_code": "DE",
+    "name": "PIO-Hosting",
+    "org": "PIO-Hosting GmbH",
+    "domain": "pio.hosting"
+  },
+  {
+    "network": "187.55.21.0/24",
+    "asn": "198584",
+    "country_code": "DE",
+    "name": "PIO-Hosting",
+    "org": "PIO-Hosting GmbH",
+    "domain": "pio.hosting"
+  },
+  {
+    "network": "189.12.163.0/24",
+    "asn": "198584",
+    "country_code": "DE",
+    "name": "PIO-Hosting",
+    "org": "PIO-Hosting GmbH",
+    "domain": "pio.hosting"
+  },
+  {
+    "network": "189.30.75.0/24",
+    "asn": "198584",
+    "country_code": "DE",
+    "name": "PIO-Hosting",
+    "org": "PIO-Hosting GmbH",
+    "domain": "pio.hosting"
+  },
+  {
+    "network": "189.31.6.0/24",
     "asn": "198584",
     "country_code": "DE",
     "name": "PIO-Hosting",
@@ -87617,6 +87633,14 @@
   },
   {
     "network": "2a0f:5707:aa20::/44",
+    "asn": "207622",
+    "country_code": "DE",
+    "name": "Weiligmann",
+    "org": "Robin Weiligmann",
+    "domain": "robwei.me"
+  },
+  {
+    "network": "2a0f:5707:aa2f::/48",
     "asn": "207622",
     "country_code": "DE",
     "name": "Weiligmann",
@@ -116032,7 +116056,23 @@
     "domain": "internetx.de"
   },
   {
+    "network": "62.116.173.0/24",
+    "asn": "15456",
+    "country_code": "DE",
+    "name": "INTERNETX-AS",
+    "org": "InterNetX GmbH",
+    "domain": "internetx.de"
+  },
+  {
     "network": "85.236.32.0/19",
+    "asn": "15456",
+    "country_code": "DE",
+    "name": "INTERNETX-AS",
+    "org": "InterNetX GmbH",
+    "domain": "internetx.de"
+  },
+  {
+    "network": "85.236.47.0/24",
     "asn": "15456",
     "country_code": "DE",
     "name": "INTERNETX-AS",
@@ -119736,6 +119776,14 @@
     "domain": "thei.rs"
   },
   {
+    "network": "2a14:6f42::/48",
+    "asn": "200242",
+    "country_code": "DE",
+    "name": "de-theirs",
+    "org": "Ember Ana Reimer",
+    "domain": "thei.rs"
+  },
+  {
     "network": "2a14:6f42:c::/48",
     "asn": "200242",
     "country_code": "DE",
@@ -119824,7 +119872,23 @@
     "domain": "thei.rs"
   },
   {
+    "network": "2a14:6f42:4969::/48",
+    "asn": "200242",
+    "country_code": "DE",
+    "name": "de-theirs",
+    "org": "Ember Ana Reimer",
+    "domain": "thei.rs"
+  },
+  {
     "network": "2a14:6f42:6127::/48",
+    "asn": "200242",
+    "country_code": "DE",
+    "name": "de-theirs",
+    "org": "Ember Ana Reimer",
+    "domain": "thei.rs"
+  },
+  {
+    "network": "2a14:6f44:3989::/48",
     "asn": "200242",
     "country_code": "DE",
     "name": "de-theirs",
@@ -149200,22 +149264,6 @@
     "domain": "sap.com"
   },
   {
-    "network": "130.214.180.0/24",
-    "asn": "35039",
-    "country_code": "DE",
-    "name": "SAP_SCI",
-    "org": "SAP SE",
-    "domain": "sap.com"
-  },
-  {
-    "network": "130.214.181.0/24",
-    "asn": "35039",
-    "country_code": "DE",
-    "name": "SAP_SCI",
-    "org": "SAP SE",
-    "domain": "sap.com"
-  },
-  {
     "network": "130.214.182.0/23",
     "asn": "35039",
     "country_code": "DE",
@@ -167768,14 +167816,6 @@
     "domain": "miggi.sh"
   },
   {
-    "network": "2a0c:b641:fe7::/48",
-    "asn": "218222",
-    "country_code": "DE",
-    "name": "miggi",
-    "org": "Miguel da Mota",
-    "domain": "miggi.sh"
-  },
-  {
     "network": "2a0c:b641:fe8::/48",
     "asn": "218222",
     "country_code": "DE",
@@ -175881,6 +175921,14 @@
   },
   {
     "network": "2a0e:fd45:dce::/48",
+    "asn": "212085",
+    "country_code": "DE",
+    "name": "BRUEGGUS-AS",
+    "org": "Alexander Bruegmann",
+    "domain": "abruegmann.eu"
+  },
+  {
+    "network": "2a0e:fd45:dcf::/48",
     "asn": "212085",
     "country_code": "DE",
     "name": "BRUEGGUS-AS",
@@ -195368,6 +195416,14 @@
     "domain": "hayler.de"
   },
   {
+    "network": "2001:67c:15c0::/48",
+    "asn": "207278",
+    "country_code": "DE",
+    "name": "RAIDER",
+    "org": "Michael Hayler",
+    "domain": "hayler.de"
+  },
+  {
     "network": "2001:678:ce0::/48",
     "asn": "206384",
     "country_code": "DE",
@@ -198792,6 +198848,30 @@
     "domain": "xcom1710.hamburg"
   },
   {
+    "network": "2a0c:b641:11b0::/44",
+    "asn": "214900",
+    "country_code": "DE",
+    "name": "SN-IX",
+    "org": "Noel David Georg trading as SN-TUX",
+    "domain": "sn-tux.it"
+  },
+  {
+    "network": "2a0c:b641:11c0::/44",
+    "asn": "215649",
+    "country_code": "DE",
+    "name": "SNTUX-AS",
+    "org": "Noel David Georg trading as SN-TUX",
+    "domain": "sn-tux.it"
+  },
+  {
+    "network": "2a13:9500:22a::/48",
+    "asn": "215649",
+    "country_code": "DE",
+    "name": "SNTUX-AS",
+    "org": "Noel David Georg trading as SN-TUX",
+    "domain": "sn-tux.it"
+  },
+  {
     "network": "2a0c:b642:900::/40",
     "asn": "204625",
     "country_code": "DE",
@@ -199257,14 +199337,6 @@
   },
   {
     "network": "2a0e:97c0:486::/48",
-    "asn": "212094",
-    "country_code": "DE",
-    "name": "Schmidt-IT-Solutions",
-    "org": "Andre Schmidt",
-    "domain": "andreschmidt.cc"
-  },
-  {
-    "network": "2a0e:97c0:48f::/48",
     "asn": "212094",
     "country_code": "DE",
     "name": "Schmidt-IT-Solutions",
