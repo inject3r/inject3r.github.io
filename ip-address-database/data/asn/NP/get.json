@@ -600,6 +600,14 @@
     "domain": "mos.com.np"
   },
   {
+    "network": "117.121.230.0/24",
+    "asn": "4613",
+    "country_code": "NP",
+    "name": "MOS-NP",
+    "org": "Mercantile Office Systems",
+    "domain": "mos.com.np"
+  },
+  {
     "network": "117.121.231.0/24",
     "asn": "4613",
     "country_code": "NP",
@@ -4688,6 +4696,14 @@
     "domain": "ntc.net.np"
   },
   {
+    "network": "2407:1400:aa60::/43",
+    "asn": "23752",
+    "country_code": "NP",
+    "name": "NPTELECOM-NP-AS",
+    "org": "Nepal Telecommunications Corporation",
+    "domain": "ntc.net.np"
+  },
+  {
     "network": "2407:1400:b000::/40",
     "asn": "23752",
     "country_code": "NP",
@@ -4785,14 +4801,6 @@
   },
   {
     "network": "103.96.247.0/24",
-    "asn": "136908",
-    "country_code": "NP",
-    "name": "SBPL-AS-AP",
-    "org": "Sky Broadband Pvt. Ltd",
-    "domain": "skybroadband.com.np"
-  },
-  {
-    "network": "117.121.230.0/24",
     "asn": "136908",
     "country_code": "NP",
     "name": "SBPL-AS-AP",
@@ -5840,14 +5848,6 @@
     "domain": "vianet.com.np"
   },
   {
-    "network": "103.77.212.0/23",
-    "asn": "151798",
-    "country_code": "NP",
-    "name": "SMARTLINK1-AS-AP",
-    "org": "SmartLink Telecommunications Private Limited",
-    "domain": "smartlinkisp.com.np"
-  },
-  {
     "network": "103.77.212.0/24",
     "asn": "151798",
     "country_code": "NP",
@@ -5856,7 +5856,135 @@
     "domain": "smartlinkisp.com.np"
   },
   {
-    "network": "2402:64e0::/32",
+    "network": "103.77.213.0/24",
+    "asn": "151798",
+    "country_code": "NP",
+    "name": "SMARTLINK1-AS-AP",
+    "org": "SmartLink Telecommunications Private Limited",
+    "domain": "smartlinkisp.com.np"
+  },
+  {
+    "network": "2402:64e0::/36",
+    "asn": "151798",
+    "country_code": "NP",
+    "name": "SMARTLINK1-AS-AP",
+    "org": "SmartLink Telecommunications Private Limited",
+    "domain": "smartlinkisp.com.np"
+  },
+  {
+    "network": "2402:64e0:1000::/36",
+    "asn": "151798",
+    "country_code": "NP",
+    "name": "SMARTLINK1-AS-AP",
+    "org": "SmartLink Telecommunications Private Limited",
+    "domain": "smartlinkisp.com.np"
+  },
+  {
+    "network": "2402:64e0:2000::/36",
+    "asn": "151798",
+    "country_code": "NP",
+    "name": "SMARTLINK1-AS-AP",
+    "org": "SmartLink Telecommunications Private Limited",
+    "domain": "smartlinkisp.com.np"
+  },
+  {
+    "network": "2402:64e0:3000::/36",
+    "asn": "151798",
+    "country_code": "NP",
+    "name": "SMARTLINK1-AS-AP",
+    "org": "SmartLink Telecommunications Private Limited",
+    "domain": "smartlinkisp.com.np"
+  },
+  {
+    "network": "2402:64e0:4000::/36",
+    "asn": "151798",
+    "country_code": "NP",
+    "name": "SMARTLINK1-AS-AP",
+    "org": "SmartLink Telecommunications Private Limited",
+    "domain": "smartlinkisp.com.np"
+  },
+  {
+    "network": "2402:64e0:5000::/36",
+    "asn": "151798",
+    "country_code": "NP",
+    "name": "SMARTLINK1-AS-AP",
+    "org": "SmartLink Telecommunications Private Limited",
+    "domain": "smartlinkisp.com.np"
+  },
+  {
+    "network": "2402:64e0:6000::/36",
+    "asn": "151798",
+    "country_code": "NP",
+    "name": "SMARTLINK1-AS-AP",
+    "org": "SmartLink Telecommunications Private Limited",
+    "domain": "smartlinkisp.com.np"
+  },
+  {
+    "network": "2402:64e0:7000::/36",
+    "asn": "151798",
+    "country_code": "NP",
+    "name": "SMARTLINK1-AS-AP",
+    "org": "SmartLink Telecommunications Private Limited",
+    "domain": "smartlinkisp.com.np"
+  },
+  {
+    "network": "2402:64e0:8000::/36",
+    "asn": "151798",
+    "country_code": "NP",
+    "name": "SMARTLINK1-AS-AP",
+    "org": "SmartLink Telecommunications Private Limited",
+    "domain": "smartlinkisp.com.np"
+  },
+  {
+    "network": "2402:64e0:9000::/36",
+    "asn": "151798",
+    "country_code": "NP",
+    "name": "SMARTLINK1-AS-AP",
+    "org": "SmartLink Telecommunications Private Limited",
+    "domain": "smartlinkisp.com.np"
+  },
+  {
+    "network": "2402:64e0:a000::/36",
+    "asn": "151798",
+    "country_code": "NP",
+    "name": "SMARTLINK1-AS-AP",
+    "org": "SmartLink Telecommunications Private Limited",
+    "domain": "smartlinkisp.com.np"
+  },
+  {
+    "network": "2402:64e0:b000::/36",
+    "asn": "151798",
+    "country_code": "NP",
+    "name": "SMARTLINK1-AS-AP",
+    "org": "SmartLink Telecommunications Private Limited",
+    "domain": "smartlinkisp.com.np"
+  },
+  {
+    "network": "2402:64e0:c000::/36",
+    "asn": "151798",
+    "country_code": "NP",
+    "name": "SMARTLINK1-AS-AP",
+    "org": "SmartLink Telecommunications Private Limited",
+    "domain": "smartlinkisp.com.np"
+  },
+  {
+    "network": "2402:64e0:d000::/36",
+    "asn": "151798",
+    "country_code": "NP",
+    "name": "SMARTLINK1-AS-AP",
+    "org": "SmartLink Telecommunications Private Limited",
+    "domain": "smartlinkisp.com.np"
+  },
+  {
+    "network": "2402:64e0:e000::/36",
+    "asn": "151798",
+    "country_code": "NP",
+    "name": "SMARTLINK1-AS-AP",
+    "org": "SmartLink Telecommunications Private Limited",
+    "domain": "smartlinkisp.com.np"
+  },
+  {
+    "network": "2402:64e0:f000::/36",
     "asn": "151798",
     "country_code": "NP",
     "name": "SMARTLINK1-AS-AP",
@@ -6321,6 +6449,22 @@
   },
   {
     "network": "103.101.37.0/24",
+    "asn": "136979",
+    "country_code": "NP",
+    "name": "SANIMABANKLIMITED-AS-AP",
+    "org": "SANIMA BANK LIMITED",
+    "domain": "sanimabank.com"
+  },
+  {
+    "network": "103.101.38.0/24",
+    "asn": "136979",
+    "country_code": "NP",
+    "name": "SANIMABANKLIMITED-AS-AP",
+    "org": "SANIMA BANK LIMITED",
+    "domain": "sanimabank.com"
+  },
+  {
+    "network": "103.101.39.0/24",
     "asn": "136979",
     "country_code": "NP",
     "name": "SANIMABANKLIMITED-AS-AP",
@@ -9168,22 +9312,6 @@
     "domain": "cgnet.com.np"
   },
   {
-    "network": "103.164.158.0/24",
-    "asn": "142008",
-    "country_code": "NP",
-    "name": "NDPCL-AS-AP",
-    "org": "Nepal Digital Payments Company Limited",
-    "domain": "ndpc.com.np"
-  },
-  {
-    "network": "103.173.38.0/24",
-    "asn": "142008",
-    "country_code": "NP",
-    "name": "NDPCL-AS-AP",
-    "org": "Nepal Digital Payments Company Limited",
-    "domain": "ndpc.com.np"
-  },
-  {
     "network": "103.165.184.0/24",
     "asn": "142053",
     "country_code": "NP",
@@ -9262,6 +9390,14 @@
     "name": "UDPL-AS-AP",
     "org": "Umrao Datacenter Pvt Ltd",
     "domain": "umrao.com"
+  },
+  {
+    "network": "103.173.38.0/24",
+    "asn": "142008",
+    "country_code": "NP",
+    "name": "NDPCL-AS-AP",
+    "org": "Nepal Digital Payments Company Limited",
+    "domain": "ndpc.com.np"
   },
   {
     "network": "103.174.68.0/23",

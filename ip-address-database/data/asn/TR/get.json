@@ -17688,14 +17688,6 @@
     "domain": "turkcell.com.tr"
   },
   {
-    "network": "91.93.91.0/24",
-    "asn": "34984",
-    "country_code": "TR",
-    "name": "TELLCOM-AS",
-    "org": "Superonline Iletisim Hizmetleri A.S.",
-    "domain": "turkcell.com.tr"
-  },
-  {
     "network": "91.93.92.0/24",
     "asn": "34984",
     "country_code": "TR",
@@ -30000,14 +29992,6 @@
     "domain": "turkcell.com.tr"
   },
   {
-    "network": "195.142.4.0/24",
-    "asn": "34984",
-    "country_code": "TR",
-    "name": "TELLCOM-AS",
-    "org": "Superonline Iletisim Hizmetleri A.S.",
-    "domain": "turkcell.com.tr"
-  },
-  {
     "network": "195.142.5.0/24",
     "asn": "34984",
     "country_code": "TR",
@@ -39672,22 +39656,6 @@
     "domain": "nurullah.tr"
   },
   {
-    "network": "5.182.244.0/24",
-    "asn": "218095",
-    "country_code": "TR",
-    "name": "akdeniznet33",
-    "org": "Akdeniznet Telekomunikasyon Limited Sirketi",
-    "domain": "akdeniznet.com.tr"
-  },
-  {
-    "network": "89.200.219.0/24",
-    "asn": "218095",
-    "country_code": "TR",
-    "name": "akdeniznet33",
-    "org": "Akdeniznet Telekomunikasyon Limited Sirketi",
-    "domain": "akdeniznet.com.tr"
-  },
-  {
     "network": "5.182.247.0/24",
     "asn": "212905",
     "country_code": "TR",
@@ -44369,6 +44337,14 @@
   },
   {
     "network": "2a00:1880:a0c0::/42",
+    "asn": "15897",
+    "country_code": "TR",
+    "name": "VodafoneTurkey",
+    "org": "Vodafone Telekomunikasyon A.S.",
+    "domain": "vodafone.com"
+  },
+  {
+    "network": "2a00:1880:a100::/42",
     "asn": "15897",
     "country_code": "TR",
     "name": "VodafoneTurkey",
@@ -60656,14 +60632,6 @@
     "domain": "keyubu.com"
   },
   {
-    "network": "185.169.180.0/24",
-    "asn": "210538",
-    "country_code": "TR",
-    "name": "KEYUBU",
-    "org": "KEYUBU Internet ve Bilisim Tic. Ltd. Sti.",
-    "domain": "keyubu.com"
-  },
-  {
     "network": "193.164.4.0/24",
     "asn": "210538",
     "country_code": "TR",
@@ -60893,7 +60861,7 @@
     "country_code": "TR",
     "name": "VERSA-ASN",
     "org": "YUSUF OZTURK",
-    "domain": "versabilisim.com"
+    "domain": "versadc.com"
   },
   {
     "network": "31.58.247.0/24",
@@ -61129,6 +61097,14 @@
   },
   {
     "network": "31.133.91.0/24",
+    "asn": "203963",
+    "country_code": "TR",
+    "name": "RubikDC",
+    "org": "SPDNet Telekomunikasyon Hizmetleri Bilgi Teknolojileri Taahhut Sanayi Ve Ticaret A.S.",
+    "domain": "spd.net.tr"
+  },
+  {
+    "network": "88.223.8.0/22",
     "asn": "203963",
     "country_code": "TR",
     "name": "RubikDC",
@@ -69545,6 +69521,14 @@
   },
   {
     "network": "185.174.30.0/24",
+    "asn": "51559",
+    "country_code": "TR",
+    "name": "NETINTERNET",
+    "org": "Netinternet Bilisim Teknolojileri AS",
+    "domain": "ni.net.tr"
+  },
+  {
+    "network": "194.116.228.0/24",
     "asn": "51559",
     "country_code": "TR",
     "name": "NETINTERNET",
@@ -91488,14 +91472,6 @@
     "domain": "netdc.net"
   },
   {
-    "network": "131.222.225.0/24",
-    "asn": "44547",
-    "country_code": "TR",
-    "name": "NetDC",
-    "org": "NETUNDWEB TELEKOMUNIKASYON TICARET LIMITED SIRKETI",
-    "domain": "netdc.net"
-  },
-  {
     "network": "166.1.1.0/24",
     "asn": "44547",
     "country_code": "TR",
@@ -91529,6 +91505,22 @@
   },
   {
     "network": "85.235.75.0/24",
+    "asn": "214382",
+    "country_code": "TR",
+    "name": "HOSTLAYICI",
+    "org": "Bulent Aydin trading as Hostlayici",
+    "domain": "hostlayici.com"
+  },
+  {
+    "network": "2a10:fa81:3800::/42",
+    "asn": "214382",
+    "country_code": "TR",
+    "name": "HOSTLAYICI",
+    "org": "Bulent Aydin trading as Hostlayici",
+    "domain": "hostlayici.com"
+  },
+  {
+    "network": "2a10:fa81:3840::/42",
     "asn": "214382",
     "country_code": "TR",
     "name": "HOSTLAYICI",
@@ -93760,6 +93752,14 @@
     "domain": "netops.com.tr"
   },
   {
+    "network": "2602:feda:b8c::/48",
+    "asn": "200334",
+    "country_code": "TR",
+    "name": "netops-tr",
+    "org": "Alptekin Sunnetci",
+    "domain": "netops.com.tr"
+  },
+  {
     "network": "2a0c:f587:fffe::/48",
     "asn": "200334",
     "country_code": "TR",
@@ -93769,6 +93769,14 @@
   },
   {
     "network": "2a0c:f587:ffff::/48",
+    "asn": "200334",
+    "country_code": "TR",
+    "name": "netops-tr",
+    "org": "Alptekin Sunnetci",
+    "domain": "netops.com.tr"
+  },
+  {
+    "network": "2a0f:6580:104::/48",
     "asn": "200334",
     "country_code": "TR",
     "name": "netops-tr",
@@ -119840,6 +119848,14 @@
     "domain": "teknosa.com"
   },
   {
+    "network": "89.200.219.0/24",
+    "asn": "218095",
+    "country_code": "TR",
+    "name": "akdeniznet33",
+    "org": "Akdeniznet Telekomunikasyon Limited Sirketi",
+    "domain": "akdeniznet.com.tr"
+  },
+  {
     "network": "89.207.12.0/24",
     "asn": "201863",
     "country_code": "TR",
@@ -120625,6 +120641,14 @@
   },
   {
     "network": "90.158.139.0/24",
+    "asn": "9021",
+    "country_code": "TR",
+    "name": "ISNET",
+    "org": "Is Net Elektonik Bilgi Uretim Dagitim Ticaret ve Iletisim Hizmetleri A.S.",
+    "domain": "is.net.tr"
+  },
+  {
+    "network": "90.158.140.0/24",
     "asn": "9021",
     "country_code": "TR",
     "name": "ISNET",
@@ -127325,7 +127349,7 @@
     "country_code": "TR",
     "name": "BTKBTD",
     "org": "Bilgi Teknolojileri ve iletisim Kurumu",
-    "domain": "btk.gov.tr"
+    "domain": "siberguvenlik.gov.tr"
   },
   {
     "network": "185.67.33.0/24",
@@ -127333,7 +127357,7 @@
     "country_code": "TR",
     "name": "BTKBTD",
     "org": "Bilgi Teknolojileri ve iletisim Kurumu",
-    "domain": "btk.gov.tr"
+    "domain": "siberguvenlik.gov.tr"
   },
   {
     "network": "185.67.34.0/24",
@@ -127341,7 +127365,7 @@
     "country_code": "TR",
     "name": "BTKBTD",
     "org": "Bilgi Teknolojileri ve iletisim Kurumu",
-    "domain": "btk.gov.tr"
+    "domain": "siberguvenlik.gov.tr"
   },
   {
     "network": "185.67.35.0/24",
@@ -127349,7 +127373,7 @@
     "country_code": "TR",
     "name": "BTKBTD",
     "org": "Bilgi Teknolojileri ve iletisim Kurumu",
-    "domain": "btk.gov.tr"
+    "domain": "siberguvenlik.gov.tr"
   },
   {
     "network": "185.68.221.0/24",
@@ -130976,22 +131000,6 @@
     "domain": "geoipa.com"
   },
   {
-    "network": "188.132.220.0/24",
-    "asn": "215812",
-    "country_code": "TR",
-    "name": "ENKITECH",
-    "org": "EnkiTech Bilisim Limited Sirketi",
-    "domain": "enkitech.com.tr"
-  },
-  {
-    "network": "193.58.116.0/24",
-    "asn": "215812",
-    "country_code": "TR",
-    "name": "ENKITECH",
-    "org": "EnkiTech Bilisim Limited Sirketi",
-    "domain": "enkitech.com.tr"
-  },
-  {
     "network": "188.132.233.0/24",
     "asn": "215723",
     "country_code": "TR",
@@ -131270,6 +131278,14 @@
     "name": "SanalSantral",
     "org": "SANAL SANTRAL TELEKOMUNIKASYON TICARET ANONIM SIRKETI",
     "domain": "sanalsantral.com.tr"
+  },
+  {
+    "network": "193.58.116.0/24",
+    "asn": "215812",
+    "country_code": "TR",
+    "name": "ENKITECH",
+    "org": "EnkiTech Bilisim Limited Sirketi",
+    "domain": "enkitech.com.tr"
   },
   {
     "network": "193.84.102.0/24",
@@ -132672,23 +132688,7 @@
     "domain": "root.web.tr"
   },
   {
-    "network": "2602:f86f:58::/48",
-    "asn": "218444",
-    "country_code": "TR",
-    "name": "AS218444",
-    "org": "Muhammet Eren Karaman",
-    "domain": "root.web.tr"
-  },
-  {
     "network": "2602:f86f:5b::/48",
-    "asn": "218444",
-    "country_code": "TR",
-    "name": "AS218444",
-    "org": "Muhammet Eren Karaman",
-    "domain": "root.web.tr"
-  },
-  {
-    "network": "2602:f86f:5d::/48",
     "asn": "218444",
     "country_code": "TR",
     "name": "AS218444",
