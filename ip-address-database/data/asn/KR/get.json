@@ -16392,14 +16392,6 @@
     "domain": "kt.com"
   },
   {
-    "network": "210.113.20.128/25",
-    "asn": "4766",
-    "country_code": "KR",
-    "name": "KIXS-AS-KR",
-    "org": "Korea Telecom",
-    "domain": "kt.com"
-  },
-  {
     "network": "210.114.0.0/18",
     "asn": "4766",
     "country_code": "KR",
@@ -38625,14 +38617,6 @@
   },
   {
     "network": "211.34.92.0/24",
-    "asn": "3786",
-    "country_code": "KR",
-    "name": "LGDACOM",
-    "org": "LG DACOM Corporation",
-    "domain": "lguplus.co.kr"
-  },
-  {
-    "network": "211.35.98.0/24",
     "asn": "3786",
     "country_code": "KR",
     "name": "LGDACOM",
@@ -101136,6 +101120,14 @@
     "domain": "eliv.kr"
   },
   {
+    "network": "2a0f:6284:3308::/48",
+    "asn": "135120",
+    "country_code": "KR",
+    "name": "PROJECTELIV-AS-AP",
+    "org": "PROJECT ELIV",
+    "domain": "eliv.kr"
+  },
+  {
     "network": "2a0f:6284:3320::/48",
     "asn": "135120",
     "country_code": "KR",
@@ -101153,6 +101145,14 @@
   },
   {
     "network": "2a0f:6284:3322::/48",
+    "asn": "135120",
+    "country_code": "KR",
+    "name": "PROJECTELIV-AS-AP",
+    "org": "PROJECT ELIV",
+    "domain": "eliv.kr"
+  },
+  {
+    "network": "2a0f:6284:3325::/48",
     "asn": "135120",
     "country_code": "KR",
     "name": "PROJECTELIV-AS-AP",
@@ -122777,6 +122777,14 @@
   },
   {
     "network": "203.227.186.0/24",
+    "asn": "9848",
+    "country_code": "KR",
+    "name": "SejongTelecom-AS-KR",
+    "org": "SEJONG NETWORKS",
+    "domain": "sejongtelecom.net"
+  },
+  {
+    "network": "203.227.188.0/24",
     "asn": "9848",
     "country_code": "KR",
     "name": "SejongTelecom-AS-KR",
@@ -151136,6 +151144,38 @@
     "domain": "yuki.net.uk"
   },
   {
+    "network": "2a06:9f81:3000::/48",
+    "asn": "151349",
+    "country_code": "KR",
+    "name": "YUKI-NET-AS-AP",
+    "org": "Yuki Network Ltd",
+    "domain": "yuki.net.uk"
+  },
+  {
+    "network": "2a06:9f81:3002::/48",
+    "asn": "151349",
+    "country_code": "KR",
+    "name": "YUKI-NET-AS-AP",
+    "org": "Yuki Network Ltd",
+    "domain": "yuki.net.uk"
+  },
+  {
+    "network": "2a06:9f81:3003::/48",
+    "asn": "151349",
+    "country_code": "KR",
+    "name": "YUKI-NET-AS-AP",
+    "org": "Yuki Network Ltd",
+    "domain": "yuki.net.uk"
+  },
+  {
+    "network": "2a06:9f81:3030::/48",
+    "asn": "151349",
+    "country_code": "KR",
+    "name": "YUKI-NET-AS-AP",
+    "org": "Yuki Network Ltd",
+    "domain": "yuki.net.uk"
+  },
+  {
     "network": "2a06:9f81:3044::/48",
     "asn": "151349",
     "country_code": "KR",
@@ -151185,6 +151225,14 @@
   },
   {
     "network": "103.216.231.0/24",
+    "asn": "210528",
+    "country_code": "KR",
+    "name": "Navox",
+    "org": "Navox co.,Ltd",
+    "domain": "navox.kr"
+  },
+  {
+    "network": "119.27.192.0/20",
     "asn": "210528",
     "country_code": "KR",
     "name": "Navox",
@@ -153942,30 +153990,6 @@
     "name": "AS5665-AS-KR",
     "org": "Mirae Asset Life Insurance Co., Ltd",
     "domain": "miraeasset.com"
-  },
-  {
-    "network": "103.175.200.0/23",
-    "asn": "131812",
-    "country_code": "KR",
-    "name": "HUMAXNETWORKS-AS-KR",
-    "org": "Humax Networks, INC.",
-    "domain": "humax-networks.com"
-  },
-  {
-    "network": "221.140.31.0/24",
-    "asn": "131812",
-    "country_code": "KR",
-    "name": "HUMAXNETWORKS-AS-KR",
-    "org": "Humax Networks, INC.",
-    "domain": "humax-networks.com"
-  },
-  {
-    "network": "2400:3460::/32",
-    "asn": "131812",
-    "country_code": "KR",
-    "name": "HUMAXNETWORKS-AS-KR",
-    "org": "Humax Networks, INC.",
-    "domain": "humax-networks.com"
   },
   {
     "network": "103.194.252.0/24",
@@ -161952,6 +161976,14 @@
     "domain": "signgate.com"
   },
   {
+    "network": "211.35.98.0/24",
+    "asn": "9643",
+    "country_code": "KR",
+    "name": "SIGNGATE-AS",
+    "org": "KICA",
+    "domain": "signgate.com"
+  },
+  {
     "network": "114.202.134.0/24",
     "asn": "55632",
     "country_code": "KR",
@@ -168528,278 +168560,6 @@
     "domain": "korea.kr"
   },
   {
-    "network": "124.20.0.0/19",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.0.0/22",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.4.0/22",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.8.0/22",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.12.0/22",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.16.0/22",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.20.0/22",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.24.0/22",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.28.0/22",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.112.0/20",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.112.0/22",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.116.0/22",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.120.0/22",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.124.0/22",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.224.0/20",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.224.0/22",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.228.0/22",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.232.0/22",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.20.236.0/22",
-    "asn": "55595",
-    "country_code": "KR",
-    "name": "AIAKR-AS-KR",
-    "org": "American International Assurance Company Korea",
-    "domain": "aia.com"
-  },
-  {
-    "network": "124.21.64.0/20",
-    "asn": "9687",
-    "country_code": "KR",
-    "name": "ICU-AS",
-    "org": "Korea Advanced Institute of Science and Technology",
-    "domain": "kaist.ac.kr"
-  },
-  {
-    "network": "124.21.64.0/22",
-    "asn": "9687",
-    "country_code": "KR",
-    "name": "ICU-AS",
-    "org": "Korea Advanced Institute of Science and Technology",
-    "domain": "kaist.ac.kr"
-  },
-  {
-    "network": "124.21.68.0/22",
-    "asn": "9687",
-    "country_code": "KR",
-    "name": "ICU-AS",
-    "org": "Korea Advanced Institute of Science and Technology",
-    "domain": "kaist.ac.kr"
-  },
-  {
-    "network": "124.21.72.0/22",
-    "asn": "9687",
-    "country_code": "KR",
-    "name": "ICU-AS",
-    "org": "Korea Advanced Institute of Science and Technology",
-    "domain": "kaist.ac.kr"
-  },
-  {
-    "network": "124.21.76.0/22",
-    "asn": "9687",
-    "country_code": "KR",
-    "name": "ICU-AS",
-    "org": "Korea Advanced Institute of Science and Technology",
-    "domain": "kaist.ac.kr"
-  },
-  {
-    "network": "124.21.128.0/20",
-    "asn": "9687",
-    "country_code": "KR",
-    "name": "ICU-AS",
-    "org": "Korea Advanced Institute of Science and Technology",
-    "domain": "kaist.ac.kr"
-  },
-  {
-    "network": "124.21.128.0/22",
-    "asn": "9687",
-    "country_code": "KR",
-    "name": "ICU-AS",
-    "org": "Korea Advanced Institute of Science and Technology",
-    "domain": "kaist.ac.kr"
-  },
-  {
-    "network": "124.21.132.0/22",
-    "asn": "9687",
-    "country_code": "KR",
-    "name": "ICU-AS",
-    "org": "Korea Advanced Institute of Science and Technology",
-    "domain": "kaist.ac.kr"
-  },
-  {
-    "network": "124.21.136.0/22",
-    "asn": "9687",
-    "country_code": "KR",
-    "name": "ICU-AS",
-    "org": "Korea Advanced Institute of Science and Technology",
-    "domain": "kaist.ac.kr"
-  },
-  {
-    "network": "124.21.140.0/22",
-    "asn": "9687",
-    "country_code": "KR",
-    "name": "ICU-AS",
-    "org": "Korea Advanced Institute of Science and Technology",
-    "domain": "kaist.ac.kr"
-  },
-  {
-    "network": "124.21.192.0/20",
-    "asn": "9687",
-    "country_code": "KR",
-    "name": "ICU-AS",
-    "org": "Korea Advanced Institute of Science and Technology",
-    "domain": "kaist.ac.kr"
-  },
-  {
-    "network": "124.21.192.0/22",
-    "asn": "9687",
-    "country_code": "KR",
-    "name": "ICU-AS",
-    "org": "Korea Advanced Institute of Science and Technology",
-    "domain": "kaist.ac.kr"
-  },
-  {
-    "network": "124.21.196.0/22",
-    "asn": "9687",
-    "country_code": "KR",
-    "name": "ICU-AS",
-    "org": "Korea Advanced Institute of Science and Technology",
-    "domain": "kaist.ac.kr"
-  },
-  {
-    "network": "124.21.200.0/22",
-    "asn": "9687",
-    "country_code": "KR",
-    "name": "ICU-AS",
-    "org": "Korea Advanced Institute of Science and Technology",
-    "domain": "kaist.ac.kr"
-  },
-  {
-    "network": "124.21.204.0/22",
-    "asn": "9687",
-    "country_code": "KR",
-    "name": "ICU-AS",
-    "org": "Korea Advanced Institute of Science and Technology",
-    "domain": "kaist.ac.kr"
-  },
-  {
     "network": "124.111.246.0/24",
     "asn": "9759",
     "country_code": "KR",
@@ -171952,30 +171712,6 @@
     "domain": "webzen.com"
   },
   {
-    "network": "142.248.230.0/24",
-    "asn": "201666",
-    "country_code": "KR",
-    "name": "YSSOFT",
-    "org": "Yoonsu Son trading as YSSOFT",
-    "domain": "ys-soft.kr"
-  },
-  {
-    "network": "2a06:9801:3a00::/48",
-    "asn": "201666",
-    "country_code": "KR",
-    "name": "YSSOFT",
-    "org": "Yoonsu Son trading as YSSOFT",
-    "domain": "ys-soft.kr"
-  },
-  {
-    "network": "2a06:9801:3a10::/48",
-    "asn": "201666",
-    "country_code": "KR",
-    "name": "YSSOFT",
-    "org": "Yoonsu Son trading as YSSOFT",
-    "domain": "ys-soft.kr"
-  },
-  {
     "network": "142.249.57.0/24",
     "asn": "206439",
     "country_code": "KR",
@@ -173301,7 +173037,7 @@
     "country_code": "KR",
     "name": "MOACKCOLTD-AS-AP",
     "org": "MOACK.Co.LTD",
-    "domain": "xdpcloud.top"
+    "domain": "anycast.ai"
   },
   {
     "network": "157.197.127.0/24",
@@ -187824,6 +187560,38 @@
     "domain": "kibo.or.kr"
   },
   {
+    "network": "211.39.208.0/24",
+    "asn": "38704",
+    "country_code": "KR",
+    "name": "IDISPOWERTEL-AS-KR",
+    "org": "IDIS powertel",
+    "domain": "idispt.com"
+  },
+  {
+    "network": "211.47.58.0/24",
+    "asn": "38704",
+    "country_code": "KR",
+    "name": "IDISPOWERTEL-AS-KR",
+    "org": "IDIS powertel",
+    "domain": "idispt.com"
+  },
+  {
+    "network": "211.188.7.0/24",
+    "asn": "38704",
+    "country_code": "KR",
+    "name": "IDISPOWERTEL-AS-KR",
+    "org": "IDIS powertel",
+    "domain": "idispt.com"
+  },
+  {
+    "network": "211.188.11.0/24",
+    "asn": "38704",
+    "country_code": "KR",
+    "name": "IDISPOWERTEL-AS-KR",
+    "org": "IDIS powertel",
+    "domain": "idispt.com"
+  },
+  {
     "network": "211.42.48.0/24",
     "asn": "18027",
     "country_code": "KR",
@@ -189750,6 +189518,22 @@
     "name": "MIRSEO-NETWORK",
     "org": "JUNHYEOK SEO",
     "domain": "artsnoa.com"
+  },
+  {
+    "network": "2a06:9801:3a00::/48",
+    "asn": "201666",
+    "country_code": "KR",
+    "name": "YSSOFT",
+    "org": "Yoonsu Son trading as YSSOFT",
+    "domain": "ys-soft.kr"
+  },
+  {
+    "network": "2a06:9801:3a10::/48",
+    "asn": "201666",
+    "country_code": "KR",
+    "name": "YSSOFT",
+    "org": "Yoonsu Son trading as YSSOFT",
+    "domain": "ys-soft.kr"
   },
   {
     "network": "2a06:a005:10b0::/44",
