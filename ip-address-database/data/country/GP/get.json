@@ -168,7 +168,19 @@
     "country_name": "Guadeloupe"
   },
   {
-    "network": "81.248.128.0/20",
+    "network": "81.248.128.0/24",
+    "continent_code": "NA",
+    "country_code": "GP",
+    "country_name": "Guadeloupe"
+  },
+  {
+    "network": "81.248.132.0/22",
+    "continent_code": "NA",
+    "country_code": "GP",
+    "country_name": "Guadeloupe"
+  },
+  {
+    "network": "81.248.136.0/21",
     "continent_code": "NA",
     "country_code": "GP",
     "country_name": "Guadeloupe"
@@ -348,6 +360,12 @@
     "country_name": "Guadeloupe"
   },
   {
+    "network": "92.49.92.0/22",
+    "continent_code": "NA",
+    "country_code": "GP",
+    "country_name": "Guadeloupe"
+  },
+  {
     "network": "92.49.100.192/28",
     "continent_code": "NA",
     "country_code": "GP",
@@ -468,7 +486,7 @@
     "country_name": "Guadeloupe"
   },
   {
-    "network": "93.176.48.0/24",
+    "network": "93.176.48.0/26",
     "continent_code": "NA",
     "country_code": "GP",
     "country_name": "Guadeloupe"
@@ -732,6 +750,12 @@
     "country_name": "Guadeloupe"
   },
   {
+    "network": "109.62.98.0/23",
+    "continent_code": "NA",
+    "country_code": "GP",
+    "country_name": "Guadeloupe"
+  },
+  {
     "network": "109.203.234.56/30",
     "continent_code": "NA",
     "country_code": "GP",
@@ -925,18 +949,6 @@
   },
   {
     "network": "188.115.117.128/25",
-    "continent_code": "NA",
-    "country_code": "GP",
-    "country_name": "Guadeloupe"
-  },
-  {
-    "network": "188.115.121.0/24",
-    "continent_code": "NA",
-    "country_code": "GP",
-    "country_name": "Guadeloupe"
-  },
-  {
-    "network": "188.115.123.0/24",
     "continent_code": "NA",
     "country_code": "GP",
     "country_name": "Guadeloupe"
@@ -1188,19 +1200,13 @@
     "country_name": "Guadeloupe"
   },
   {
-    "network": "2a01:cb20:4140::/42",
+    "network": "2a01:cb20:4100::/41",
     "continent_code": "NA",
     "country_code": "GP",
     "country_name": "Guadeloupe"
   },
   {
     "network": "2a01:cb20:40c0::/43",
-    "continent_code": "NA",
-    "country_code": "GP",
-    "country_name": "Guadeloupe"
-  },
-  {
-    "network": "2a01:cb20:4120::/43",
     "continent_code": "NA",
     "country_code": "GP",
     "country_name": "Guadeloupe"
@@ -1242,13 +1248,13 @@
     "country_name": "Guadeloupe"
   },
   {
-    "network": "2a01:cb20:4100::/44",
+    "network": "2a01:cb20:4180::/44",
     "continent_code": "NA",
     "country_code": "GP",
     "country_name": "Guadeloupe"
   },
   {
-    "network": "2a01:cb20:4180::/44",
+    "network": "2a01:cb20:4230::/44",
     "continent_code": "NA",
     "country_code": "GP",
     "country_name": "Guadeloupe"
@@ -1284,13 +1290,13 @@
     "country_name": "Guadeloupe"
   },
   {
-    "network": "2a01:cb20:4118::/45",
+    "network": "2a01:cb20:4190::/45",
     "continent_code": "NA",
     "country_code": "GP",
     "country_name": "Guadeloupe"
   },
   {
-    "network": "2a01:cb20:4190::/45",
+    "network": "2a01:cb20:4208::/45",
     "continent_code": "NA",
     "country_code": "GP",
     "country_name": "Guadeloupe"
@@ -1362,12 +1368,6 @@
     "country_name": "Guadeloupe"
   },
   {
-    "network": "2a01:cb20:4110::/46",
-    "continent_code": "NA",
-    "country_code": "GP",
-    "country_name": "Guadeloupe"
-  },
-  {
     "network": "2a01:cb20:419c::/46",
     "continent_code": "NA",
     "country_code": "GP",
@@ -1380,13 +1380,19 @@
     "country_name": "Guadeloupe"
   },
   {
-    "network": "2a01:cb20:4208::/46",
+    "network": "2a01:cb20:4214::/46",
     "continent_code": "NA",
     "country_code": "GP",
     "country_name": "Guadeloupe"
   },
   {
-    "network": "2a01:cb20:4214::/46",
+    "network": "2a01:cb20:4220::/46",
+    "continent_code": "NA",
+    "country_code": "GP",
+    "country_name": "Guadeloupe"
+  },
+  {
+    "network": "2a01:cb20:422c::/46",
     "continent_code": "NA",
     "country_code": "GP",
     "country_name": "Guadeloupe"
@@ -1410,12 +1416,6 @@
     "country_name": "Guadeloupe"
   },
   {
-    "network": "2a01:cb20:4114::/47",
-    "continent_code": "NA",
-    "country_code": "GP",
-    "country_name": "Guadeloupe"
-  },
-  {
     "network": "2a01:cb20:419a::/47",
     "continent_code": "NA",
     "country_code": "GP",
@@ -1429,12 +1429,6 @@
   },
   {
     "network": "2a01:cb20:4210::/47",
-    "continent_code": "NA",
-    "country_code": "GP",
-    "country_name": "Guadeloupe"
-  },
-  {
-    "network": "2a01:cb20:4222::/47",
     "continent_code": "NA",
     "country_code": "GP",
     "country_name": "Guadeloupe"
@@ -1525,12 +1519,6 @@
   },
   {
     "network": "2a01:cb20:4213::/48",
-    "continent_code": "NA",
-    "country_code": "GP",
-    "country_name": "Guadeloupe"
-  },
-  {
-    "network": "2a01:cb20:4221::/48",
     "continent_code": "NA",
     "country_code": "GP",
     "country_name": "Guadeloupe"

@@ -16160,22 +16160,6 @@
     "domain": "daknob.net"
   },
   {
-    "network": "147.189.221.0/24",
-    "asn": "210312",
-    "country_code": "GR",
-    "name": "BGP-CLOCK",
-    "org": "Antonios A. Chariton",
-    "domain": "daknob.net"
-  },
-  {
-    "network": "2a0d:3dc1:cc0c::/48",
-    "asn": "210312",
-    "country_code": "GR",
-    "name": "BGP-CLOCK",
-    "org": "Antonios A. Chariton",
-    "domain": "daknob.net"
-  },
-  {
     "network": "150.140.0.0/17",
     "asn": "6744",
     "country_code": "GR",
@@ -17129,14 +17113,6 @@
   },
   {
     "network": "213.140.148.0/24",
-    "asn": "15544",
-    "country_code": "GR",
-    "name": "DATAWAYS",
-    "org": "Dataways S.A.",
-    "domain": "dataways.gr"
-  },
-  {
-    "network": "2a02:2298::/36",
     "asn": "15544",
     "country_code": "GR",
     "name": "DATAWAYS",
@@ -19286,5 +19262,13 @@
     "name": "SPANAGIOT",
     "org": "Spyridon Rafail Panagiotopoulos",
     "domain": "spanagiot.gr"
+  },
+  {
+    "network": "2a0d:3dc1:cc9c::/48",
+    "asn": "210312",
+    "country_code": "GR",
+    "name": "BGP-CLOCK",
+    "org": "Antonios A. Chariton",
+    "domain": "daknob.net"
   }
 ]
