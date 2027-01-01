@@ -33704,14 +33704,6 @@
     "domain": "tpgtelecom.com.au"
   },
   {
-    "network": "203.2.199.0/24",
-    "asn": "7545",
-    "country_code": "AU",
-    "name": "TPG-INTERNET-AP",
-    "org": "TPG Internet Pty Ltd",
-    "domain": "tpgtelecom.com.au"
-  },
-  {
     "network": "203.3.69.0/24",
     "asn": "7545",
     "country_code": "AU",
@@ -113768,6 +113760,14 @@
     "domain": "protonmail.com"
   },
   {
+    "network": "2a06:a004:ff04::/48",
+    "asn": "214344",
+    "country_code": "AU",
+    "name": "Hanxun-Xu",
+    "org": "Hanxun Xu",
+    "domain": "protonmail.com"
+  },
+  {
     "network": "2a0f:9400:611b::/48",
     "asn": "214344",
     "country_code": "AU",
@@ -116480,6 +116480,14 @@
     "domain": "vodafone.com.au"
   },
   {
+    "network": "120.16.56.0/21",
+    "asn": "133612",
+    "country_code": "AU",
+    "name": "VODAFONE-AS-AP",
+    "org": "Vodafone Australia Pty Ltd",
+    "domain": "vodafone.com.au"
+  },
+  {
     "network": "120.16.64.0/20",
     "asn": "133612",
     "country_code": "AU",
@@ -116656,6 +116664,14 @@
     "domain": "vodafone.com.au"
   },
   {
+    "network": "120.16.216.0/21",
+    "asn": "133612",
+    "country_code": "AU",
+    "name": "VODAFONE-AS-AP",
+    "org": "Vodafone Australia Pty Ltd",
+    "domain": "vodafone.com.au"
+  },
+  {
     "network": "120.16.224.0/20",
     "asn": "133612",
     "country_code": "AU",
@@ -116665,14 +116681,6 @@
   },
   {
     "network": "120.16.224.0/21",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.16.232.0/21",
     "asn": "133612",
     "country_code": "AU",
     "name": "VODAFONE-AS-AP",
@@ -122816,7 +122824,7 @@
     "domain": ""
   },
   {
-    "network": "103.0.137.0/24",
+    "network": "103.0.140.0/24",
     "asn": "131074",
     "country_code": "AU",
     "name": "APNIC-JP-RD",
@@ -132176,6 +132184,14 @@
     "domain": "hawknetlabs.au"
   },
   {
+    "network": "160.187.125.0/24",
+    "asn": "153346",
+    "country_code": "AU",
+    "name": "HAWKNET-AS-AP",
+    "org": "HawkNet Labs Pty Ltd",
+    "domain": "hawknetlabs.au"
+  },
+  {
     "network": "2001:df4:514c::/46",
     "asn": "153346",
     "country_code": "AU",
@@ -134686,70 +134702,6 @@
     "name": "PTS-AS-AP",
     "org": "PREMIER TECHNOLOGY SOLUTIONS PTY LTD",
     "domain": "premiertech.com.au"
-  },
-  {
-    "network": "103.77.144.0/23",
-    "asn": "4851",
-    "country_code": "AU",
-    "name": "HOSTNETWORKS-AS-AU-AP",
-    "org": "HOST NETWORKS",
-    "domain": "hostnetworks.com.au"
-  },
-  {
-    "network": "103.77.146.0/23",
-    "asn": "4851",
-    "country_code": "AU",
-    "name": "HOSTNETWORKS-AS-AU-AP",
-    "org": "HOST NETWORKS",
-    "domain": "hostnetworks.com.au"
-  },
-  {
-    "network": "103.196.148.0/22",
-    "asn": "4851",
-    "country_code": "AU",
-    "name": "HOSTNETWORKS-AS-AU-AP",
-    "org": "HOST NETWORKS",
-    "domain": "hostnetworks.com.au"
-  },
-  {
-    "network": "117.120.40.0/21",
-    "asn": "4851",
-    "country_code": "AU",
-    "name": "HOSTNETWORKS-AS-AU-AP",
-    "org": "HOST NETWORKS",
-    "domain": "hostnetworks.com.au"
-  },
-  {
-    "network": "119.148.64.0/19",
-    "asn": "4851",
-    "country_code": "AU",
-    "name": "HOSTNETWORKS-AS-AU-AP",
-    "org": "HOST NETWORKS",
-    "domain": "hostnetworks.com.au"
-  },
-  {
-    "network": "202.174.96.0/20",
-    "asn": "4851",
-    "country_code": "AU",
-    "name": "HOSTNETWORKS-AS-AU-AP",
-    "org": "HOST NETWORKS",
-    "domain": "hostnetworks.com.au"
-  },
-  {
-    "network": "2402:e400::/32",
-    "asn": "4851",
-    "country_code": "AU",
-    "name": "HOSTNETWORKS-AS-AU-AP",
-    "org": "HOST NETWORKS",
-    "domain": "hostnetworks.com.au"
-  },
-  {
-    "network": "2402:f280::/32",
-    "asn": "4851",
-    "country_code": "AU",
-    "name": "HOSTNETWORKS-AS-AU-AP",
-    "org": "HOST NETWORKS",
-    "domain": "hostnetworks.com.au"
   },
   {
     "network": "103.77.180.0/23",
@@ -145152,6 +145104,22 @@
     "domain": "asntelecom.com.au"
   },
   {
+    "network": "103.189.180.0/23",
+    "asn": "9332",
+    "country_code": "AU",
+    "name": "WANNAN-AS-AP",
+    "org": "Wannan Trading Pty Ltd",
+    "domain": "wannantrading.online"
+  },
+  {
+    "network": "2001:df0:d640::/48",
+    "asn": "9332",
+    "country_code": "AU",
+    "name": "WANNAN-AS-AP",
+    "org": "Wannan Trading Pty Ltd",
+    "domain": "wannantrading.online"
+  },
+  {
     "network": "103.189.240.0/23",
     "asn": "149874",
     "country_code": "AU",
@@ -148265,6 +148233,22 @@
   },
   {
     "network": "2401:2060:b005::/48",
+    "asn": "24381",
+    "country_code": "AU",
+    "name": "BGPE-AS",
+    "org": "Infininet Global Pty Ltd",
+    "domain": "ixfabric.net"
+  },
+  {
+    "network": "2401:2060:b010::/48",
+    "asn": "24381",
+    "country_code": "AU",
+    "name": "BGPE-AS",
+    "org": "Infininet Global Pty Ltd",
+    "domain": "ixfabric.net"
+  },
+  {
+    "network": "2401:2060:b011::/48",
     "asn": "24381",
     "country_code": "AU",
     "name": "BGPE-AS",

@@ -1248,14 +1248,6 @@
     "domain": "stc.com.sa"
   },
   {
-    "network": "2.91.131.0/24",
-    "asn": "25019",
-    "country_code": "SA",
-    "name": "SAUDINETSTC-AS",
-    "org": "Saudi Telecom Company JSC",
-    "domain": "stc.com.sa"
-  },
-  {
     "network": "2.91.134.0/24",
     "asn": "25019",
     "country_code": "SA",
@@ -1553,6 +1545,14 @@
   },
   {
     "network": "9.165.7.0/24",
+    "asn": "25019",
+    "country_code": "SA",
+    "name": "SAUDINETSTC-AS",
+    "org": "Saudi Telecom Company JSC",
+    "domain": "stc.com.sa"
+  },
+  {
+    "network": "9.165.10.0/24",
     "asn": "25019",
     "country_code": "SA",
     "name": "SAUDINETSTC-AS",
@@ -3401,14 +3401,6 @@
   },
   {
     "network": "37.107.170.0/24",
-    "asn": "25019",
-    "country_code": "SA",
-    "name": "SAUDINETSTC-AS",
-    "org": "Saudi Telecom Company JSC",
-    "domain": "stc.com.sa"
-  },
-  {
-    "network": "37.107.171.0/24",
     "asn": "25019",
     "country_code": "SA",
     "name": "SAUDINETSTC-AS",
@@ -9152,14 +9144,6 @@
     "domain": "stc.com.sa"
   },
   {
-    "network": "94.99.131.0/24",
-    "asn": "25019",
-    "country_code": "SA",
-    "name": "SAUDINETSTC-AS",
-    "org": "Saudi Telecom Company JSC",
-    "domain": "stc.com.sa"
-  },
-  {
     "network": "94.99.134.0/24",
     "asn": "25019",
     "country_code": "SA",
@@ -9169,6 +9153,14 @@
   },
   {
     "network": "94.99.136.0/24",
+    "asn": "25019",
+    "country_code": "SA",
+    "name": "SAUDINETSTC-AS",
+    "org": "Saudi Telecom Company JSC",
+    "domain": "stc.com.sa"
+  },
+  {
+    "network": "94.99.139.0/24",
     "asn": "25019",
     "country_code": "SA",
     "name": "SAUDINETSTC-AS",
@@ -17560,7 +17552,15 @@
     "domain": "stc.com.sa"
   },
   {
-    "network": "2001:16a2:be30::/48",
+    "network": "2001:16a2:be3c::/48",
+    "asn": "25019",
+    "country_code": "SA",
+    "name": "SAUDINETSTC-AS",
+    "org": "Saudi Telecom Company JSC",
+    "domain": "stc.com.sa"
+  },
+  {
+    "network": "2001:16a2:be3d::/48",
     "asn": "25019",
     "country_code": "SA",
     "name": "SAUDINETSTC-AS",
@@ -95424,6 +95424,14 @@
     "domain": "mobily.com.sa"
   },
   {
+    "network": "178.73.104.0/22",
+    "asn": "35819",
+    "country_code": "SA",
+    "name": "Mobily-AS",
+    "org": "Etihad Etisalat, a joint stock company",
+    "domain": "mobily.com.sa"
+  },
+  {
     "network": "178.73.108.0/22",
     "asn": "35819",
     "country_code": "SA",
@@ -98369,6 +98377,14 @@
   },
   {
     "network": "2a02:9b0:41b6::/48",
+    "asn": "35819",
+    "country_code": "SA",
+    "name": "Mobily-AS",
+    "org": "Etihad Etisalat, a joint stock company",
+    "domain": "mobily.com.sa"
+  },
+  {
+    "network": "2a02:9b0:41b8::/48",
     "asn": "35819",
     "country_code": "SA",
     "name": "Mobily-AS",
@@ -103049,6 +103065,14 @@
   },
   {
     "network": "188.248.20.0/24",
+    "asn": "48695",
+    "country_code": "SA",
+    "name": "ATHEEB-AS",
+    "org": "Etihad GO Company For communications",
+    "domain": "go.com.sa"
+  },
+  {
+    "network": "188.248.64.0/24",
     "asn": "48695",
     "country_code": "SA",
     "name": "ATHEEB-AS",
@@ -125384,6 +125408,54 @@
     "domain": "cyberia.net.sa"
   },
   {
+    "network": "80.46.157.0/24",
+    "asn": "215442",
+    "country_code": "SA",
+    "name": "neveltech",
+    "org": "Al-marhalla Al-taliya Information Technology Holding Company Ltd",
+    "domain": "neveltech.sa"
+  },
+  {
+    "network": "93.114.193.0/24",
+    "asn": "215442",
+    "country_code": "SA",
+    "name": "neveltech",
+    "org": "Al-marhalla Al-taliya Information Technology Holding Company Ltd",
+    "domain": "neveltech.sa"
+  },
+  {
+    "network": "158.173.64.0/24",
+    "asn": "215442",
+    "country_code": "SA",
+    "name": "neveltech",
+    "org": "Al-marhalla Al-taliya Information Technology Holding Company Ltd",
+    "domain": "neveltech.sa"
+  },
+  {
+    "network": "194.76.134.0/24",
+    "asn": "215442",
+    "country_code": "SA",
+    "name": "neveltech",
+    "org": "Al-marhalla Al-taliya Information Technology Holding Company Ltd",
+    "domain": "neveltech.sa"
+  },
+  {
+    "network": "194.187.254.0/24",
+    "asn": "215442",
+    "country_code": "SA",
+    "name": "neveltech",
+    "org": "Al-marhalla Al-taliya Information Technology Holding Company Ltd",
+    "domain": "neveltech.sa"
+  },
+  {
+    "network": "2a14:b40::/29",
+    "asn": "215442",
+    "country_code": "SA",
+    "name": "neveltech",
+    "org": "Al-marhalla Al-taliya Information Technology Holding Company Ltd",
+    "domain": "neveltech.sa"
+  },
+  {
     "network": "80.240.64.0/24",
     "asn": "41810",
     "country_code": "SA",
@@ -129702,46 +129774,6 @@
     "name": "SAMA-AS",
     "org": "Saudi Central Bank (SAMA)",
     "domain": "sama.gov.sa"
-  },
-  {
-    "network": "93.114.193.0/24",
-    "asn": "215442",
-    "country_code": "SA",
-    "name": "neveltech",
-    "org": "Al-marhalla Al-taliya Information Technology Holding Company Ltd",
-    "domain": "neveltech.sa"
-  },
-  {
-    "network": "158.173.64.0/24",
-    "asn": "215442",
-    "country_code": "SA",
-    "name": "neveltech",
-    "org": "Al-marhalla Al-taliya Information Technology Holding Company Ltd",
-    "domain": "neveltech.sa"
-  },
-  {
-    "network": "194.76.134.0/24",
-    "asn": "215442",
-    "country_code": "SA",
-    "name": "neveltech",
-    "org": "Al-marhalla Al-taliya Information Technology Holding Company Ltd",
-    "domain": "neveltech.sa"
-  },
-  {
-    "network": "194.187.254.0/24",
-    "asn": "215442",
-    "country_code": "SA",
-    "name": "neveltech",
-    "org": "Al-marhalla Al-taliya Information Technology Holding Company Ltd",
-    "domain": "neveltech.sa"
-  },
-  {
-    "network": "2a14:b40::/29",
-    "asn": "215442",
-    "country_code": "SA",
-    "name": "neveltech",
-    "org": "Al-marhalla Al-taliya Information Technology Holding Company Ltd",
-    "domain": "neveltech.sa"
   },
   {
     "network": "93.191.108.0/24",
