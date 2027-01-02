@@ -27672,14 +27672,6 @@
     "domain": "tatacommunications.com"
   },
   {
-    "network": "115.114.16.0/22",
-    "asn": "4755",
-    "country_code": "IN",
-    "name": "TATACOMM-AS",
-    "org": "Tata Communications Limited",
-    "domain": "tatacommunications.com"
-  },
-  {
     "network": "115.114.26.0/23",
     "asn": "4755",
     "country_code": "IN",
@@ -214448,6 +214440,14 @@
     "domain": "nkn.in"
   },
   {
+    "network": "2405:8a00:20e0::/48",
+    "asn": "55824",
+    "country_code": "IN",
+    "name": "NKN-CORE-NW",
+    "org": "National Knowledge Network",
+    "domain": "nkn.in"
+  },
+  {
     "network": "2405:8a00:20e1::/48",
     "asn": "55824",
     "country_code": "IN",
@@ -216657,6 +216657,14 @@
   },
   {
     "network": "2001:4408:6200::/40",
+    "asn": "4758",
+    "country_code": "IN",
+    "name": "NICNET-VSNL-BOARDER-AP",
+    "org": "National Informatics Centre",
+    "domain": "www.nic.in"
+  },
+  {
+    "network": "2001:4408:6200::/48",
     "asn": "4758",
     "country_code": "IN",
     "name": "NICNET-VSNL-BOARDER-AP",
@@ -219904,30 +219912,6 @@
     "domain": "onebroadband.in"
   },
   {
-    "network": "103.10.224.0/24",
-    "asn": "17665",
-    "country_code": "IN",
-    "name": "ONEBROADBAND",
-    "org": "ONEOTT INTERTAINMENT LIMITED",
-    "domain": "onebroadband.in"
-  },
-  {
-    "network": "103.10.225.0/24",
-    "asn": "17665",
-    "country_code": "IN",
-    "name": "ONEBROADBAND",
-    "org": "ONEOTT INTERTAINMENT LIMITED",
-    "domain": "onebroadband.in"
-  },
-  {
-    "network": "103.10.226.0/24",
-    "asn": "17665",
-    "country_code": "IN",
-    "name": "ONEBROADBAND",
-    "org": "ONEOTT INTERTAINMENT LIMITED",
-    "domain": "onebroadband.in"
-  },
-  {
     "network": "103.10.227.0/24",
     "asn": "17665",
     "country_code": "IN",
@@ -219977,14 +219961,6 @@
   },
   {
     "network": "103.38.131.0/24",
-    "asn": "17665",
-    "country_code": "IN",
-    "name": "ONEBROADBAND",
-    "org": "ONEOTT INTERTAINMENT LIMITED",
-    "domain": "onebroadband.in"
-  },
-  {
-    "network": "103.44.104.0/24",
     "asn": "17665",
     "country_code": "IN",
     "name": "ONEBROADBAND",
@@ -240160,14 +240136,6 @@
     "domain": "railtelindia.com"
   },
   {
-    "network": "139.5.8.0/24",
-    "asn": "24186",
-    "country_code": "IN",
-    "name": "RAILTEL-AS-IN",
-    "org": "RailTel Corporation of India Ltd.",
-    "domain": "railtelindia.com"
-  },
-  {
     "network": "139.5.9.0/24",
     "asn": "24186",
     "country_code": "IN",
@@ -242376,6 +242344,14 @@
     "domain": "railtelindia.com"
   },
   {
+    "network": "2401:b200:2026::/48",
+    "asn": "24186",
+    "country_code": "IN",
+    "name": "RAILTEL-AS-IN",
+    "org": "RailTel Corporation of India Ltd.",
+    "domain": "railtelindia.com"
+  },
+  {
     "network": "2401:b200:2028::/48",
     "asn": "24186",
     "country_code": "IN",
@@ -242936,6 +242912,14 @@
     "domain": "linknetbroadband.com"
   },
   {
+    "network": "107.148.104.0/24",
+    "asn": "134871",
+    "country_code": "IN",
+    "name": "LINKNET-AS",
+    "org": "LinkNet Broadband Pvt Ltd",
+    "domain": "linknetbroadband.com"
+  },
+  {
     "network": "145.79.180.0/24",
     "asn": "134871",
     "country_code": "IN",
@@ -242960,7 +242944,23 @@
     "domain": "linknetbroadband.com"
   },
   {
+    "network": "167.148.249.0/24",
+    "asn": "134871",
+    "country_code": "IN",
+    "name": "LINKNET-AS",
+    "org": "LinkNet Broadband Pvt Ltd",
+    "domain": "linknetbroadband.com"
+  },
+  {
     "network": "178.83.116.0/24",
+    "asn": "134871",
+    "country_code": "IN",
+    "name": "LINKNET-AS",
+    "org": "LinkNet Broadband Pvt Ltd",
+    "domain": "linknetbroadband.com"
+  },
+  {
+    "network": "187.55.31.0/24",
     "asn": "134871",
     "country_code": "IN",
     "name": "LINKNET-AS",
@@ -285817,6 +285817,14 @@
   },
   {
     "network": "2401:4900:519b::/48",
+    "asn": "45609",
+    "country_code": "IN",
+    "name": "BHARTI-MOBILITY-AS-AP",
+    "org": "Bharti Airtel Limited",
+    "domain": ""
+  },
+  {
+    "network": "2401:4900:519c::/48",
     "asn": "45609",
     "country_code": "IN",
     "name": "BHARTI-MOBILITY-AS-AP",
@@ -329000,6 +329008,22 @@
     "domain": "infotelconnect.com"
   },
   {
+    "network": "27.255.224.0/21",
+    "asn": "17917",
+    "country_code": "IN",
+    "name": "QTLTELECOM-AS-AP",
+    "org": "Quadrant Televentures Limited",
+    "domain": "infotelconnect.com"
+  },
+  {
+    "network": "27.255.232.0/21",
+    "asn": "17917",
+    "country_code": "IN",
+    "name": "QTLTELECOM-AS-AP",
+    "org": "Quadrant Televentures Limited",
+    "domain": "infotelconnect.com"
+  },
+  {
     "network": "27.255.240.0/21",
     "asn": "17917",
     "country_code": "IN",
@@ -332376,6 +332400,14 @@
     "domain": "nixi.in"
   },
   {
+    "network": "186.241.178.0/24",
+    "asn": "147281",
+    "country_code": "IN",
+    "name": "LUCKYNET-AS-IN",
+    "org": "NIXI",
+    "domain": "nixi.in"
+  },
+  {
     "network": "189.12.177.0/24",
     "asn": "147281",
     "country_code": "IN",
@@ -332536,6 +332568,14 @@
     "domain": "joycloud.services"
   },
   {
+    "network": "161.248.219.0/24",
+    "asn": "152565",
+    "country_code": "IN",
+    "name": "JOYSVC-AS-IN",
+    "org": "NIXI",
+    "domain": "joycloud.services"
+  },
+  {
     "network": "163.61.38.0/23",
     "asn": "152565",
     "country_code": "IN",
@@ -332654,6 +332694,46 @@
     "name": "JOYSVC-AS-IN",
     "org": "NIXI",
     "domain": "joycloud.services"
+  },
+  {
+    "network": "31.43.165.0/24",
+    "asn": "197612",
+    "country_code": "IN",
+    "name": "UltraVM",
+    "org": "Sarika Srivastava trading as UltraVM",
+    "domain": "ultravm.in"
+  },
+  {
+    "network": "109.122.42.0/24",
+    "asn": "197612",
+    "country_code": "IN",
+    "name": "UltraVM",
+    "org": "Sarika Srivastava trading as UltraVM",
+    "domain": "ultravm.in"
+  },
+  {
+    "network": "135.126.59.0/24",
+    "asn": "197612",
+    "country_code": "IN",
+    "name": "UltraVM",
+    "org": "Sarika Srivastava trading as UltraVM",
+    "domain": "ultravm.in"
+  },
+  {
+    "network": "189.31.215.0/24",
+    "asn": "197612",
+    "country_code": "IN",
+    "name": "UltraVM",
+    "org": "Sarika Srivastava trading as UltraVM",
+    "domain": "ultravm.in"
+  },
+  {
+    "network": "2a06:9801:2f5::/48",
+    "asn": "197612",
+    "country_code": "IN",
+    "name": "UltraVM",
+    "org": "Sarika Srivastava trading as UltraVM",
+    "domain": "ultravm.in"
   },
   {
     "network": "31.56.59.0/24",
@@ -332912,7 +332992,23 @@
     "domain": "limrafiber.com"
   },
   {
+    "network": "82.41.95.0/24",
+    "asn": "134292",
+    "country_code": "IN",
+    "name": "LIMRA-AS-IN",
+    "org": "Limrafiber Mvc Info Pvt Ltd",
+    "domain": "limrafiber.com"
+  },
+  {
     "network": "82.47.135.0/24",
+    "asn": "134292",
+    "country_code": "IN",
+    "name": "LIMRA-AS-IN",
+    "org": "Limrafiber Mvc Info Pvt Ltd",
+    "domain": "limrafiber.com"
+  },
+  {
+    "network": "84.75.208.0/24",
     "asn": "134292",
     "country_code": "IN",
     "name": "LIMRA-AS-IN",
@@ -415616,6 +415712,70 @@
     "domain": "manishpant.com"
   },
   {
+    "network": "177.28.69.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "177.28.81.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "177.29.101.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "177.29.203.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "177.29.216.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "177.29.220.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "177.29.235.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "177.29.239.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
     "network": "177.122.152.0/24",
     "asn": "200169",
     "country_code": "IN",
@@ -415736,6 +415896,14 @@
     "domain": "manishpant.com"
   },
   {
+    "network": "177.122.230.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
     "network": "177.122.233.0/24",
     "asn": "200169",
     "country_code": "IN",
@@ -415809,6 +415977,94 @@
   },
   {
     "network": "177.166.197.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "179.77.208.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "179.77.240.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "185.2.48.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "187.96.25.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "187.96.57.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "187.96.89.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "187.96.121.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "187.97.25.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "187.97.57.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "187.97.89.0/24",
+    "asn": "200169",
+    "country_code": "IN",
+    "name": "MANISHPANT-AS",
+    "org": "Manish Pant",
+    "domain": "manishpant.com"
+  },
+  {
+    "network": "187.97.121.0/24",
     "asn": "200169",
     "country_code": "IN",
     "name": "MANISHPANT-AS",
@@ -428936,14 +429192,6 @@
     "domain": ""
   },
   {
-    "network": "2001:df7:3840::/48",
-    "asn": "154024",
-    "country_code": "IN",
-    "name": "FLEXEERE-IN",
-    "org": "FLEXEERE IT SOLUTIONS PVT LTD",
-    "domain": ""
-  },
-  {
     "network": "2401:8ea0::/32",
     "asn": "154024",
     "country_code": "IN",
@@ -437728,14 +437976,6 @@
     "domain": "syswall.in"
   },
   {
-    "network": "103.40.60.0/22",
-    "asn": "133700",
-    "country_code": "IN",
-    "name": "GLEAM-AS",
-    "org": "Gleam Worldwide Services Pvt Ltd.",
-    "domain": ""
-  },
-  {
     "network": "103.40.60.0/24",
     "asn": "133700",
     "country_code": "IN",
@@ -440897,14 +441137,6 @@
   },
   {
     "network": "103.182.108.0/23",
-    "asn": "153531",
-    "country_code": "IN",
-    "name": "DCITPL-AS-AP",
-    "org": "DATAGEEKS CLOUD IP TECHNOLOGY PRIVATE LIMITED",
-    "domain": "datageekscloud.com"
-  },
-  {
-    "network": "161.248.219.0/24",
     "asn": "153531",
     "country_code": "IN",
     "name": "DCITPL-AS-AP",
@@ -453184,6 +453416,22 @@
     "domain": "multicraft.in"
   },
   {
+    "network": "165.99.133.0/24",
+    "asn": "135834",
+    "country_code": "IN",
+    "name": "MULTIFI-AS",
+    "org": "Multicraft Digital Technologies Private Limited",
+    "domain": "multicraft.in"
+  },
+  {
+    "network": "2401:93c0::/32",
+    "asn": "135834",
+    "country_code": "IN",
+    "name": "MULTIFI-AS",
+    "org": "Multicraft Digital Technologies Private Limited",
+    "domain": "multicraft.in"
+  },
+  {
     "network": "2401:93c0:1::/48",
     "asn": "135834",
     "country_code": "IN",
@@ -454592,6 +454840,14 @@
     "domain": "timbl.co.in"
   },
   {
+    "network": "103.206.163.0/24",
+    "asn": "135031",
+    "country_code": "IN",
+    "name": "RNPL-AS-AP",
+    "org": "RI Networks Pvt. Ltd.",
+    "domain": "timbl.co.in"
+  },
+  {
     "network": "106.0.56.0/22",
     "asn": "135031",
     "country_code": "IN",
@@ -454625,6 +454881,14 @@
   },
   {
     "network": "106.0.59.0/24",
+    "asn": "135031",
+    "country_code": "IN",
+    "name": "RNPL-AS-AP",
+    "org": "RI Networks Pvt. Ltd.",
+    "domain": "timbl.co.in"
+  },
+  {
+    "network": "111.223.28.0/24",
     "asn": "135031",
     "country_code": "IN",
     "name": "RNPL-AS-AP",
@@ -457328,6 +457592,14 @@
     "domain": "galacticnet.in"
   },
   {
+    "network": "103.89.252.0/22",
+    "asn": "136366",
+    "country_code": "IN",
+    "name": "PROMPTIC-AS",
+    "org": "Prompt Infracom Private Limited",
+    "domain": ""
+  },
+  {
     "network": "103.90.4.0/24",
     "asn": "133005",
     "country_code": "IN",
@@ -457912,31 +458184,7 @@
     "domain": "click4net.in"
   },
   {
-    "network": "103.91.96.0/22",
-    "asn": "136360",
-    "country_code": "IN",
-    "name": "INSPL-IN",
-    "org": "Isolnet Network Solution Pvt Ltd",
-    "domain": "isolnet.in"
-  },
-  {
     "network": "103.91.96.0/23",
-    "asn": "136360",
-    "country_code": "IN",
-    "name": "INSPL-IN",
-    "org": "Isolnet Network Solution Pvt Ltd",
-    "domain": "isolnet.in"
-  },
-  {
-    "network": "103.91.96.0/24",
-    "asn": "136360",
-    "country_code": "IN",
-    "name": "INSPL-IN",
-    "org": "Isolnet Network Solution Pvt Ltd",
-    "domain": "isolnet.in"
-  },
-  {
-    "network": "103.91.97.0/24",
     "asn": "136360",
     "country_code": "IN",
     "name": "INSPL-IN",
@@ -457952,39 +458200,7 @@
     "domain": "isolnet.in"
   },
   {
-    "network": "103.91.98.0/24",
-    "asn": "136360",
-    "country_code": "IN",
-    "name": "INSPL-IN",
-    "org": "Isolnet Network Solution Pvt Ltd",
-    "domain": "isolnet.in"
-  },
-  {
-    "network": "103.91.99.0/24",
-    "asn": "136360",
-    "country_code": "IN",
-    "name": "INSPL-IN",
-    "org": "Isolnet Network Solution Pvt Ltd",
-    "domain": "isolnet.in"
-  },
-  {
     "network": "103.160.46.0/23",
-    "asn": "136360",
-    "country_code": "IN",
-    "name": "INSPL-IN",
-    "org": "Isolnet Network Solution Pvt Ltd",
-    "domain": "isolnet.in"
-  },
-  {
-    "network": "103.160.46.0/24",
-    "asn": "136360",
-    "country_code": "IN",
-    "name": "INSPL-IN",
-    "org": "Isolnet Network Solution Pvt Ltd",
-    "domain": "isolnet.in"
-  },
-  {
-    "network": "103.160.47.0/24",
     "asn": "136360",
     "country_code": "IN",
     "name": "INSPL-IN",
@@ -487072,6 +487288,14 @@
     "domain": "jmcsnet.in"
   },
   {
+    "network": "103.161.29.0/24",
+    "asn": "141488",
+    "country_code": "IN",
+    "name": "JAIMCS-AS-IN",
+    "org": "NIXI",
+    "domain": "jmcsnet.in"
+  },
+  {
     "network": "103.161.30.0/24",
     "asn": "150611",
     "country_code": "IN",
@@ -491096,6 +491320,14 @@
     "domain": "snfgroup.org"
   },
   {
+    "network": "103.173.23.0/24",
+    "asn": "146886",
+    "country_code": "IN",
+    "name": "HCLCIT-AS",
+    "org": "NIXI",
+    "domain": "snfgroup.org"
+  },
+  {
     "network": "2407:de40:4200::/48",
     "asn": "146886",
     "country_code": "IN",
@@ -493334,6 +493566,14 @@
     "name": "LUCKYNET2-AS-IN",
     "org": "NIXI",
     "domain": "luckyisp.in"
+  },
+  {
+    "network": "103.181.146.0/24",
+    "asn": "135240",
+    "country_code": "IN",
+    "name": "COMMUTECH-AS-IN",
+    "org": "SRI COMMUTECH PVT LTD",
+    "domain": ""
   },
   {
     "network": "103.181.148.0/23",
@@ -501326,38 +501566,6 @@
     "name": "LUPIN-AS-IN",
     "org": "NIXI",
     "domain": "lupin.com"
-  },
-  {
-    "network": "109.122.42.0/24",
-    "asn": "197612",
-    "country_code": "IN",
-    "name": "UltraVM",
-    "org": "Sarika Srivastava trading as UltraVM",
-    "domain": "ultravm.in"
-  },
-  {
-    "network": "135.126.59.0/24",
-    "asn": "197612",
-    "country_code": "IN",
-    "name": "UltraVM",
-    "org": "Sarika Srivastava trading as UltraVM",
-    "domain": "ultravm.in"
-  },
-  {
-    "network": "189.31.215.0/24",
-    "asn": "197612",
-    "country_code": "IN",
-    "name": "UltraVM",
-    "org": "Sarika Srivastava trading as UltraVM",
-    "domain": "ultravm.in"
-  },
-  {
-    "network": "2a06:9801:2f5::/48",
-    "asn": "197612",
-    "country_code": "IN",
-    "name": "UltraVM",
-    "org": "Sarika Srivastava trading as UltraVM",
-    "domain": "ultravm.in"
   },
   {
     "network": "110.44.8.0/24",
@@ -513320,22 +513528,6 @@
     "domain": "nixi.in"
   },
   {
-    "network": "157.15.90.0/24",
-    "asn": "151731",
-    "country_code": "IN",
-    "name": "GB892692-AS-IN",
-    "org": "NIXI",
-    "domain": "genxbroadband.com"
-  },
-  {
-    "network": "2401:7ca0::/32",
-    "asn": "151731",
-    "country_code": "IN",
-    "name": "GB892692-AS-IN",
-    "org": "NIXI",
-    "domain": "genxbroadband.com"
-  },
-  {
     "network": "157.15.130.0/23",
     "asn": "151746",
     "country_code": "IN",
@@ -515912,14 +516104,6 @@
     "domain": ""
   },
   {
-    "network": "160.236.227.0/24",
-    "asn": "154808",
-    "country_code": "IN",
-    "name": "IRINN-XTPL-AS-IN",
-    "org": "XPPONET TECHNOLOGIES PRIVATE LIMITED",
-    "domain": ""
-  },
-  {
     "network": "160.236.238.0/24",
     "asn": "142244",
     "country_code": "IN",
@@ -517158,6 +517342,22 @@
     "name": "IRINN-ZENFIBER-AS-IN",
     "org": "ZENFIBER BROADBAND SERVICES PRIVATE LIMITED",
     "domain": "zenfiber.in"
+  },
+  {
+    "network": "163.128.142.0/24",
+    "asn": "154581",
+    "country_code": "IN",
+    "name": "IRINN-RAFTAR-AS-IN",
+    "org": "Raftarnet Infocom Private Limited",
+    "domain": "h.no"
+  },
+  {
+    "network": "163.128.143.0/24",
+    "asn": "154581",
+    "country_code": "IN",
+    "name": "IRINN-RAFTAR-AS-IN",
+    "org": "Raftarnet Infocom Private Limited",
+    "domain": "h.no"
   },
   {
     "network": "163.128.166.0/24",
@@ -520249,22 +520449,6 @@
   },
   {
     "network": "2402:ef08::/36",
-    "asn": "7633",
-    "country_code": "IN",
-    "name": "SOFTNET-AS-AP",
-    "org": "Software Technology Parks of India - Bangalore",
-    "domain": "stpi.in"
-  },
-  {
-    "network": "2402:ef19::/32",
-    "asn": "7633",
-    "country_code": "IN",
-    "name": "SOFTNET-AS-AP",
-    "org": "Software Technology Parks of India - Bangalore",
-    "domain": "stpi.in"
-  },
-  {
-    "network": "2402:ef19:100::/40",
     "asn": "7633",
     "country_code": "IN",
     "name": "SOFTNET-AS-AP",
@@ -527288,6 +527472,14 @@
     "domain": "syncfacto.in"
   },
   {
+    "network": "2001:df3:8ac0::/48",
+    "asn": "152517",
+    "country_code": "IN",
+    "name": "CXRIGHT-AS-IN",
+    "org": "NIXI",
+    "domain": "rightanglemedia.in"
+  },
+  {
     "network": "2001:df3:9ec0::/48",
     "asn": "152567",
     "country_code": "IN",
@@ -527438,6 +527630,14 @@
     "name": "EDVIN-AS",
     "org": "Edvin Basil Samuval",
     "domain": "edvinbasil.com"
+  },
+  {
+    "network": "2401:7ca0::/32",
+    "asn": "151731",
+    "country_code": "IN",
+    "name": "GB892692-AS-IN",
+    "org": "NIXI",
+    "domain": "genxbroadband.com"
   },
   {
     "network": "2401:d660::/32",
@@ -527646,14 +527846,6 @@
     "name": "TECHZOLO",
     "org": "TECHZOLO TECHNOLOGIES LLP",
     "domain": "techzolo.in"
-  },
-  {
-    "network": "2a06:9801:7fc::/48",
-    "asn": "218788",
-    "country_code": "IN",
-    "name": "SERVER-VIBES-TECHNOLOGIES",
-    "org": "ARJUN LAL YADAV trading as SERVER VIBES TECHNOLOGIES",
-    "domain": "servervibes.com"
   },
   {
     "network": "2a06:de07:8120::/48",

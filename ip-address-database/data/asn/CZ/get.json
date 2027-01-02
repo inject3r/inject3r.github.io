@@ -12624,7 +12624,7 @@
     "domain": "noveric.cc"
   },
   {
-    "network": "2a14:7581:3700::/40",
+    "network": "2a14:7581:3700::/48",
     "asn": "218589",
     "country_code": "CZ",
     "name": "NOVERIC",
@@ -22408,14 +22408,6 @@
     "domain": "burgnet.cz"
   },
   {
-    "network": "2a06:fb41:21::/48",
-    "asn": "203385",
-    "country_code": "CZ",
-    "name": "asczpernix",
-    "org": "Pernix systems s.r.o.",
-    "domain": "burgnet.cz"
-  },
-  {
     "network": "2a06:fb41:6d::/48",
     "asn": "203385",
     "country_code": "CZ",
@@ -25240,14 +25232,6 @@
     "domain": "skoda-auto.cz"
   },
   {
-    "network": "2001:67c:1914::/48",
-    "asn": "20708",
-    "country_code": "CZ",
-    "name": "SKODA-AUTO",
-    "org": "SKODA AUTO a.s.",
-    "domain": "skoda-auto.cz"
-  },
-  {
     "network": "193.124.23.0/24",
     "asn": "2118",
     "country_code": "CZ",
@@ -26200,6 +26184,22 @@
     "domain": "iglg.net"
   },
   {
+    "network": "2a05:d846::/32",
+    "asn": "204084",
+    "country_code": "CZ",
+    "name": "IX-REMOTE-OPERATORS-OFFICES-EU",
+    "org": "IGLG Network CZ s.r.o.",
+    "domain": "iglg.net"
+  },
+  {
+    "network": "2a05:d847::/32",
+    "asn": "204084",
+    "country_code": "CZ",
+    "name": "IX-REMOTE-OPERATORS-OFFICES-EU",
+    "org": "IGLG Network CZ s.r.o.",
+    "domain": "iglg.net"
+  },
+  {
     "network": "2a13:3301::/32",
     "asn": "204084",
     "country_code": "CZ",
@@ -26376,14 +26376,6 @@
     "domain": "menstudio.eu"
   },
   {
-    "network": "2a0c:b641:115f::/48",
-    "asn": "217772",
-    "country_code": "CZ",
-    "name": "TAMHOST-AS",
-    "org": "Lukas Hobi",
-    "domain": "tamhost.cz"
-  },
-  {
     "network": "2a0e:9481::/32",
     "asn": "208816",
     "country_code": "CZ",
@@ -26433,14 +26425,6 @@
   },
   {
     "network": "2a0f:6284:d00::/44",
-    "asn": "217857",
-    "country_code": "CZ",
-    "name": "QUICKED",
-    "org": "Marek Smejkal",
-    "domain": "quicked.in"
-  },
-  {
-    "network": "2a0f:6284:3200::/40",
     "asn": "217857",
     "country_code": "CZ",
     "name": "QUICKED",

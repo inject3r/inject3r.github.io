@@ -152,6 +152,14 @@
     "domain": "guardnet.work"
   },
   {
+    "network": "109.64.109.0/24",
+    "asn": "216129",
+    "country_code": "PL",
+    "name": "GuardNetwork-AS",
+    "org": "SEBEK sp. z o.o",
+    "domain": "guardnet.work"
+  },
+  {
     "network": "109.65.45.0/24",
     "asn": "216129",
     "country_code": "PL",
@@ -62560,14 +62568,6 @@
     "domain": "sejm.gov.pl"
   },
   {
-    "network": "194.41.12.0/24",
-    "asn": "25495",
-    "country_code": "PL",
-    "name": "SEJM-AS",
-    "org": "Kancelaria Sejmu",
-    "domain": "sejm.gov.pl"
-  },
-  {
     "network": "194.42.40.0/24",
     "asn": "15902",
     "country_code": "PL",
@@ -66056,6 +66056,22 @@
     "domain": "skibicki.net"
   },
   {
+    "network": "2a06:9801:3d00::/40",
+    "asn": "212402",
+    "country_code": "PL",
+    "name": "DATPOL",
+    "org": "DATPOL Sp. z o.o.",
+    "domain": "datpol.pl"
+  },
+  {
+    "network": "2a07:e000:50::/44",
+    "asn": "212402",
+    "country_code": "PL",
+    "name": "DATPOL",
+    "org": "DATPOL Sp. z o.o.",
+    "domain": "datpol.pl"
+  },
+  {
     "network": "2a06:a005:1990::/47",
     "asn": "212888",
     "country_code": "PL",
@@ -66182,14 +66198,6 @@
     "name": "LEVEL-SERVICE-AS",
     "org": "IP SERVICES Sp. zo.o.",
     "domain": "ipservices.pl"
-  },
-  {
-    "network": "2a07:e000:50::/44",
-    "asn": "212402",
-    "country_code": "PL",
-    "name": "DATPOL",
-    "org": "DATPOL Sp. z o.o.",
-    "domain": "datpol.pl"
   },
   {
     "network": "2a09:dd80:a::/48",

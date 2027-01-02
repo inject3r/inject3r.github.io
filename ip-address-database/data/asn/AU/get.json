@@ -33704,6 +33704,14 @@
     "domain": "tpgtelecom.com.au"
   },
   {
+    "network": "203.2.199.0/24",
+    "asn": "7545",
+    "country_code": "AU",
+    "name": "TPG-INTERNET-AP",
+    "org": "TPG Internet Pty Ltd",
+    "domain": "tpgtelecom.com.au"
+  },
+  {
     "network": "203.3.69.0/24",
     "asn": "7545",
     "country_code": "AU",
@@ -116400,6 +116408,14 @@
     "domain": "vodafone.com.au"
   },
   {
+    "network": "119.11.32.0/21",
+    "asn": "133612",
+    "country_code": "AU",
+    "name": "VODAFONE-AS-AP",
+    "org": "Vodafone Australia Pty Ltd",
+    "domain": "vodafone.com.au"
+  },
+  {
     "network": "119.11.64.0/24",
     "asn": "133612",
     "country_code": "AU",
@@ -116465,14 +116481,6 @@
   },
   {
     "network": "120.16.48.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.16.48.0/21",
     "asn": "133612",
     "country_code": "AU",
     "name": "VODAFONE-AS-AP",
@@ -116689,14 +116697,6 @@
   },
   {
     "network": "120.16.240.0/20",
-    "asn": "133612",
-    "country_code": "AU",
-    "name": "VODAFONE-AS-AP",
-    "org": "Vodafone Australia Pty Ltd",
-    "domain": "vodafone.com.au"
-  },
-  {
-    "network": "120.16.240.0/21",
     "asn": "133612",
     "country_code": "AU",
     "name": "VODAFONE-AS-AP",
@@ -122824,7 +122824,7 @@
     "domain": ""
   },
   {
-    "network": "103.0.140.0/24",
+    "network": "103.0.143.0/24",
     "asn": "131074",
     "country_code": "AU",
     "name": "APNIC-JP-RD",
@@ -145488,22 +145488,6 @@
     "domain": "duxtel.com"
   },
   {
-    "network": "203.21.77.0/24",
-    "asn": "38549",
-    "country_code": "AU",
-    "name": "VBRN-AS-AP",
-    "org": "Viewbank Rise Networks",
-    "domain": "duxtel.com"
-  },
-  {
-    "network": "2001:df0:20b::/48",
-    "asn": "38549",
-    "country_code": "AU",
-    "name": "VBRN-AS-AP",
-    "org": "Viewbank Rise Networks",
-    "domain": "duxtel.com"
-  },
-  {
     "network": "103.196.180.0/22",
     "asn": "64056",
     "country_code": "AU",
@@ -155856,14 +155840,6 @@
     "domain": "cynergic.net"
   },
   {
-    "network": "122.200.170.0/24",
-    "asn": "10083",
-    "country_code": "AU",
-    "name": "CYNERGIC-AS-AP",
-    "org": "Cynergic Pty Ltd",
-    "domain": "cynergic.net"
-  },
-  {
     "network": "122.200.172.0/24",
     "asn": "10083",
     "country_code": "AU",
@@ -161446,6 +161422,22 @@
     "name": "NTOA-ICT-AU",
     "org": "NORTHERN TERRITORY OF AUSTRALIA",
     "domain": "nt.gov.au"
+  },
+  {
+    "network": "151.158.62.0/23",
+    "asn": "4846",
+    "country_code": "AU",
+    "name": "EGRESS-AS-AP",
+    "org": "Egress Space Pty Ltd",
+    "domain": "egress.space"
+  },
+  {
+    "network": "2402:49e0::/32",
+    "asn": "4846",
+    "country_code": "AU",
+    "name": "EGRESS-AS-AP",
+    "org": "Egress Space Pty Ltd",
+    "domain": "egress.space"
   },
   {
     "network": "151.158.98.0/23",
@@ -175008,6 +175000,14 @@
     "domain": "lotterywest.wa.gov.au"
   },
   {
+    "network": "203.147.108.0/23",
+    "asn": "24021",
+    "country_code": "AU",
+    "name": "APNICRANDNET-TUI-AU",
+    "org": "APNIC Research and Development",
+    "domain": ""
+  },
+  {
     "network": "203.160.2.0/23",
     "asn": "24517",
     "country_code": "AU",
@@ -175765,7 +175765,7 @@
     "country_code": "AU",
     "name": "XHH-NETWORKS",
     "org": "Hui Wang",
-    "domain": "xhh.one"
+    "domain": "xhhlabs.uk"
   },
   {
     "network": "2a0a:6045:3::/48",
@@ -175773,7 +175773,7 @@
     "country_code": "AU",
     "name": "XHH-NETWORKS",
     "org": "Hui Wang",
-    "domain": "xhh.one"
+    "domain": "xhhlabs.uk"
   },
   {
     "network": "2a0a:6045:5::/48",
@@ -175781,7 +175781,15 @@
     "country_code": "AU",
     "name": "XHH-NETWORKS",
     "org": "Hui Wang",
-    "domain": "xhh.one"
+    "domain": "xhhlabs.uk"
+  },
+  {
+    "network": "2a0a:6045:6::/48",
+    "asn": "219242",
+    "country_code": "AU",
+    "name": "XHH-NETWORKS",
+    "org": "Hui Wang",
+    "domain": "xhhlabs.uk"
   },
   {
     "network": "2a0a:6045:8::/48",
@@ -175789,7 +175797,7 @@
     "country_code": "AU",
     "name": "XHH-NETWORKS",
     "org": "Hui Wang",
-    "domain": "xhh.one"
+    "domain": "xhhlabs.uk"
   },
   {
     "network": "2a0a:6045:9::/48",
@@ -175797,7 +175805,7 @@
     "country_code": "AU",
     "name": "XHH-NETWORKS",
     "org": "Hui Wang",
-    "domain": "xhh.one"
+    "domain": "xhhlabs.uk"
   },
   {
     "network": "2a0c:b641:1020::/44",
@@ -175918,14 +175926,6 @@
     "name": "ASN-DEANM",
     "org": "Dean Morel",
     "domain": "gocode.it"
-  },
-  {
-    "network": "2a11:f2c0:ffe4::/47",
-    "asn": "197245",
-    "country_code": "AU",
-    "name": "patrick-fennell",
-    "org": "Patrick Fennell",
-    "domain": "zelenyy.info"
   },
   {
     "network": "2a12:e6c0:c::/48",
